@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Async, Avatar, FollowButton, MutationError } from '@/components/ui'
 import {
+  ActivityRow,
   DarkPanel,
   EmptyNote,
   Light,
@@ -125,6 +126,24 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
                     </ul>
                   )}
                 </Section>}
+                <div className="h-8 md:h-12" />
+                <Section title="Activity" to={mine ? '/perfil/actividad' : undefined} arrow={mine} gap="gap-0" listTop="mt-[10px]">
+                  {p.recentActivity.length === 0 ? (
+                    <EmptyNote>Sin actividad.</EmptyNote>
+                  ) : (
+                    <ul className="m-0 list-none p-0">
+                      {p.recentActivity.slice(0, 10).map((a) => (
+                        <ActivityRow
+                          key={a.activity.id}
+                          to={`/conciertos/${a.gig.gig.id}`}
+                          verb={a.activity.type === 'wishlist_add' ? 'Voy a ir a' : a.activity.type === 'review' ? 'Reseñé' : 'Fui a'}
+                          title={a.gig.artists.map((x) => x.name).join(' + ')}
+                          date={formatDate(a.activity.createdAt)}
+                        />
+                      ))}
+                    </ul>
+                  )}
+                </Section>
               </div>
             </div>
           </DarkPanel>
