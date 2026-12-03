@@ -236,22 +236,25 @@ export function PogoTabs({ items }: { items: TabItem[]; variant?: 'wide' | 'tigh
 
 // ---------------------------------------------------------------- Secciones del panel oscuro
 
-/** Cabecera de seccion: 12 px semibold zinc-400 y flecha de "ver todo" (enlace si hay destino). */
+/**
+ * Cabecera de seccion: 12 px semibold zinc-400. Con destino es un enlace: flecha lima y, al pasar el cursor,
+ * titulo lima (Figma "Frame 120/121"). Sin destino no lleva icono ni hover.
+ */
 export function SectionHeader({ title, to, arrow = true }: { title: string; to?: string; arrow?: boolean }) {
-  const cls =
-    'flex h-6 items-center gap-[3px] text-[12px] leading-3 font-semibold tracking-[0.1px] text-pogo-400 uppercase no-underline transition-colors hover:text-pogo-100 hover:no-underline'
-  const inner = (
-    <>
+  const base =
+    'flex h-6 items-center gap-[3px] text-[12px] leading-3 font-semibold tracking-[0.1px] uppercase no-underline'
+  if (!to) {
+    return <h2 className={`${base} m-0 border-0 p-0 text-pogo-400`}>{title}</h2>
+  }
+  return (
+    <Link to={to} className={`${base} text-pogo-400 transition-colors hover:text-lime hover:no-underline`}>
       {title}
-      {arrow && <ArrowBar />}
-    </>
-  )
-  return to ? (
-    <Link to={to} className={cls}>
-      {inner}
+      {arrow && (
+        <span className="text-lime">
+          <ArrowBar />
+        </span>
+      )}
     </Link>
-  ) : (
-    <h2 className={`${cls} m-0 border-0 p-0`}>{inner}</h2>
   )
 }
 
