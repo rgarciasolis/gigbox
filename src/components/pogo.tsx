@@ -280,8 +280,8 @@ export function Section({
 }
 
 /** Separador entre secciones del panel: 24 px arriba y abajo. */
-export const PanelRule = ({ className = '' }: { className?: string }) => (
-  <hr className={`my-6 h-px border-0 bg-pogo-700 md:my-12 ${className}`} />
+export const PanelRule = ({ className = '', roomy }: { className?: string; roomy?: boolean }) => (
+  <hr className={`${roomy ? 'my-8' : 'my-6'} h-px border-0 bg-pogo-700 md:my-12 ${className}`} />
 )
 
 export function EmptyNote({ children }: { children: ReactNode }) {
