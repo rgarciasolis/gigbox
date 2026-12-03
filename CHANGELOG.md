@@ -1,5 +1,18 @@
 # Changelog
 
+## Rediseño Pogo: Home, perfil, menú y buscadores (2026-12-03)
+
+Primera fase del rediseño del Figma "Pogo" (pantallas móviles de 393 px, con una versión de escritorio recreada sin diseño). Marca nueva: **Pogo**.
+
+- **Tokens:** escala zinc del Figma (50, 100, 200, 300, 400, 500, 700, 900 y 950, donde 900 = `#27272a` y 950 = `#18181b`) y acento lima `#deff4c` (`--color-pogo-*` en `src/index.css`). Los tamaños de texto, interlineados y espaciados de cada pieza siguen las medidas del Figma.
+- **Tipografía:** la del sistema (SF en iOS y macOS, Roboto en Android). Los titulares y el logotipo salen en la misma familia en negra; cuando haya fuente propia se cambia en `--font-sans` y `--font-display`.
+- **Cabecera y menú:** logotipo, lupa y menú con punto lima si hay avisos nuevos. El menú es una pantalla completa (`/menu`) con Profile, Gigs, Venues, Activity y Settings; Gigs y Venues llevan su contador. En escritorio los destinos van en la cabecera.
+- **Home (`/`, `/reviews`, `/lists`):** pestañas Concerts, Reviews y Lists, "Madrid Counter" con sus cifras y un panel oscuro por pestaña. Los conciertos de los contactos se agrupan por concierto ("Elena R., Julio R. y 32 más lo añadieron"). En móvil, deslizar una fila deja ver **VOY** (guarda en Wishlist); en escritorio va siempre visible. La Home ya no cambia de modo: sin contactos, esos bloques avisan y el de tu ciudad se mantiene.
+- **Perfil (`/perfil`):** avatar, usuario y cifras, y panel con Favorites, Recent gigs y Listas. Pestañas Profile, Diary, Want to go (`/perfil/wishlist`), Activity (`/perfil/actividad`, nueva) y Lists.
+- **Search (`/buscar`) y Search Gigs (`/buscar/gigs`):** buscador de usuarios, grupos y salas, y filtros por artista, país, ciudad, sala y fechas (DD/MM/AA), con los resultados en el panel oscuro. Nuevo filtro de país en los datos.
+- **Datos:** `HomeFeed` ahora trae a la vez contactos, ciudad, reseñas populares y contadores (nuevos conciertos y reseñas de los últimos 30 días, Wishlist). `GigFacets` añade países y total de conciertos.
+- **Sin diseño todavía:** Ficha, Sala, Wishlist, Avisos, Histórico, Listas, Reseñas, Tags, Estadísticas, Ajustes y las pantallas de "ver más" mantienen su contenido dentro del marco nuevo, con la paleta nueva pero sin rediseñar. "Venues" del menú lleva al buscador, porque no hay listado de salas. "Change city" lleva a Ajustes.
+
 ## Salas sin duplicados y con su ciudad (2026-11-24)
 
 - **Ciudad primero:** las salas se comparan siempre dentro de la misma ciudad (`scripts/lib/venue-key.mjs`, usada por la importación del Excel y por el seed). La clave ignora mayúsculas, tildes, puntuación, el contenido entre paréntesis, la palabra "Madrid" y palabras genéricas (Sala, Club, Teatro, Auditorio, Café, Bar, artículos...). "Sala But", "But" y "Sala But (Madrid)" son la misma sala.

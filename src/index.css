@@ -1,31 +1,51 @@
 @import "tailwindcss";
 
-/* Tokens extraidos del Figma "Gigbox" (artboard 01_Home). */
+/* Tokens del Figma "Pogo": escala zinc (los nombres siguen al Figma: 900 = #27272a, 950 = #18181b) y acento lima. */
+@theme {
+  --color-pogo-50: #fafafa;
+  --color-pogo-100: #f4f4f5;
+  --color-pogo-200: #e4e4e7;
+  --color-pogo-300: #d4d4d8;
+  --color-pogo-400: #a1a1aa;
+  --color-pogo-500: #71717a;
+  --color-pogo-700: #52525b;
+  --color-pogo-900: #27272a;
+  --color-pogo-950: #18181b;
+  --color-lime: #deff4c;
+}
+
 :root {
   --zinc-50: #fafafa;
   --zinc-100: #f4f4f5;
   --zinc-200: #e4e4e7;
   --zinc-300: #d4d4d8;
+  --zinc-400: #a1a1aa;
   --zinc-500: #71717a;
   --zinc-700: #52525b;
-  --zinc-800: #3f3f46;
+  --zinc-800: #27272a; /* las pantallas antiguas usan 800 como texto: mismo color que el 900 de Pogo */
+  --zinc-900: #27272a;
   --zinc-950: #18181b;
-  --green-300: #19b16d; /* acento: enlaces y "ver todo" */
-  --green-600: #1dca7c; /* borde del boton activo */
-  --green-active: #44e49c; /* fondo del boton activo */
+  --lime: #deff4c;
+  /* Las pantallas aun sin rediseñar usan estas variables: ahora llevan la paleta Pogo */
+  --green-300: #27272a; /* enlaces */
+  --green-600: #a3bd1f; /* borde del boton en hover */
+  --green-active: #deff4c; /* fondo del boton en hover */
   --fs-sm: 10px;
   --fs-md: 12px;
   --fs-lg: 16px;
   --lh-lg: 16px;
-  /* Titulos: la fuente del Figma (ES Klarheit Kurrent) es de prueba; Inter ExtraBold como alternativa */
-  --font-display: 'ES Klarheit Kurrent', 'Inter', system-ui, sans-serif;
+  /* Tipografia: la del sistema (SF en iOS y macOS, Roboto en Android). Pogo usara otra para titulos; se cambia aqui. */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --lh-2xl: 24px;
-  font-family: 'Inter', system-ui, sans-serif;
+  font-family: var(--font-sans);
 }
 
+/* Las reglas por elemento van en la capa base para que las utilidades de Tailwind las puedan sobrescribir. */
+@layer base {
 body {
-  background: #fff;
-  color: var(--zinc-800);
+  background: var(--zinc-50);
+  color: var(--zinc-900);
   font-size: var(--fs-md);
   line-height: var(--lh-lg);
 }
@@ -147,6 +167,7 @@ td {
   padding: 0.25rem 0.5rem;
   text-align: left;
   vertical-align: top;
+}
 }
 
 .muted {
@@ -400,11 +421,6 @@ td {
     padding-top: 20px;
   }
 
-  h1 {
-    font-size: 48px;
-    line-height: 56px;
-  }
-
   .review-text {
     margin-top: 16px;
     font-size: 20px;
@@ -417,5 +433,15 @@ td {
 
   .see-all--desktop {
     display: inline;
+  }
+}
+
+/* h1 de escritorio de las pantallas antiguas (en la capa base para que las utilidades de Pogo la puedan sobrescribir) */
+@layer base {
+  @media (min-width: 768px) {
+    h1 {
+      font-size: 48px;
+      line-height: 56px;
+    }
   }
 }

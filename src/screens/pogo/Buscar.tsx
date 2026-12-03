@@ -1,0 +1,85 @@
+import { Link, useSearchParams } from 'react-router-dom'
+import { Light, PageTitle, TextField } from '@/components/pogo'
+import { useDebounced } from '@/components/ui'
+import { useArtistSearch, useFacets, useSearchUsers } from '@/queries'
+
+const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+
+function Group({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <section className="mt-8">
+      <h2 className="m-0 border-0 p-0 text-[12px] leading-3 font-semibold tracking-[0.1px] text-pogo-500 uppercase">{title}</h2>
+      <ul className="m-0 mt-3 flex list-none flex-col p-0">{children}</ul>
+    </section>
+  )
+}
+
+function Row({ to, title, sub }: { to: string; title: string; sub?: string }) {
+  return (
+    <li className="m-0 border-b border-pogo-200 last:border-b-0">
+      <Link to={to} className="flex items-baseline justify-between gap-4 py-3 text-pogo-900 no-underline hover:no-underline">
+        <span className="truncate text-[16px] leading-5">{title}</span>
+        {sub && <span className="shrink-0 text-[12px] text-pogo-500">{sub}</span>}
+      </Link>
+    </li>
+  )
+}
+
+/** Pantalla Search: un campo para buscar usuarios, grupos o salas. */
+export function Buscar() {
+  const [params, setParams] = useSearchParams()
+  const q = params.get('q') ?? ''
+  const debounced = useDebounced(q.trim())
+  const users = useSearchUsers(debounced)
+  const artists = useArtistSearch(debounced)
+  const facets = useFacets()
+  const venues = debounced
+    ? (facets.data?.venues ?? []).filter((v) => norm(v.name).includes(norm(debounced))).slice(0, 8)
+    : []
+  const people = debounced ? (users.data ?? []).slice(0, 8) : []
+  const bands = debounced ? (artists.data ?? []) : []
+  const none = debounced && !users.isFetching && !artists.isFetching && !people.length && !bands.length && !venues.length
+
+  return (
+    <Light className="pb-16">
+      <PageTitle>Search</PageTitle>
+      <div className="mt-[22px]">
+        <TextField
+          autoFocus
+          enterKeyHint="search"
+          value={q}
+          placeholder="Search users, bands or venues"
+          aria-label="Search users, bands or venues"
+          onChange={(e) => setParams(e.target.value ? { q: e.target.value } : {}, { replace: true })}
+        />
+      </div>
+      <p className="mt-4 mb-0 text-[14px] leading-[19px]">
+        <Link to="/buscar/gigs" className="font-semibold text-pogo-500 underline">
+          Search gigs
+        </Link>
+      </p>
+      {people.length > 0 && (
+        <Group title="Users">
+          {people.map((s) => (
+            <Row key={s.user.id} to={`/u/${s.user.id}`} title={`@${s.user.username}`} sub={`${s.concertsTotal} gigs`} />
+          ))}
+        </Group>
+      )}
+      {bands.length > 0 && (
+        <Group title="Bands">
+          {bands.map((a) => (
+            <Row key={a.id} to={`/buscar/gigs?artistId=${a.id}&artistQuery=${encodeURIComponent(a.name)}`} title={a.name} sub={a.genre || undefined} />
+          ))}
+        </Group>
+      )}
+      {venues.length > 0 && (
+        <Group title="Venues">
+          {venues.map((v) => (
+            <Row key={v.id} to={`/salas/${v.id}`} title={v.name} sub={v.city} />
+          ))}
+        </Group>
+      )}
+      {none && <p className="mt-8 text-[14px] text-pogo-500">Nothing found.</p>}
+    </Light>
+  )
+}

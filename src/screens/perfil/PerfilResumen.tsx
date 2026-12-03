@@ -1,91 +1,117 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
-import { Async, Avatar, Empty, GigList, GigRow, MutationError } from '@/components/ui'
+import { Async, Avatar, MutationError } from '@/components/ui'
+import {
+  DarkPanel,
+  EmptyNote,
+  Light,
+  ListRow,
+  PanelRule,
+  Section,
+  Stat,
+  TextGigRow,
+} from '@/components/pogo'
 import { formatDate } from '@/domain/format'
-import { useCurrentUser, useFavoriteIds, useMyAttendances, useProfile, useSetFavorites } from '@/queries'
+import {
+  useCurrentUser,
+  useFavoriteIds,
+  useLists,
+  useMyAttendances,
+  useProfile,
+  useSetFavorites,
+} from '@/queries'
 
 export function PerfilResumen() {
   const me = useCurrentUser()
-  return (
-    <Async query={me}>{(u) => <Resumen userId={u.id} />}</Async>
-  )
+  return <Async query={me}>{(u) => <Resumen userId={u.id} />}</Async>
 }
 
+/** Perfil (Figma Profile): avatar, usuario y cifras; panel oscuro con favoritos, recientes y listas. */
 function Resumen({ userId }: { userId: string }) {
   const q = useProfile(userId)
+  const lists = useLists()
   const [editing, setEditing] = useState(false)
   return (
     <Async query={q}>
       {(p) => (
-        <div>
-          <div className="row">
-            <Avatar user={p.user} size={56} />
-            <div>
-              <h1 style={{ margin: 0 }}>{p.user.displayName}</h1>
-              <div className="muted">
-                @{p.user.username} · {p.user.city}
+        <>
+          <Light className="!pt-8">
+            <div className="flex flex-col gap-4">
+              <div className="flex items-center gap-2">
+                <Avatar user={p.user} size={62} />
+                <div className="flex min-w-0 flex-1 flex-col gap-2">
+                  <p className="m-0 truncate text-[20px] leading-6 font-semibold tracking-[-0.4px] text-pogo-900">
+                    @{p.user.username}
+                  </p>
+                  <div className="flex items-center gap-4">
+                    <Stat value={p.stats.following} label="Following" to="/perfil/siguiendo" />
+                    <Stat value={p.stats.followers} label="Followers" to="/perfil/seguidores" />
+                    <Stat value={p.stats.concertsTotal} label="Gigs" to="/perfil/historico" />
+                  </div>
+                </div>
+              </div>
+              <div className="flex flex-col gap-2 text-pogo-900">
+                <p className="m-0 text-[16px] leading-[19px]">
+                  {p.user.displayName} · {p.user.city}
+                </p>
+                {p.user.bio && <p className="m-0 text-[14px] leading-[19px]">{p.user.bio}</p>}
               </div>
             </div>
-          </div>
-          <p>{p.user.bio}</p>
-          <p className="muted">
-            {p.stats.concertsTotal} conciertos ({p.stats.concertsThisYear} este año) · {p.stats.artists} artistas ·{' '}
-            {p.stats.venues} salas · {p.stats.cities} ciudades ·{' '}
-            <Link to="/perfil/siguiendo">{p.stats.following} siguiendo</Link> ·{' '}
-            <Link to="/perfil/seguidores">{p.stats.followers} le siguen</Link>
-          </p>
-          <p>
-            <Link to="/personas">Buscar personas</Link>
-          </p>
-
-          <h2>Favoritos</h2>
-          {editing ? (
-            <FavoritesEditor onDone={() => setEditing(false)} />
-          ) : (
-            <>
-              {p.favorites.length === 0 ? (
-                <Empty>Todavía no has elegido favoritos.</Empty>
-              ) : (
-                <GigList>
-                  {p.favorites.map((s) => (
-                    <GigRow key={s.gig.id} s={s} />
-                  ))}
-                </GigList>
-              )}
-              <button onClick={() => setEditing(true)}>Editar favoritos</button>
-            </>
-          )}
-
-          <h2>Últimos conciertos</h2>
-          {p.latest.length === 0 ? (
-            <Empty>Todavía no has registrado conciertos.</Empty>
-          ) : (
-            <GigList>
-              {p.latest.map((s) => (
-                <GigRow key={s.gig.id} s={s} />
-              ))}
-            </GigList>
-          )}
-
-          <h2>Actividad reciente</h2>
-          {p.recentActivity.length === 0 ? (
-            <Empty>Sin actividad.</Empty>
-          ) : (
-            <ul>
-              {p.recentActivity.map((a) => (
-                <li key={a.activity.id}>
-                  {a.activity.type === 'wishlist_add'
-                    ? 'Voy a ir a'
-                    : a.activity.type === 'review'
-                      ? 'Reseñé'
-                      : 'Fui a'}{' '}
-                  <Link to={`/conciertos/${a.gig.gig.id}`}>{a.gig.artists.map((x) => x.name).join(', ')}</Link>{' '}
-                  <span className="muted">({formatDate(a.activity.createdAt)})</span>
-                </li>
-              ))}
-            </ul>
-          )}
-        </div>
+          </Light>
+          <DarkPanel pt="pt-[38px]">
+            <div className="md:grid md:grid-cols-2 md:gap-x-16">
+              <div>
+                <Section title="Favorites" arrow={false} gap="gap-6" listTop="mt-4">
+                  {editing ? (
+                    <FavoritesEditor onDone={() => setEditing(false)} />
+                  ) : p.favorites.length === 0 ? (
+                    <EmptyNote>Todavía no has elegido favoritos.</EmptyNote>
+                  ) : (
+                    <ul className="m-0 flex list-none flex-col gap-6 p-0">
+                      {p.favorites.map((s) => (
+                        <TextGigRow key={s.gig.id} s={s} />
+                      ))}
+                    </ul>
+                  )}
+                </Section>
+                {!editing && (
+                  <button
+                    type="button"
+                    onClick={() => setEditing(true)}
+                    className="mt-4 !border-0 !bg-transparent !p-0 text-[12px] font-semibold text-pogo-400 underline"
+                  >
+                    Editar favoritos
+                  </button>
+                )}
+                <PanelRule className="md:hidden" />
+              </div>
+              <div>
+                <Section title="Recent gigs" to="/perfil/historico" listTop="mt-4">
+                  {p.latest.length === 0 ? (
+                    <EmptyNote>Todavía no has registrado conciertos.</EmptyNote>
+                  ) : (
+                    <ul className="m-0 flex list-none flex-col gap-6 p-0">
+                      {p.latest.map((s) => (
+                        <TextGigRow key={s.gig.id} s={s} />
+                      ))}
+                    </ul>
+                  )}
+                </Section>
+                <PanelRule />
+                <Section title="Listas" to="/perfil/listas" gap="gap-0" listTop="mt-[10px]">
+                  {!lists.data || lists.data.length === 0 ? (
+                    <EmptyNote>Todavía no tienes listas.</EmptyNote>
+                  ) : (
+                    <ul className="m-0 list-none p-0">
+                      {lists.data.map((l) => (
+                        <ListRow key={l.id} to={`/listas/${l.id}`} title={l.title} count={l.items.length} />
+                      ))}
+                    </ul>
+                  )}
+                </Section>
+              </div>
+            </div>
+          </DarkPanel>
+        </>
       )}
     </Async>
   )
@@ -101,16 +127,16 @@ function FavoritesEditor({ onDone }: { onDone: () => void }) {
   const current = selected ?? ids.data ?? []
 
   return (
-    <div className="box">
-      <p className="muted">Elige hasta {MAX_FAVORITES} conciertos de tu histórico.</p>
+    <div className="text-[14px] text-pogo-100">
+      <p className="m-0 text-pogo-400">Elige hasta {MAX_FAVORITES} conciertos de tu histórico.</p>
       <Async query={att} isEmpty={(d) => d.length === 0} empty="Aún no tienes conciertos en tu histórico.">
         {(list) => (
-          <ul className="m-0 list-none p-0">
+          <ul className="m-0 mt-3 flex list-none flex-col gap-3 p-0">
             {list.map((a) => {
               const checked = current.includes(a.gig.gig.id)
               return (
                 <li key={a.attendance.id}>
-                  <label style={{ fontWeight: 400 }}>
+                  <label className="m-0 flex items-center gap-2 font-normal">
                     <input
                       type="checkbox"
                       checked={checked}
@@ -122,7 +148,7 @@ function FavoritesEditor({ onDone }: { onDone: () => void }) {
                             : current.filter((x) => x !== a.gig.gig.id),
                         )
                       }
-                    />{' '}
+                    />
                     {a.gig.artists.map((x) => x.name).join(', ')} · {formatDate(a.gig.gig.startsAt)}
                   </label>
                 </li>
@@ -131,15 +157,17 @@ function FavoritesEditor({ onDone }: { onDone: () => void }) {
           </ul>
         )}
       </Async>
-      <div className="row mt-2">
+      <div className="mt-4 flex gap-2">
         <button
-          
+          type="button"
           disabled={save.isPending || selected === null}
           onClick={() => save.mutate(current, { onSuccess: onDone })}
         >
           Guardar
         </button>
-        <button onClick={onDone}>Cancelar</button>
+        <button type="button" onClick={onDone}>
+          Cancelar
+        </button>
       </div>
       <MutationError error={save.error} />
     </div>

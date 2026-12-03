@@ -259,6 +259,7 @@ export type TimeScope = 'all' | 'future' | 'past'
 export interface GigFilters {
   artistId?: ID
   artistQuery?: string
+  country?: string
   city?: string
   venueId?: ID
   genre?: string
@@ -268,9 +269,12 @@ export interface GigFilters {
 }
 
 export interface GigFacets {
+  countries: string[]
   cities: string[]
   genres: string[]
   venues: Venue[]
+  /** Total de conciertos del catalogo (para el contador del menu). */
+  gigCount: number
 }
 
 /** Un contacto ha anadido un concierto futuro a su Wishlist. */
@@ -280,18 +284,30 @@ export interface ContactWishlistAdd {
   addedAt: ISODate
 }
 
-export type HomeFeed =
-  | {
-      mode: 'contacts'
-      /** Los ultimos HOME_BLOCK_SIZE; el resto va en la pantalla Ver mas. */
-      wishlistAdds: ContactWishlistAdd[]
-      moreWishlistAdds: boolean
-      reviews: ReviewView[]
-      moreReviews: boolean
-    }
-  | {
-      mode: 'city'
-      city: string
-      latestInCity: GigSummary[]
-      wishlistOfCity: (GigSummary & { saves: number })[]
-    }
+/** Concierto futuro que han guardado varios contactos (se agrupa por concierto). */
+export interface FriendsGig {
+  gig: GigSummary
+  users: User[]
+  addedAt: ISODate
+}
+
+export interface HomeFeed {
+  city: string
+  /** El usuario sigue a alguien (si no, los bloques de contactos salen vacios con un aviso). */
+  hasContacts: boolean
+  /** Los ultimos HOME_BLOCK_SIZE; el resto va en la pantalla Ver mas. */
+  friendsGigs: FriendsGig[]
+  moreFriendsGigs: boolean
+  latestInCity: GigSummary[]
+  friendsReviews: ReviewView[]
+  moreFriendsReviews: boolean
+  popularReviews: ReviewView[]
+  counters: {
+    /** Conciertos futuros de tu ciudad anadidos al catalogo en los ultimos 30 dias. */
+    newGigs: number
+    /** Conciertos futuros en tu Wishlist. */
+    inWishlist: number
+    /** Resenas de tus contactos de los ultimos 30 dias. */
+    newReviews: number
+  }
+}
