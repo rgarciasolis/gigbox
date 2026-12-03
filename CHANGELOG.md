@@ -1,5 +1,10 @@
 # Changelog
 
+## Corrección: Want to go salía vacía y no se veía lo guardado con Voy (2026-12-03)
+
+- **Causa:** al mover la Wishlist a `/perfil/wishlist` (fase 3) las dos rutas quedaron cruzadas: `/perfil/wishlist` redirigía a sí misma y la pantalla colgaba de `/wishlist`. La pestaña Want to go se veía vacía aunque Voy sí se guardaba (en localStorage).
+- **Arreglo:** `/perfil/wishlist` muestra la Wishlist y `/wishlist` redirige a ella. Comprobado en el navegador (conjuntos dummy y reales): Voy en un concierto futuro lo añade a Want to go y sobrevive a recargar.
+
 ## Activity pasa al final de Profile (2026-12-03)
 
 - Activity deja de ser pestaña: Perfil queda con Profile, Diary, Want to go y Lists (4 pestañas, más aire para cada una).

@@ -52,7 +52,7 @@ export function App() {
         <Route path="perfil" element={<PerfilLayout />}>
           <Route index element={<PerfilResumen />} />
           <Route path="historico" element={<Historico />} />
-          <Route path="wishlist" element={<Navigate to="/perfil/wishlist" replace />} />
+          <Route path="wishlist" element={<Wishlist />} />
           <Route path="actividad" element={<Actividad />} />
           <Route path="listas" element={<Listas />} />
           <Route path="resenas" element={<Resenas />} />
@@ -69,7 +69,7 @@ export function App() {
           <Route path="conciertos" element={<Navigate to="/buscar/gigs" replace />} />
           <Route path="conciertos/:id" element={<Ficha />} />
           <Route path="salas/:id" element={<Sala />} />
-          <Route path="wishlist" element={<Wishlist />} />
+          <Route path="wishlist" element={<Navigate to="/perfil/wishlist" replace />} />
           <Route path="actividad/wishlists" element={<ActividadWishlists />} />
           <Route path="actividad/resenas" element={<ActividadResenas />} />
           <Route path="avisos" element={<Avisos />} />
