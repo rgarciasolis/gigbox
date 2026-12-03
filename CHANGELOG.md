@@ -1,5 +1,10 @@
 # Changelog
 
+## Calendario mensual sin scroll (2026-12-03)
+
+- El calendario (Wishlist y ficha de sala) encaja en el ancho sin scroll horizontal, como Google Calendar y Calendario de Apple: 7 columnas iguales, mes y año arriba con flechas, día de hoy en lima.
+- Cada día muestra chips de una línea con el cartel: 2 en móvil y 3 en escritorio, con "+N" si hay más. En escritorio el chip enlaza al concierto; en móvil, pulsar el día lista sus conciertos debajo (también en escritorio).
+
 ## Perfil: pestañas bajo la cabecera (2026-12-03)
 
 - En el perfil propio, la cabecera (avatar, usuario, cifras, nombre, ciudad y bio) va arriba y las pestañas (Profile, Diary, Want to go, Lists) justo debajo. La cabecera se mantiene en todas las pestañas y en el resto de secciones de `/perfil` (Ajustes, Siguiendo, Seguidores...).

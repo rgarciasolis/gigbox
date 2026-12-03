@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { ChevronRight } from '@/components/pogo'
 import { localDay } from '@/domain/format'
 
 export interface CalendarItem {
@@ -10,8 +11,13 @@ export interface CalendarItem {
 }
 
 const DAYS = ['L', 'M', 'X', 'J', 'V', 'S', 'D']
+const key = (y: number, m: number, d: number) => `${y}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`
 
-/** Calendario mensual basico (lunes primero) con enlaces a cada concierto. */
+/**
+ * Calendario mensual (lunes primero) que encaja en el ancho sin scroll, como Google Calendar y Calendario de
+ * Apple: 7 columnas iguales, el numero del dia y, debajo, chips de una linea (2 en movil, 3 en escritorio) con
+ * "+N" si hay mas. Pulsar un dia lista sus conciertos debajo (en escritorio, cada chip enlaza directo).
+ */
 export function MonthCalendar({ items }: { items: CalendarItem[] }) {
   const first = useMemo(() => {
     const sorted = [...items].sort((a, b) => a.date.localeCompare(b.date))
@@ -19,6 +25,7 @@ export function MonthCalendar({ items }: { items: CalendarItem[] }) {
     return new Date(d.getFullYear(), d.getMonth(), 1)
   }, [items])
   const [cursor, setCursor] = useState(first)
+  const [selected, setSelected] = useState<string | null>(null)
 
   const byDay = useMemo(() => {
     const m = new Map<string, CalendarItem[]>()
@@ -39,48 +46,124 @@ export function MonthCalendar({ items }: { items: CalendarItem[] }) {
   ]
   while (cells.length % 7) cells.push(null)
   const weeks = Array.from({ length: cells.length / 7 }, (_, i) => cells.slice(i * 7, i * 7 + 7))
-  const title = new Intl.DateTimeFormat('es-ES', { month: 'long', year: 'numeric' }).format(cursor)
+  const monthName = new Intl.DateTimeFormat('es-ES', { month: 'long' }).format(cursor)
+  const today = new Date()
+  const todayKey = key(today.getFullYear(), today.getMonth(), today.getDate())
+  const go = (delta: number) => {
+    setCursor(new Date(year, month + delta, 1))
+    setSelected(null)
+  }
+  const arrow =
+    'grid size-9 place-items-center !rounded-full !border-0 !bg-transparent !p-0 text-pogo-100 hover:!bg-pogo-900'
+  const selectedList = selected ? (byDay.get(selected) ?? []) : []
 
   return (
     <div>
-      <div className="row mb-2">
-        <button onClick={() => setCursor(new Date(year, month - 1, 1))}>Anterior</button>
-        <strong style={{ minWidth: '10rem', textAlign: 'center' }}>{title}</strong>
-        <button onClick={() => setCursor(new Date(year, month + 1, 1))}>Siguiente</button>
+      <div className="mb-4 flex items-center justify-between">
+        <p className="m-0 text-[20px] leading-6 text-pogo-100 capitalize md:text-[24px]">
+          {monthName} <span className="text-pogo-400">{year}</span>
+        </p>
+        <div className="flex items-center gap-1">
+          <button type="button" aria-label="Mes anterior" className={arrow} onClick={() => go(-1)}>
+            <ChevronRight className="rotate-180" />
+          </button>
+          <button type="button" aria-label="Mes siguiente" className={arrow} onClick={() => go(1)}>
+            <ChevronRight />
+          </button>
+        </div>
       </div>
-      <div className="overflow-x-auto">
-        <table style={{ width: '100%', tableLayout: 'fixed', minWidth: '36rem' }}>
-          <thead>
-            <tr>
-              {DAYS.map((d) => (
-                <th key={d}>{d}</th>
+
+      <div className="grid grid-cols-7 text-center text-[12px] leading-3 font-semibold text-pogo-400">
+        {DAYS.map((d) => (
+          <span key={d} className="pb-2">
+            {d}
+          </span>
+        ))}
+      </div>
+      <div className="border-t border-pogo-700">
+        {weeks.map((w, i) => (
+          <div key={i} className="grid grid-cols-7 border-b border-pogo-700">
+            {w.map((day, j) => {
+              if (!day) return <div key={j} />
+              const k = key(year, month, day)
+              const list = byDay.get(k) ?? []
+              const max = 3
+              const isToday = k === todayKey
+              const on = selected === k
+              return (
+                <div
+                  key={j}
+                  role="button"
+                  tabIndex={0}
+                  aria-label={`${day} de ${monthName}${list.length ? `, ${list.length} concierto${list.length === 1 ? '' : 's'}` : ''}`}
+                  aria-pressed={on}
+                  onClick={() => setSelected(on ? null : k)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault()
+                      setSelected(on ? null : k)
+                    }
+                  }}
+                  className={`flex min-h-[64px] min-w-0 cursor-pointer flex-col items-center gap-1 px-[2px] pt-1 pb-1 md:min-h-[104px] md:items-stretch md:px-1 md:pt-2 ${
+                    on ? 'bg-pogo-900' : 'hover:bg-pogo-900'
+                  } ${j > 0 ? 'border-l border-pogo-700' : ''}`}
+                >
+                  <span
+                    className={`grid size-6 place-items-center self-center rounded-full text-[12px] leading-3 md:self-start md:text-[14px] ${
+                      isToday ? 'bg-lime font-semibold text-pogo-900' : 'text-pogo-100'
+                    }`}
+                  >
+                    {day}
+                  </span>
+                  {list.slice(0, max).map((it, n) => (
+                    <span key={it.id} className={`w-full min-w-0 ${n >= 2 ? 'hidden md:block' : ''}`}>
+                      <span className="block truncate rounded-[3px] bg-lime/20 px-1 text-[10px] leading-4 text-lime md:hidden">
+                        {it.label}
+                      </span>
+                      <Link
+                        to={it.to}
+                        onClick={(e) => e.stopPropagation()}
+                        className="hidden truncate rounded-[3px] bg-lime/20 px-2 text-[12px] leading-5 text-lime no-underline hover:bg-lime/30 hover:no-underline md:block"
+                      >
+                        {it.label}
+                      </Link>
+                    </span>
+                  ))}
+                  {list.length > 2 && (
+                    <span className={`px-1 text-[10px] leading-4 text-pogo-400 md:hidden`}>+{list.length - 2}</span>
+                  )}
+                  {list.length > max && (
+                    <span className="hidden px-2 text-[12px] leading-5 text-pogo-400 md:block">+{list.length - max}</span>
+                  )}
+                </div>
+              )
+            })}
+          </div>
+        ))}
+      </div>
+
+      {selected && (
+        <div className="mt-6">
+          <p className="m-0 mb-3 text-[12px] leading-3 font-semibold tracking-[0.1px] text-pogo-400 uppercase">
+            {new Intl.DateTimeFormat('es-ES', { weekday: 'long', day: 'numeric', month: 'long' }).format(
+              new Date(`${selected}T12:00:00`),
+            )}
+          </p>
+          {selectedList.length === 0 ? (
+            <p className="m-0 text-[14px] leading-[19px] text-pogo-400">Sin conciertos este día.</p>
+          ) : (
+            <ul className="m-0 flex list-none flex-col gap-3 p-0">
+              {selectedList.map((it) => (
+                <li key={it.id} className="m-0 list-none">
+                  <Link to={it.to} className="text-[16px] leading-6 text-pogo-100 no-underline hover:no-underline">
+                    {it.label}
+                  </Link>
+                </li>
               ))}
-            </tr>
-          </thead>
-          <tbody>
-            {weeks.map((w, i) => (
-              <tr key={i}>
-                {w.map((day, j) => {
-                  const key = day
-                    ? `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`
-                    : ''
-                  const list = day ? (byDay.get(key) ?? []) : []
-                  return (
-                    <td key={j} style={{ height: '5rem' }}>
-                      {day && <div className="muted">{day}</div>}
-                      {list.map((it) => (
-                        <div key={it.id} style={{ overflowWrap: 'anywhere' }}>
-                          <Link to={it.to}>{it.label}</Link>
-                        </div>
-                      ))}
-                    </td>
-                  )
-                })}
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+            </ul>
+          )}
+        </div>
+      )}
     </div>
   )
 }
