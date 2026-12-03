@@ -23,7 +23,7 @@ export function PerfilLayout() {
       {pogo ? (
         <Outlet />
       ) : (
-        <div className="mx-auto w-full max-w-[1120px] px-4 pt-8 pb-16">
+        <div className="mx-auto w-full max-w-[1120px] px-4 pt-8 pb-16 md:max-w-[840px]">
           <Outlet />
         </div>
       )}

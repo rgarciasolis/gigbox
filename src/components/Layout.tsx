@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react'
 import { Link, NavLink, Outlet } from 'react-router-dom'
-import { useUnreadCount } from '@/queries'
+import { Avatar } from '@/components/ui'
+import { useCurrentUser, useUnreadCount } from '@/queries'
 import { Dot, MenuIcon, SearchIcon } from '@/components/pogo'
 
 // Selector de datos (reales/dummy) del adaptador mock; se carga aparte y solo existe en modo mock.
@@ -19,46 +20,70 @@ export function useHasUnread() {
   return (useUnreadCount().data ?? 0) > 0
 }
 
-/** Marca: logotipo en tipografia de titulos (24 px). */
+/** Marca: logotipo trazado del Figma (artboard Home movil), en el color del texto. */
 export function Logo({ className = '' }: { className?: string }) {
   return (
-    <span className={`font-[family-name:var(--font-display)] text-[24px] leading-6 font-black tracking-[-0.5px] ${className}`}>
-      POGO
-    </span>
+    <svg
+      viewBox="0 0 72.75 18.48"
+      width="72.75"
+      height="18.48"
+      fill="currentColor"
+      role="img"
+      aria-label="Pogo"
+      className={`block ${className}`}
+    >
+      <path fillRule="nonzero" d="M 0 18.12 L 0 0.48 L 8.448 0.48 C 12.768 0.48 14.616 3 14.616 6.36 C 14.616 9.72 12.768 12.096 8.448 12.096 L 4.944 12.096 L 4.944 18.12 L 0 18.12 Z M 4.944 7.944 L 7.8 7.944 C 8.856 7.944 9.576 7.272 9.576 6.36 C 9.576 5.184 8.856 4.632 7.8 4.632 L 4.944 4.632 L 4.944 7.944 Z" />
+      <path fillRule="nonzero" d="M 24.803 18.48 C 19.619 18.48 15.203 14.688 15.203 9.264 C 15.203 3.768 19.619 0 24.803 0 C 29.987 0 34.403 3.768 34.403 9.264 C 34.403 14.688 29.987 18.48 24.803 18.48 Z M 24.803 13.776 C 27.395 13.776 29.315 11.832 29.315 9.24 C 29.315 6.648 27.395 4.704 24.803 4.704 C 22.211 4.704 20.291 6.648 20.291 9.24 C 20.291 11.832 22.211 13.776 24.803 13.776 Z" />
+      <path fillRule="nonzero" d="M 44.438 18.48 C 39.014 18.48 35.078 14.688 35.078 9.264 C 35.078 3.768 39.494 0 44.678 0 C 47.654 0 50.342 1.224 52.094 3.312 L 48.638 6.984 C 47.846 5.568 46.43 4.728 44.678 4.728 C 42.11 4.728 40.19 6.672 40.19 9.264 C 40.19 11.856 42.11 13.8 44.63 13.8 C 46.118 13.8 47.462 13.2 48.086 11.808 L 42.254 11.808 L 45.974 7.608 L 52.598 7.608 L 52.598 18.12 L 48.782 17.328 C 47.534 18.048 46.094 18.48 44.438 18.48 Z" />
+      <path fillRule="nonzero" d="M 63.147 18.48 C 57.963 18.48 53.547 14.688 53.547 9.264 C 53.547 3.768 57.963 0 63.147 0 C 68.331 0 72.747 3.768 72.747 9.264 C 72.747 14.688 68.331 18.48 63.147 18.48 Z M 63.147 13.776 C 65.739 13.776 67.659 11.832 67.659 9.24 C 67.659 6.648 65.739 4.704 63.147 4.704 C 60.555 4.704 58.635 6.648 58.635 9.24 C 58.635 11.832 60.555 13.776 63.147 13.776 Z" />
+    </svg>
   )
 }
 
 /** Cabecera: marca a la izquierda; lupa y menu (con punto lima si hay novedades) a la derecha. */
 export function Layout() {
   const hasUnread = useHasUnread()
+  const me = useCurrentUser().data
   return (
     <div className="flex min-h-dvh flex-col">
       <header className="sticky top-0 z-20 bg-pogo-50">
-        <div className="mx-auto flex h-14 max-w-[1120px] items-center justify-between px-4">
+        <div className="mx-auto flex h-14 max-w-[1120px] items-center justify-between px-4 md:h-24 md:max-w-[1256px]">
           <Link to="/" aria-label="Pogo, inicio" className="text-pogo-900 no-underline hover:no-underline">
             <Logo />
           </Link>
-          <nav aria-label="Principal" className="flex items-center gap-4 text-pogo-900">
-            <div className="mr-4 hidden items-center gap-6 md:flex">
-              {MENU_ITEMS.map((m) => (
+          <nav aria-label="Principal" className="flex items-center gap-4 text-pogo-900 md:gap-4">
+            <Link to="/buscar" aria-label="Buscar" className="text-pogo-900 transition-opacity hover:opacity-60">
+              <SearchIcon />
+            </Link>
+            <div className="hidden items-center gap-4 md:flex">
+              {me && (
+                <NavLink
+                  to="/perfil"
+                  end
+                  className="flex items-center gap-2 text-[14px] leading-[14px] font-semibold tracking-[0.3px] text-pogo-900 uppercase no-underline transition-opacity hover:no-underline hover:opacity-60"
+                >
+                  <span className="[&>span]:!size-8 [&>span]:!text-[14px] [&>span]:!leading-8">
+                    <Avatar user={me} size={32} />
+                  </span>
+                  <span className="underline">{me.username}</span>
+                </NavLink>
+              )}
+              {MENU_ITEMS.filter((m) => m.label !== 'Profile').map((m) => (
                 <NavLink
                   key={m.to}
                   to={m.to}
                   end
                   className={({ isActive }) =>
-                    `relative text-[12px] leading-3 font-semibold uppercase no-underline hover:no-underline ${
-                      isActive ? 'text-pogo-900' : 'text-pogo-500'
+                    `relative text-[14px] leading-[14px] font-semibold tracking-[0.3px] text-pogo-900 uppercase no-underline transition-opacity hover:no-underline hover:opacity-60 ${
+                      isActive ? '!underline underline-offset-4' : ''
                     }`
                   }
                 >
                   {m.label}
-                  {m.label === 'Activity' && hasUnread && <Dot className="absolute -top-1 -right-3" />}
+                  {m.label === 'Activity' && hasUnread && <Dot className="absolute -top-1.5 -right-2.5" />}
                 </NavLink>
               ))}
             </div>
-            <Link to="/buscar" aria-label="Buscar" className="text-pogo-900">
-              <SearchIcon />
-            </Link>
             <Link
               to="/menu"
               aria-label={hasUnread ? 'Menú, hay novedades' : 'Menú'}

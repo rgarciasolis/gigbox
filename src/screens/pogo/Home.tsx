@@ -34,12 +34,14 @@ export function HomeLayout() {
   const city = f?.city ?? me.data?.city ?? ''
   return (
     <>
-      <Light>
-        <PogoTabs items={TABS} variant="wide" />
-        <div className="mt-8 flex flex-col gap-2">
-          <div className="flex items-center justify-between">
-            <PageTitle>{city ? `${city} Counter` : 'Counter'}</PageTitle>
-            <Link to="/perfil/ajustes" className="text-[14px] leading-3 font-semibold text-pogo-500 capitalize underline">
+      <Light className="flex flex-col">
+        <div className="md:order-2 md:mt-10">
+          <PogoTabs items={TABS} variant="wide" />
+        </div>
+        <div className="mt-8 flex flex-col gap-2 md:order-1 md:mt-0 md:gap-4">
+          <div className="flex items-center justify-between md:items-end">
+            <PageTitle>{city ? `${city} Gigs` : 'Gigs'}</PageTitle>
+            <Link to="/perfil/ajustes" className="text-[14px] leading-3 font-semibold text-pogo-500 capitalize underline transition-colors hover:text-pogo-900 md:pb-1">
               Change city
             </Link>
           </div>
@@ -89,7 +91,7 @@ function useFeed() {
 export function HomeConcerts() {
   const f = useFeed()
   return (
-    <div className="md:grid md:grid-cols-2 md:gap-x-16">
+    <div>
       <Section title="Latest gigs added by your friends" to="/actividad/wishlists">
         {!f.hasContacts ? (
           <EmptyNote>
@@ -105,7 +107,7 @@ export function HomeConcerts() {
           </ul>
         )}
       </Section>
-      <PanelRule className="md:hidden" />
+      <PanelRule />
       <div className="md:pt-0">
         <Section title="Latest gigs in your city" to={`/buscar/gigs?city=${encodeURIComponent(f.city)}`}>
           {f.latestInCity.length === 0 ? (
@@ -126,7 +128,7 @@ export function HomeConcerts() {
 export function HomeReviews() {
   const f = useFeed()
   return (
-    <div className="md:grid md:grid-cols-2 md:gap-x-16">
+    <div>
       <Section title="Latest reviews added by your friends" to="/actividad/resenas">
         {!f.hasContacts ? (
           <EmptyNote>
@@ -135,19 +137,19 @@ export function HomeReviews() {
         ) : f.friendsReviews.length === 0 ? (
           <EmptyNote>Tus contactos no han escrito reseñas recientemente.</EmptyNote>
         ) : (
-          <ul className="m-0 flex list-none flex-col gap-6 p-0">
+          <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-12">
             {f.friendsReviews.map((r) => (
               <ReviewItem key={r.attendance.id} r={r} />
             ))}
           </ul>
         )}
       </Section>
-      <PanelRule className="md:hidden" />
+      <PanelRule />
       <Section title="Popular reviews" to="/actividad/resenas">
         {f.popularReviews.length === 0 ? (
           <EmptyNote>Aún no hay reseñas.</EmptyNote>
         ) : (
-          <ul className="m-0 flex list-none flex-col gap-6 p-0">
+          <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-12">
             {f.popularReviews.map((r) => (
               <ReviewItem key={r.attendance.id} r={r} />
             ))}

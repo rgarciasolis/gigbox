@@ -34,12 +34,14 @@ function Resumen({ userId }: { userId: string }) {
     <Async query={q}>
       {(p) => (
         <>
-          <Light className="!pt-8">
+          <Light className="!pt-8 md:!pt-10">
             <div className="flex flex-col gap-4">
-              <div className="flex items-center gap-2">
-                <Avatar user={p.user} size={62} />
-                <div className="flex min-w-0 flex-1 flex-col gap-2">
-                  <p className="m-0 truncate text-[20px] leading-6 font-semibold tracking-[-0.4px] text-pogo-900">
+              <div className="flex items-center gap-2 md:gap-6">
+                <span className="md:[&>span]:!size-20 md:[&>span]:!text-[24px] md:[&>span]:!leading-[80px]">
+                  <Avatar user={p.user} size={62} />
+                </span>
+                <div className="flex min-w-0 flex-1 flex-col gap-2 md:flex-row md:items-center md:justify-between md:gap-6">
+                  <p className="m-0 truncate text-[20px] leading-6 font-semibold tracking-[-0.4px] text-pogo-900 md:text-[24px]">
                     @{p.user.username}
                   </p>
                   <div className="flex items-center gap-4">
@@ -50,23 +52,25 @@ function Resumen({ userId }: { userId: string }) {
                 </div>
               </div>
               <div className="flex flex-col gap-2 text-pogo-900">
-                <p className="m-0 text-[16px] leading-[19px]">
+                <p className="m-0 text-[16px] leading-[19px] md:text-[18px] md:leading-6">
                   {p.user.displayName} · {p.user.city}
                 </p>
-                {p.user.bio && <p className="m-0 text-[14px] leading-[19px]">{p.user.bio}</p>}
+                {p.user.bio && (
+                  <p className="m-0 text-[14px] leading-[19px] md:max-w-[500px] md:text-[16px] md:leading-6">{p.user.bio}</p>
+                )}
               </div>
             </div>
           </Light>
           <DarkPanel pt="pt-[38px]">
-            <div className="md:grid md:grid-cols-2 md:gap-x-16">
+            <div>
               <div>
-                <Section title="Favorites" arrow={false} gap="gap-6" listTop="mt-4">
+                <Section title="Favorites" arrow={false} gap="gap-6" listTop="mt-4 md:mt-8">
                   {editing ? (
                     <FavoritesEditor onDone={() => setEditing(false)} />
                   ) : p.favorites.length === 0 ? (
                     <EmptyNote>Todavía no has elegido favoritos.</EmptyNote>
                   ) : (
-                    <ul className="m-0 flex list-none flex-col gap-6 p-0">
+                    <ul className="m-0 flex list-none flex-col gap-6 p-0 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-1">
                       {p.favorites.map((s) => (
                         <TextGigRow key={s.gig.id} s={s} />
                       ))}
@@ -82,16 +86,16 @@ function Resumen({ userId }: { userId: string }) {
                     Editar favoritos
                   </button>
                 )}
-                <PanelRule className="md:hidden" />
+                <PanelRule />
               </div>
               <div>
-                <Section title="Recent gigs" to="/perfil/historico" listTop="mt-4">
+                <Section title="Recent gigs" to="/perfil/historico" listTop="mt-4 md:mt-8">
                   {p.latest.length === 0 ? (
                     <EmptyNote>Todavía no has registrado conciertos.</EmptyNote>
                   ) : (
                     <ul className="m-0 flex list-none flex-col gap-6 p-0">
                       {p.latest.map((s) => (
-                        <TextGigRow key={s.gig.id} s={s} />
+                        <TextGigRow key={s.gig.id} s={s} chevron />
                       ))}
                     </ul>
                   )}
