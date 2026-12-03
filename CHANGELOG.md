@@ -1,5 +1,10 @@
 # Changelog
 
+## Títulos de sección con enlace (2026-12-03)
+
+- Título con enlace: en reposo, texto gris con flecha lima; al pasar el cursor, el texto pasa a lima (Figma "Frame 120/121").
+- Título sin enlace: sin flecha ni hover, solo texto gris.
+
 ## Artistas separados, Activity a 14 px y acciones de la ficha (2026-12-03)
 
 - Importación del Excel: los artistas se separan también por "," y por "con" (fuera de paréntesis y corchetes), además de "+". Ej.: "Ernesto Artillo con Rocío Molina, Niño de Elche, ..." pasa a ser un cartel de varios artistas. Se descartan "etc." y los "y/and" sobrantes al inicio de un trozo. Excepción: "Kitty, Daisy and Lewis". Algunos nombres de eventos que no son artistas (títulos largos con coma) se parten también; los "y" no se separan porque hay muchos grupos con "y" en el nombre.
