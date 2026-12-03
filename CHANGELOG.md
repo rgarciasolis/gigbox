@@ -1,5 +1,10 @@
 # Changelog
 
+## Venues: sin municipios apuntados como sala (2026-12-03)
+
+- El listado de Venues ya no incluye entradas que son un municipio y no una sala (nombre igual al de una ciudad del catálogo o vacío: "Bilbao", "Barcelona", "Granollers", "Chapinería", "????"...). Son 27 de 1.023 en el conjunto reales; el listado queda en 996 salas.
+- Los conciertos que tenían ese "lugar" (121) se mantienen en el catálogo y en las búsquedas; solo desaparece la sala falsa del listado. Una sala real que tenga el nombre de una ciudad quedaría oculta (no hay ninguna ahora).
+
 ## Venues: buscador por país y ciudad (2026-12-03)
 
 - Nueva pantalla `/venues` (destino Venues del menú y de la cabecera): selectores de país y ciudad arriba y, debajo, el listado de salas (nombre, ciudad y país) con enlace a la ficha de sala y "Mostrar más" de 30 en 30.

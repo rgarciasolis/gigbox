@@ -6,6 +6,13 @@ import { useCurrentUser, useFacets } from '@/queries'
 
 const PAGE = 30
 
+const key = (s: string) =>
+  s
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '')
+
 /**
  * Pantalla Venues: pais y ciudad y, debajo, el listado de salas. Al abrirla se precargan la ciudad del usuario
  * y su pais; se pueden vaciar para ver todas las salas.
@@ -44,7 +51,13 @@ export function BuscarVenues() {
   const cities = [...new Set(all.filter((v) => !country || v.country === country).map((v) => v.city))].sort((a, b) =>
     a.localeCompare(b, 'es'),
   )
-  const list = all.filter((v) => (!country || v.country === country) && (!city || v.city === city))
+  // Los datos importados traen municipios apuntados como si fueran una sala ("Bilbao", "Chapinería", "????"):
+  // no son salas reales, asi que no se listan (sus conciertos siguen en el catalogo).
+  const cityKeys = new Set(all.map((v) => key(v.city)))
+  const isPlace = (name: string) => !key(name) || cityKeys.has(key(name))
+  const list = all.filter(
+    (v) => !isPlace(v.name) && (!country || v.country === country) && (!city || v.city === city),
+  )
 
   return (
     <>
