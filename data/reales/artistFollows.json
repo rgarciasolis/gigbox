@@ -1,1012 +1,952 @@
 [
  {
   "userId": "a2849d73-eb43-48a9-87d0-90402c802d7c",
+  "artistId": "6581c7a2-621f-4f5b-90a9-0af0156c5ee9",
+  "createdMinOffset": -116558
+ },
+ {
+  "userId": "a2849d73-eb43-48a9-87d0-90402c802d7c",
   "artistId": "47c305ae-6852-4d5b-b077-f0a654acf3b6",
-  "createdMinOffset": -165403
+  "createdMinOffset": -153324
  },
  {
   "userId": "a2849d73-eb43-48a9-87d0-90402c802d7c",
-  "artistId": "ffebad9b-1670-465a-a18a-d1cc082d03ea",
-  "createdMinOffset": -212701
+  "artistId": "ac0d84dc-903a-459f-97d6-684c118d3ac1",
+  "createdMinOffset": -202889
  },
  {
   "userId": "a2849d73-eb43-48a9-87d0-90402c802d7c",
-  "artistId": "a7770037-2c28-4782-9685-6ee7248e4e15",
-  "createdMinOffset": -192308
+  "artistId": "717d54c4-1eca-455c-936e-627df73813f2",
+  "createdMinOffset": -117190
  },
  {
   "userId": "a2849d73-eb43-48a9-87d0-90402c802d7c",
-  "artistId": "df9aef73-f730-4df7-80c9-06c33d945655",
-  "createdMinOffset": -233264
+  "artistId": "fe895831-9778-4264-862a-2686becc14ab",
+  "createdMinOffset": -138111
  },
  {
   "userId": "a2849d73-eb43-48a9-87d0-90402c802d7c",
-  "artistId": "1d18822a-fc65-43fa-acc3-d46d6213d632",
-  "createdMinOffset": -28689
+  "artistId": "9a200269-7e15-475d-8dc6-1e309cae7600",
+  "createdMinOffset": -120164
  },
  {
   "userId": "a2849d73-eb43-48a9-87d0-90402c802d7c",
-  "artistId": "9bed9f3c-5f3b-4677-bbce-02cf6032a877",
-  "createdMinOffset": -25335
+  "artistId": "027a9780-2ee1-413a-ab1a-b1bfa235f72a",
+  "createdMinOffset": -18163
  },
  {
   "userId": "a2849d73-eb43-48a9-87d0-90402c802d7c",
-  "artistId": "10d3cbfa-8908-417a-b6bb-d194f697cb52",
-  "createdMinOffset": -139913
- },
- {
-  "userId": "a2849d73-eb43-48a9-87d0-90402c802d7c",
-  "artistId": "9e48948d-124a-436c-800e-232c392bbedd",
-  "createdMinOffset": -134055
+  "artistId": "29f764e9-6fc6-4a54-a42c-8af253a3f0fd",
+  "createdMinOffset": -70402
  },
  {
   "userId": "3a34bd83-441a-4abe-8f6f-210579e1be4b",
-  "artistId": "aabe54f6-daf8-4875-a13a-945a7e98a50e",
-  "createdMinOffset": -227457
+  "artistId": "81082a6d-4e0b-4612-9568-ed96eeb37d5e",
+  "createdMinOffset": -15165
  },
  {
   "userId": "3a34bd83-441a-4abe-8f6f-210579e1be4b",
-  "artistId": "7dd09ab5-3ed6-4dc3-8f2c-22c22f8e9b67",
-  "createdMinOffset": -50111
+  "artistId": "ce0df994-377f-4fc5-8411-285ed9a06941",
+  "createdMinOffset": -150738
  },
  {
   "userId": "3a34bd83-441a-4abe-8f6f-210579e1be4b",
-  "artistId": "1e662097-f6f9-4ed6-b67b-8b4699916b44",
-  "createdMinOffset": -35606
+  "artistId": "b7571d64-e4ec-4667-a598-98f69e4c90ff",
+  "createdMinOffset": -190211
  },
  {
   "userId": "3a34bd83-441a-4abe-8f6f-210579e1be4b",
-  "artistId": "2aa14669-0e0b-4389-b492-a17e4b6e216f",
-  "createdMinOffset": -169091
- },
- {
-  "userId": "3a34bd83-441a-4abe-8f6f-210579e1be4b",
-  "artistId": "fabb1c50-8890-4ef3-a520-0a5ba76f1de6",
-  "createdMinOffset": -116194
- },
- {
-  "userId": "3a34bd83-441a-4abe-8f6f-210579e1be4b",
-  "artistId": "510479d6-f275-4838-84f6-698c17b80085",
-  "createdMinOffset": -97195
- },
- {
-  "userId": "3a34bd83-441a-4abe-8f6f-210579e1be4b",
-  "artistId": "0ba9ee4f-8875-4cc7-8e13-bdaa8a8d213b",
-  "createdMinOffset": -282275
- },
- {
-  "userId": "3a34bd83-441a-4abe-8f6f-210579e1be4b",
-  "artistId": "137138f5-baf7-4492-977f-a27f8e09e22d",
-  "createdMinOffset": -208286
- },
- {
-  "userId": "3a34bd83-441a-4abe-8f6f-210579e1be4b",
-  "artistId": "98a32b0e-c111-4302-8ae9-6e83873eb77b",
-  "createdMinOffset": -6203
- },
- {
-  "userId": "3a34bd83-441a-4abe-8f6f-210579e1be4b",
-  "artistId": "9c946cf6-05a5-4fa4-8c93-1f147e178cfe",
-  "createdMinOffset": -28984
+  "artistId": "19a02844-9112-45f3-b1e3-ca093a4089ae",
+  "createdMinOffset": -189627
  },
  {
   "userId": "e69595b4-7dbf-4e68-91b5-ce17d2f2bb36",
-  "artistId": "b291da1b-0982-4fc2-832e-c26a5fcc11b2",
-  "createdMinOffset": -85951
+  "artistId": "8a2d5e89-2fa4-4b74-af94-9f031bb94cb4",
+  "createdMinOffset": -270438
  },
  {
   "userId": "e69595b4-7dbf-4e68-91b5-ce17d2f2bb36",
-  "artistId": "edbf9ef3-a61d-4287-9b54-db392fb018b2",
-  "createdMinOffset": -56587
+  "artistId": "4e4d9db4-f7dc-4c49-994f-f229cac6ec70",
+  "createdMinOffset": -84956
  },
  {
   "userId": "e69595b4-7dbf-4e68-91b5-ce17d2f2bb36",
-  "artistId": "2ade3692-9bf2-4919-a90b-79f28f5a5b38",
-  "createdMinOffset": -47086
+  "artistId": "b9207da9-99a9-4bdb-9a20-8166dbfda80a",
+  "createdMinOffset": -205156
+ },
+ {
+  "userId": "e69595b4-7dbf-4e68-91b5-ce17d2f2bb36",
+  "artistId": "91f19d35-0c85-4607-be81-462832aa44bf",
+  "createdMinOffset": -116328
+ },
+ {
+  "userId": "e69595b4-7dbf-4e68-91b5-ce17d2f2bb36",
+  "artistId": "8729e822-6674-4d0c-b849-fa5930162e82",
+  "createdMinOffset": -287782
+ },
+ {
+  "userId": "e69595b4-7dbf-4e68-91b5-ce17d2f2bb36",
+  "artistId": "e4c1e75e-30b6-4428-8b59-e3ee9cca248e",
+  "createdMinOffset": -178377
  },
  {
   "userId": "5c62d50b-aee3-4972-8bb4-4503f9f22846",
-  "artistId": "ca47e559-6a35-4246-b264-fa90b3000bf5",
-  "createdMinOffset": -122389
+  "artistId": "a6d6095c-00ad-4f05-b4e6-9e5c840db79f",
+  "createdMinOffset": -128902
  },
  {
   "userId": "5c62d50b-aee3-4972-8bb4-4503f9f22846",
-  "artistId": "f8db6e76-2893-45ce-9c72-186f111d463a",
-  "createdMinOffset": -98820
+  "artistId": "a4a07528-0362-421d-8acc-bcbd3eb183bb",
+  "createdMinOffset": -24618
  },
  {
   "userId": "5c62d50b-aee3-4972-8bb4-4503f9f22846",
-  "artistId": "17de7858-9e41-48e3-811b-f6372091c7ac",
-  "createdMinOffset": -98937
+  "artistId": "d05aab39-54d8-48ed-91ee-86c0a9097f59",
+  "createdMinOffset": -243755
  },
  {
   "userId": "5c62d50b-aee3-4972-8bb4-4503f9f22846",
-  "artistId": "22360cca-d185-41bc-87b4-1382620eb0f5",
-  "createdMinOffset": -194730
+  "artistId": "db7a43b4-25e2-42b2-a184-26a156571da2",
+  "createdMinOffset": -217088
  },
  {
   "userId": "5c62d50b-aee3-4972-8bb4-4503f9f22846",
-  "artistId": "727b78ea-89d1-431e-b1b4-70e2288a204f",
-  "createdMinOffset": -84861
+  "artistId": "61f20762-2e09-4caf-b78d-704e18e75737",
+  "createdMinOffset": -133873
  },
  {
   "userId": "5c62d50b-aee3-4972-8bb4-4503f9f22846",
-  "artistId": "d3885a0c-2708-4785-81b7-aa51cec098d7",
-  "createdMinOffset": -44917
+  "artistId": "4eb89420-7469-4751-8d32-b1f2306e5dbf",
+  "createdMinOffset": -190470
+ },
+ {
+  "userId": "5c62d50b-aee3-4972-8bb4-4503f9f22846",
+  "artistId": "ee559bf3-5642-492b-ac2e-c29e7f8910e1",
+  "createdMinOffset": -183211
+ },
+ {
+  "userId": "5c62d50b-aee3-4972-8bb4-4503f9f22846",
+  "artistId": "aa103880-499d-409a-aa7e-839e246d4e41",
+  "createdMinOffset": -93329
  },
  {
   "userId": "57989354-5a32-4b51-9093-76bec72d8de7",
-  "artistId": "e85d5b5d-4640-4c4e-8825-5b07d5034812",
-  "createdMinOffset": -147351
+  "artistId": "fe2eedb5-0f72-4ee8-8e09-198c6c3dd9c3",
+  "createdMinOffset": -178649
  },
  {
   "userId": "57989354-5a32-4b51-9093-76bec72d8de7",
-  "artistId": "7d8ad44c-21ac-49ff-9013-ebbdea3349e8",
-  "createdMinOffset": -119476
+  "artistId": "3e86af24-300e-477f-bd9f-adf7c7f8407a",
+  "createdMinOffset": -19225
  },
  {
   "userId": "57989354-5a32-4b51-9093-76bec72d8de7",
-  "artistId": "efb784fb-7745-495a-a19c-f8dcb3e76afb",
-  "createdMinOffset": -112715
- },
- {
-  "userId": "57989354-5a32-4b51-9093-76bec72d8de7",
-  "artistId": "8fbb0d4f-e17f-42d2-847d-5f152d0ba29c",
-  "createdMinOffset": -248769
- },
- {
-  "userId": "57989354-5a32-4b51-9093-76bec72d8de7",
-  "artistId": "1316f21e-59ef-4bc3-b6d1-b6d04436dad4",
-  "createdMinOffset": -139421
+  "artistId": "3211b9dc-2fb4-4bae-a192-6af3255627b4",
+  "createdMinOffset": -3601
  },
  {
   "userId": "f7ddb012-8acf-4dad-b957-ea5fa5d2501a",
-  "artistId": "85b31307-32dc-49b3-80c4-598b0c2267bf",
-  "createdMinOffset": -72719
+  "artistId": "f72bd8bf-39c4-46f8-8a1f-d105834274e8",
+  "createdMinOffset": -9487
  },
  {
   "userId": "f7ddb012-8acf-4dad-b957-ea5fa5d2501a",
-  "artistId": "207c061d-9606-4c18-b500-be377597199a",
-  "createdMinOffset": -256193
+  "artistId": "05d4f33c-9235-45e2-8607-2b9fa75e7107",
+  "createdMinOffset": -71878
  },
  {
   "userId": "f7ddb012-8acf-4dad-b957-ea5fa5d2501a",
-  "artistId": "fc643ec2-7908-4d28-a8e0-c5b83f84d4a7",
-  "createdMinOffset": -105718
+  "artistId": "d15d6382-1a93-4a62-bfcc-9d0b17a6b11b",
+  "createdMinOffset": -52610
  },
  {
   "userId": "f7ddb012-8acf-4dad-b957-ea5fa5d2501a",
-  "artistId": "d0187813-7a18-4fb1-bceb-d23ef0337b56",
-  "createdMinOffset": -185
+  "artistId": "e71c2daf-46ac-459e-94e2-54942367d1fc",
+  "createdMinOffset": -89961
  },
  {
   "userId": "f7ddb012-8acf-4dad-b957-ea5fa5d2501a",
-  "artistId": "be4800a7-8b46-40c1-a5eb-75e46ddb3abb",
-  "createdMinOffset": -279002
- },
- {
-  "userId": "f7ddb012-8acf-4dad-b957-ea5fa5d2501a",
-  "artistId": "c41700f9-7279-4c68-bbcd-6da20fb24d53",
-  "createdMinOffset": -54032
- },
- {
-  "userId": "f7ddb012-8acf-4dad-b957-ea5fa5d2501a",
-  "artistId": "6f5304ab-5f0b-440a-8317-427327ef173d",
-  "createdMinOffset": -188471
- },
- {
-  "userId": "f7ddb012-8acf-4dad-b957-ea5fa5d2501a",
-  "artistId": "4d42c3d5-fab7-42ea-8350-e07235df4dbf",
-  "createdMinOffset": -22562
- },
- {
-  "userId": "f7ddb012-8acf-4dad-b957-ea5fa5d2501a",
-  "artistId": "20c16ee7-9260-4496-bc8a-91d73000a499",
-  "createdMinOffset": -55365
+  "artistId": "3448d6fd-1ab3-4899-bdb3-2934fb24ec67",
+  "createdMinOffset": -119639
  },
  {
   "userId": "420479bc-c3a8-4777-9542-8488a6202f1d",
-  "artistId": "69a37abf-d3b5-4ddf-a833-0cd64c783f45",
-  "createdMinOffset": -209772
+  "artistId": "656d9ff8-52f4-4277-ba31-b1276224616a",
+  "createdMinOffset": -177868
  },
  {
   "userId": "420479bc-c3a8-4777-9542-8488a6202f1d",
-  "artistId": "cb18ec68-1aa6-4266-9d4b-56b9185cf94e",
-  "createdMinOffset": -266718
+  "artistId": "86207fb7-0514-41c4-b756-3e6385a11852",
+  "createdMinOffset": -267258
  },
  {
   "userId": "420479bc-c3a8-4777-9542-8488a6202f1d",
-  "artistId": "1d2a3ddd-163d-43ee-8bb8-c925a78cfe70",
-  "createdMinOffset": -228770
+  "artistId": "87ff29c6-fe5f-4080-af5b-80d61dc1db09",
+  "createdMinOffset": -264299
  },
  {
   "userId": "420479bc-c3a8-4777-9542-8488a6202f1d",
-  "artistId": "bd986187-4f33-4fb8-abaf-46c2f4b3e09d",
-  "createdMinOffset": -93659
+  "artistId": "a162cbc1-c3e1-48e5-878b-7fe2aedc62b7",
+  "createdMinOffset": -38242
  },
  {
   "userId": "420479bc-c3a8-4777-9542-8488a6202f1d",
-  "artistId": "f8626c98-37f1-425c-8246-76dc916cef90",
-  "createdMinOffset": -141628
- },
- {
-  "userId": "420479bc-c3a8-4777-9542-8488a6202f1d",
-  "artistId": "40333817-8b7c-4816-9503-4662fa07f64e",
-  "createdMinOffset": -258703
- },
- {
-  "userId": "420479bc-c3a8-4777-9542-8488a6202f1d",
-  "artistId": "d2726b71-ad50-480b-8994-3f3ee85f32a6",
-  "createdMinOffset": -99676
+  "artistId": "4a67c532-9b78-4680-a904-5607a8b150e7",
+  "createdMinOffset": -279057
  },
  {
   "userId": "3b91fcac-8c82-4110-9aa8-f0654d83ff48",
-  "artistId": "8fb6d63e-5241-4f6f-92a3-72842bc310c0",
-  "createdMinOffset": -139409
+  "artistId": "13d2dacd-98e0-42e8-b37b-8a73bc34b978",
+  "createdMinOffset": -26138
  },
  {
   "userId": "3b91fcac-8c82-4110-9aa8-f0654d83ff48",
-  "artistId": "8aa62f5d-6237-424f-8055-8198aea7e2f5",
-  "createdMinOffset": -63594
+  "artistId": "88701c6e-c372-4a05-93d3-42c42f7c83cb",
+  "createdMinOffset": -164288
  },
  {
   "userId": "3b91fcac-8c82-4110-9aa8-f0654d83ff48",
-  "artistId": "e94817b3-43c8-4542-b2d9-52f3c06cbfa8",
-  "createdMinOffset": -139564
+  "artistId": "a047fea8-7ebf-4947-9530-3720e10e1103",
+  "createdMinOffset": -244120
  },
  {
   "userId": "3b91fcac-8c82-4110-9aa8-f0654d83ff48",
-  "artistId": "92aa17fe-43f5-484c-8c1a-342f3037ef1e",
-  "createdMinOffset": -17711
- },
- {
-  "userId": "3b91fcac-8c82-4110-9aa8-f0654d83ff48",
-  "artistId": "e2063818-0bfd-46d8-bb1f-0758968f1862",
-  "createdMinOffset": -83586
+  "artistId": "3a14ef04-b7f9-41c2-bc50-58fcc09ba55c",
+  "createdMinOffset": -49073
  },
  {
   "userId": "7c8a88ff-c4aa-4d6e-9e65-8d9db24f74ac",
-  "artistId": "b9281ade-5cdf-446e-a976-6486676369b9",
-  "createdMinOffset": -246508
+  "artistId": "8ec33516-90ba-4ee0-858a-86d91f21ed7b",
+  "createdMinOffset": -54753
  },
  {
   "userId": "7c8a88ff-c4aa-4d6e-9e65-8d9db24f74ac",
-  "artistId": "9dcea52f-6ddd-406d-9f9c-2f686db7788a",
-  "createdMinOffset": -109599
+  "artistId": "1eb893f9-7a3b-4b83-b93d-02e10342c4af",
+  "createdMinOffset": -198771
  },
  {
   "userId": "7c8a88ff-c4aa-4d6e-9e65-8d9db24f74ac",
-  "artistId": "231fc95b-6aba-4ce3-b5ae-69635d5b793a",
-  "createdMinOffset": -57597
+  "artistId": "4187e213-4c8c-41f1-85c0-f688485c8df0",
+  "createdMinOffset": -15913
  },
  {
   "userId": "7c8a88ff-c4aa-4d6e-9e65-8d9db24f74ac",
-  "artistId": "337185cb-a403-4776-99ef-cb5d5cf8e892",
-  "createdMinOffset": -229040
+  "artistId": "0ac26de4-c3f5-443d-9339-0f887fd9b1b5",
+  "createdMinOffset": -271704
  },
  {
   "userId": "7c8a88ff-c4aa-4d6e-9e65-8d9db24f74ac",
-  "artistId": "b25bf2fb-146a-4646-b0d3-8992f874673f",
-  "createdMinOffset": -287310
+  "artistId": "cc0e3237-b8dd-4bca-b413-8525359e1e04",
+  "createdMinOffset": -103611
  },
  {
   "userId": "7c8a88ff-c4aa-4d6e-9e65-8d9db24f74ac",
-  "artistId": "ea59a8ad-e638-4c81-a34e-5cecb1d6a038",
-  "createdMinOffset": -149902
+  "artistId": "3528489c-61be-4fd3-a1e9-79c256522e50",
+  "createdMinOffset": -243914
+ },
+ {
+  "userId": "7c8a88ff-c4aa-4d6e-9e65-8d9db24f74ac",
+  "artistId": "7e66f100-819b-4956-b0fa-761e2a057ab5",
+  "createdMinOffset": -184014
+ },
+ {
+  "userId": "7c8a88ff-c4aa-4d6e-9e65-8d9db24f74ac",
+  "artistId": "33e5908f-cdc9-4535-8784-fef1078e982a",
+  "createdMinOffset": -256933
  },
  {
   "userId": "717ea679-b802-4116-bda1-04b4daee51a3",
-  "artistId": "20a0d030-9317-447c-b5e5-c84a64aaebb7",
-  "createdMinOffset": -108046
+  "artistId": "ba579177-1c76-4f38-be3b-79018b36fe75",
+  "createdMinOffset": -59824
  },
  {
   "userId": "717ea679-b802-4116-bda1-04b4daee51a3",
-  "artistId": "a4befca3-862f-48b3-b649-3cfae4f76bba",
-  "createdMinOffset": -66687
+  "artistId": "7cd70c1d-ab60-4413-81d5-017571a988e0",
+  "createdMinOffset": -241886
  },
  {
   "userId": "717ea679-b802-4116-bda1-04b4daee51a3",
-  "artistId": "6bf9b4eb-1a05-47e0-8341-5d1ec0ecddab",
-  "createdMinOffset": -278429
+  "artistId": "301da664-6928-4223-926c-2644f1d37449",
+  "createdMinOffset": -233911
  },
  {
   "userId": "717ea679-b802-4116-bda1-04b4daee51a3",
-  "artistId": "91e859e8-2bba-48d4-837c-16fb7fd9a43e",
-  "createdMinOffset": -105240
+  "artistId": "243ff13f-4666-44be-bdfb-abe1a5705113",
+  "createdMinOffset": -137794
  },
  {
   "userId": "717ea679-b802-4116-bda1-04b4daee51a3",
-  "artistId": "ee568803-7043-47db-ba1d-4e64d0a78701",
-  "createdMinOffset": -56820
+  "artistId": "6213e29d-a9bb-4fcb-928c-cb220b8fda35",
+  "createdMinOffset": -286829
  },
  {
   "userId": "717ea679-b802-4116-bda1-04b4daee51a3",
-  "artistId": "075fcc6a-9125-482c-9fd1-9d44c5bb366f",
-  "createdMinOffset": -80634
+  "artistId": "9176f932-0845-4cd3-93b7-d3bf01d6a142",
+  "createdMinOffset": -53924
  },
  {
   "userId": "717ea679-b802-4116-bda1-04b4daee51a3",
-  "artistId": "3d0cb60d-1d61-478e-89cb-1bd48ee334f5",
-  "createdMinOffset": -210017
+  "artistId": "63f4fbee-959d-4126-afe1-65cf8a8a3eff",
+  "createdMinOffset": -265053
  },
  {
   "userId": "717ea679-b802-4116-bda1-04b4daee51a3",
-  "artistId": "6a16c53e-a5dc-4bcd-8079-4f351def9094",
-  "createdMinOffset": -230282
- },
- {
-  "userId": "717ea679-b802-4116-bda1-04b4daee51a3",
-  "artistId": "4fec9989-69bd-4a5f-8fe7-a1e973f1eb07",
-  "createdMinOffset": -208522
- },
- {
-  "userId": "717ea679-b802-4116-bda1-04b4daee51a3",
-  "artistId": "46679a50-0f77-4573-a1b8-8c77f3d61d0c",
-  "createdMinOffset": -136169
+  "artistId": "609b8f75-7230-43e4-8164-e4414ac24cf1",
+  "createdMinOffset": -95278
  },
  {
   "userId": "91cbe100-533f-49d5-a0bc-63c821c6dc7f",
-  "artistId": "c18b3447-0d6e-4b53-8bcd-383d1ce7bf07",
-  "createdMinOffset": -80827
+  "artistId": "0119a041-b168-400a-9e4c-6f4964503577",
+  "createdMinOffset": -115038
  },
  {
   "userId": "91cbe100-533f-49d5-a0bc-63c821c6dc7f",
-  "artistId": "e2a65927-22e1-4eab-b9a7-6af128e5eeb8",
-  "createdMinOffset": -226505
+  "artistId": "6746d7a9-12ff-4dac-afbd-da951e5c033f",
+  "createdMinOffset": -286350
  },
  {
   "userId": "91cbe100-533f-49d5-a0bc-63c821c6dc7f",
-  "artistId": "647cbb95-08f2-42b9-856c-417f029df3b6",
-  "createdMinOffset": -60411
- },
- {
-  "userId": "91cbe100-533f-49d5-a0bc-63c821c6dc7f",
-  "artistId": "352470a1-186b-4ac2-865b-5309203eb5cf",
-  "createdMinOffset": -204622
- },
- {
-  "userId": "91cbe100-533f-49d5-a0bc-63c821c6dc7f",
-  "artistId": "afc5a198-57ca-476e-a68d-c5752052f00f",
-  "createdMinOffset": -266531
- },
- {
-  "userId": "91cbe100-533f-49d5-a0bc-63c821c6dc7f",
-  "artistId": "a68f22e3-f958-4808-b7b9-7c724adee5eb",
-  "createdMinOffset": -8311
- },
- {
-  "userId": "91cbe100-533f-49d5-a0bc-63c821c6dc7f",
-  "artistId": "05f49b4a-14f1-494e-bcd7-171b1d6efdd4",
-  "createdMinOffset": -162170
- },
- {
-  "userId": "91cbe100-533f-49d5-a0bc-63c821c6dc7f",
-  "artistId": "772be909-cc22-4618-bcf7-b286025c9d3a",
-  "createdMinOffset": -110112
- },
- {
-  "userId": "91cbe100-533f-49d5-a0bc-63c821c6dc7f",
-  "artistId": "b5dc2133-767c-4510-83b4-52e334673233",
-  "createdMinOffset": -219238
+  "artistId": "f7363b78-116b-4d1d-b7a3-c1db0173f665",
+  "createdMinOffset": -110960
  },
  {
   "userId": "32a983e8-b0f9-4405-ac4d-72a83d12f378",
-  "artistId": "67b7b3a7-38df-40a5-aec4-4967aeb7fde5",
-  "createdMinOffset": -8232
+  "artistId": "300d5504-5c03-4615-9556-a114ed8edd14",
+  "createdMinOffset": -127874
  },
  {
   "userId": "32a983e8-b0f9-4405-ac4d-72a83d12f378",
-  "artistId": "f9297b6c-b8fb-4038-ad11-62670d6f016c",
-  "createdMinOffset": -74258
+  "artistId": "a906c271-8dff-4e65-b4e2-a5ea872c9f49",
+  "createdMinOffset": -82663
  },
  {
   "userId": "32a983e8-b0f9-4405-ac4d-72a83d12f378",
-  "artistId": "6b2d7d78-ac3a-4394-846c-1222c948aa59",
-  "createdMinOffset": -27216
+  "artistId": "e0f08bc0-b892-482b-ab6e-03cd21d0b781",
+  "createdMinOffset": -115604
  },
  {
   "userId": "32a983e8-b0f9-4405-ac4d-72a83d12f378",
-  "artistId": "65bc3d1a-b251-4d0b-ada3-c393741138d3",
-  "createdMinOffset": -39434
+  "artistId": "47f5a9e3-21db-417b-ac66-bed0d8b542d3",
+  "createdMinOffset": -40058
  },
  {
   "userId": "32a983e8-b0f9-4405-ac4d-72a83d12f378",
-  "artistId": "91e9d498-9a5d-46b7-b7b0-668bd441f3ea",
-  "createdMinOffset": -278450
+  "artistId": "09d6d893-37ea-4485-9963-c3297299b7bd",
+  "createdMinOffset": -57440
  },
  {
   "userId": "32a983e8-b0f9-4405-ac4d-72a83d12f378",
-  "artistId": "658f540a-1ce3-4612-b640-ae06a798a34f",
-  "createdMinOffset": -48089
- },
- {
-  "userId": "32a983e8-b0f9-4405-ac4d-72a83d12f378",
-  "artistId": "999379dc-036a-489b-a300-cbaf20633d0f",
-  "createdMinOffset": -87947
+  "artistId": "485b06f3-a524-48cc-b420-931f68fbd452",
+  "createdMinOffset": -27016
  },
  {
   "userId": "538c7747-0d56-4480-a1ec-ac098787790b",
-  "artistId": "d232127b-36a2-4985-844e-885986a9a101",
-  "createdMinOffset": -147482
+  "artistId": "f8dd08c7-c5f1-42ef-b618-9a810232b8a6",
+  "createdMinOffset": -29276
  },
  {
   "userId": "538c7747-0d56-4480-a1ec-ac098787790b",
-  "artistId": "e18d422a-04c5-4c0d-92c9-0c5b05d94b21",
-  "createdMinOffset": -157739
+  "artistId": "3190a88e-5d24-4e19-a87c-248ee540db77",
+  "createdMinOffset": -109344
  },
  {
   "userId": "538c7747-0d56-4480-a1ec-ac098787790b",
-  "artistId": "5ef5299d-9385-4a36-b64d-01dac071c5f3",
-  "createdMinOffset": -226436
- },
- {
-  "userId": "538c7747-0d56-4480-a1ec-ac098787790b",
-  "artistId": "efa20644-bd69-4a7f-82c3-0d9027eab8b1",
-  "createdMinOffset": -168811
- },
- {
-  "userId": "538c7747-0d56-4480-a1ec-ac098787790b",
-  "artistId": "e5b57f75-0c5a-404a-87b9-e5b441fe5287",
-  "createdMinOffset": -82669
- },
- {
-  "userId": "538c7747-0d56-4480-a1ec-ac098787790b",
-  "artistId": "b95c91e1-441e-4267-8dce-95a2c18a9490",
-  "createdMinOffset": -35255
- },
- {
-  "userId": "538c7747-0d56-4480-a1ec-ac098787790b",
-  "artistId": "9a738a85-8323-4931-9bdb-e64defc55995",
-  "createdMinOffset": -285943
+  "artistId": "0f821fbc-0568-401c-916f-4cc52ca3f82c",
+  "createdMinOffset": -281875
  },
  {
   "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
-  "artistId": "f0889f83-de78-4efc-b229-1f4839492216",
-  "createdMinOffset": -240578
+  "artistId": "ccbbf941-21f1-4b30-abd9-91c2acb7207b",
+  "createdMinOffset": -22693
  },
  {
   "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
-  "artistId": "e18d422a-04c5-4c0d-92c9-0c5b05d94b21",
-  "createdMinOffset": -174851
+  "artistId": "d9f1e9d7-5373-4b15-b676-2f7d288394ec",
+  "createdMinOffset": -150833
  },
  {
   "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
-  "artistId": "753d152e-7e69-41c8-9d60-694e9d4681df",
-  "createdMinOffset": -199413
- },
- {
-  "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
-  "artistId": "09927c03-a26d-4654-b77b-e5901e08c81d",
-  "createdMinOffset": -28706
- },
- {
-  "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
-  "artistId": "e173f34a-1aa4-4460-944b-9af1f1dc293b",
-  "createdMinOffset": -145855
- },
- {
-  "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
-  "artistId": "966bb8d1-97e4-48e0-809a-df62f9c89a55",
-  "createdMinOffset": -36685
- },
- {
-  "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
-  "artistId": "8ed58070-8555-424d-bf75-7222e3e5a02b",
-  "createdMinOffset": -36983
- },
- {
-  "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
-  "artistId": "7ef1bd6b-e342-40ab-82ab-7376245280c7",
-  "createdMinOffset": -47325
- },
- {
-  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
-  "artistId": "b750a93d-1935-425e-88e1-464153431ead",
-  "createdMinOffset": -58663
- },
- {
-  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
-  "artistId": "c1884846-2bda-4a8a-a813-15231e6ab7dd",
-  "createdMinOffset": -167257
- },
- {
-  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
-  "artistId": "b6f90ad5-15a3-41ff-9640-319c9cf94070",
-  "createdMinOffset": -169296
- },
- {
-  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
-  "artistId": "720c6ffa-b1db-4262-a67e-0007b0d96b23",
-  "createdMinOffset": -71709
- },
- {
-  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
-  "artistId": "ec59151b-5bbf-4a6b-8207-b7c7a59d8369",
-  "createdMinOffset": -57971
- },
- {
-  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
-  "artistId": "b58c15b7-f7d0-4402-a961-057a472ca152",
-  "createdMinOffset": -82522
- },
- {
-  "userId": "91ac69d6-92f2-4ab9-aaec-001e0080ba06",
-  "artistId": "ded9d796-836e-4769-818e-509ffd114ae3",
-  "createdMinOffset": -135297
- },
- {
-  "userId": "91ac69d6-92f2-4ab9-aaec-001e0080ba06",
-  "artistId": "ec59151b-5bbf-4a6b-8207-b7c7a59d8369",
-  "createdMinOffset": -162987
- },
- {
-  "userId": "91ac69d6-92f2-4ab9-aaec-001e0080ba06",
-  "artistId": "a606a059-2abf-4739-9a3a-22dfa684fcfd",
-  "createdMinOffset": -282106
- },
- {
-  "userId": "91ac69d6-92f2-4ab9-aaec-001e0080ba06",
-  "artistId": "5b65a738-e092-41b8-ba1b-d55a9c9a0918",
-  "createdMinOffset": -256623
- },
- {
-  "userId": "91ac69d6-92f2-4ab9-aaec-001e0080ba06",
-  "artistId": "0df8e870-6f28-462e-be70-d628bb2e76ec",
-  "createdMinOffset": -151724
- },
- {
-  "userId": "a9d96969-32bb-44ef-995a-feb5e8e325f8",
-  "artistId": "f6589f37-4865-4f5d-86cb-57f13826a041",
-  "createdMinOffset": -230431
- },
- {
-  "userId": "a9d96969-32bb-44ef-995a-feb5e8e325f8",
-  "artistId": "77df3639-3188-49cd-a634-6ef4466d976f",
-  "createdMinOffset": -129307
- },
- {
-  "userId": "a9d96969-32bb-44ef-995a-feb5e8e325f8",
-  "artistId": "16fcc1d1-a792-4829-8e69-855f28dcdb7b",
-  "createdMinOffset": -227897
- },
- {
-  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
-  "artistId": "04734a30-106e-46ae-940d-0beaa3c69ed6",
-  "createdMinOffset": -46422
- },
- {
-  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
-  "artistId": "7623a9d9-a285-46c0-bc18-2239c633b8bd",
-  "createdMinOffset": -280007
- },
- {
-  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
-  "artistId": "48a567d1-a818-4015-b4da-7e70d56955ef",
-  "createdMinOffset": -253191
- },
- {
-  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
-  "artistId": "083e4515-077b-466d-823f-95549896c022",
-  "createdMinOffset": -163445
- },
- {
-  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
-  "artistId": "ebacb825-c42e-4311-bd5f-34b9c1d6f3dd",
-  "createdMinOffset": -88687
- },
- {
-  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
-  "artistId": "36226a00-f708-49b9-bdd2-aa73428ac717",
-  "createdMinOffset": -196257
- },
- {
-  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
-  "artistId": "ae46a971-ac1f-4a6c-a832-f0103b88bfed",
-  "createdMinOffset": -104419
- },
- {
-  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
-  "artistId": "d80c984a-7257-496b-be42-7849dade2de7",
-  "createdMinOffset": -39872
- },
- {
-  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
-  "artistId": "74d5f448-eb65-4c9a-bd9f-b7794a240e49",
-  "createdMinOffset": -16809
- },
- {
-  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
-  "artistId": "9cc8dd1e-bb7c-4465-896e-601201d8559a",
-  "createdMinOffset": -59338
- },
- {
-  "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
-  "artistId": "f9cf57cb-1901-4cc4-abbe-78951f58dbc2",
-  "createdMinOffset": -42209
- },
- {
-  "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
-  "artistId": "7f37994b-d842-4a6d-a3cd-0653c1cf9cdd",
-  "createdMinOffset": -104681
- },
- {
-  "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
-  "artistId": "78e84d9e-8997-41f4-b797-f91041ad578e",
-  "createdMinOffset": -220564
- },
- {
-  "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
-  "artistId": "2457be65-704a-496d-bea1-1516cda6ac1b",
-  "createdMinOffset": -223552
- },
- {
-  "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
-  "artistId": "f46385d3-f194-4caa-8ba8-88ce14b86dcc",
-  "createdMinOffset": -276782
- },
- {
-  "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
-  "artistId": "3652cf51-f344-455b-af34-a0e55d6bccd3",
-  "createdMinOffset": -235147
- },
- {
-  "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
-  "artistId": "275351aa-bccc-4861-9d96-1ffdda10a458",
-  "createdMinOffset": -65091
- },
- {
-  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
-  "artistId": "66557852-3e95-44d7-8132-807ccf6daf67",
-  "createdMinOffset": -161645
- },
- {
-  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
-  "artistId": "c685a419-b0b4-4e7d-a586-e1c34e5d5b4c",
-  "createdMinOffset": -284543
- },
- {
-  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
-  "artistId": "4830794f-d718-47c8-b4e0-eb1e3fee8ee2",
-  "createdMinOffset": -225062
- },
- {
-  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
-  "artistId": "f8626c98-37f1-425c-8246-76dc916cef90",
-  "createdMinOffset": -568
- },
- {
-  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
-  "artistId": "8eba7617-b8fd-48eb-b14a-8b7d7363f0aa",
-  "createdMinOffset": -199832
- },
- {
-  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
-  "artistId": "6d545436-fcb3-4aba-9f64-adc856af121c",
-  "createdMinOffset": -167579
- },
- {
-  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
-  "artistId": "67e18beb-a1e4-40f0-bf2a-f4d1e04873b6",
-  "createdMinOffset": -44074
- },
- {
-  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
-  "artistId": "109267dc-9e1d-4014-bb2c-baeb7ce1f45e",
-  "createdMinOffset": -219682
- },
- {
-  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
-  "artistId": "7e3d2916-f11d-43ae-8288-dff8ca86f5be",
-  "createdMinOffset": -122278
- },
- {
-  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
-  "artistId": "7a4f09f8-728c-4f04-a12e-e5b52e618185",
-  "createdMinOffset": -81193
- },
- {
-  "userId": "76fb75b4-941d-461f-8c91-9e3d3f760606",
-  "artistId": "b4768880-9d1b-4b12-9b84-810e9c460ccc",
-  "createdMinOffset": -19314
- },
- {
-  "userId": "76fb75b4-941d-461f-8c91-9e3d3f760606",
-  "artistId": "8dd1cb3f-5dfb-4927-8ade-675467bbf315",
-  "createdMinOffset": -112156
- },
- {
-  "userId": "76fb75b4-941d-461f-8c91-9e3d3f760606",
-  "artistId": "a97ed4bc-3a06-43a4-b75f-00ea4ad72ca4",
-  "createdMinOffset": -63063
- },
- {
-  "userId": "76fb75b4-941d-461f-8c91-9e3d3f760606",
-  "artistId": "ee708228-ec52-4378-ae16-5a81c495a5c7",
-  "createdMinOffset": -201361
- },
- {
-  "userId": "76fb75b4-941d-461f-8c91-9e3d3f760606",
-  "artistId": "340ae689-03ab-4eb0-91f9-9649c3743f23",
-  "createdMinOffset": -106364
- },
- {
-  "userId": "76fb75b4-941d-461f-8c91-9e3d3f760606",
-  "artistId": "404354fe-033f-40c1-b735-1d4c7ba7d9a1",
-  "createdMinOffset": -63344
- },
- {
-  "userId": "13bcfde3-b8d3-40de-b320-faa1abc0d385",
-  "artistId": "9abdd753-106e-4dd4-aa9f-9ab1367e65f7",
-  "createdMinOffset": -159879
- },
- {
-  "userId": "13bcfde3-b8d3-40de-b320-faa1abc0d385",
-  "artistId": "58d05bf5-9efa-4ae5-84a4-280803bc2e9a",
-  "createdMinOffset": -205894
- },
- {
-  "userId": "13bcfde3-b8d3-40de-b320-faa1abc0d385",
-  "artistId": "f02b4117-4412-47cc-907f-08b14de1338c",
-  "createdMinOffset": -208464
- },
- {
-  "userId": "13bcfde3-b8d3-40de-b320-faa1abc0d385",
-  "artistId": "7c1a7514-13f9-4b4b-ad09-4bed21c029cd",
-  "createdMinOffset": -201627
- },
- {
-  "userId": "13bcfde3-b8d3-40de-b320-faa1abc0d385",
   "artistId": "7d639471-4906-4e1c-91ad-5f63235b321c",
-  "createdMinOffset": -69715
+  "createdMinOffset": -219315
+ },
+ {
+  "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
+  "artistId": "cdbf54ed-0920-42b7-bf76-b57ed4f27d0d",
+  "createdMinOffset": -39918
+ },
+ {
+  "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
+  "artistId": "b69fdbb1-79ac-46a8-ac0e-aedb8a0de787",
+  "createdMinOffset": -16837
+ },
+ {
+  "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
+  "artistId": "0057f758-05df-4596-be28-0fe73a01bd22",
+  "createdMinOffset": -82951
+ },
+ {
+  "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
+  "artistId": "85177d96-fad9-491d-b8fa-866789f36cf5",
+  "createdMinOffset": -62029
+ },
+ {
+  "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
+  "artistId": "bf3309f6-2c05-42a0-a9e9-78498f382d90",
+  "createdMinOffset": -18109
+ },
+ {
+  "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
+  "artistId": "5aceee62-b18f-48d6-a2aa-478e220c8bf4",
+  "createdMinOffset": -12954
+ },
+ {
+  "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
+  "artistId": "6fd42619-6ba9-4c0c-a323-f57783e3c45e",
+  "createdMinOffset": -1662
+ },
+ {
+  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
+  "artistId": "3a8b8cf1-29f6-41c2-831a-358b8b7af5c8",
+  "createdMinOffset": -173548
+ },
+ {
+  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
+  "artistId": "b0a29c52-8755-4b12-8651-e5f9d732727f",
+  "createdMinOffset": -85178
+ },
+ {
+  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
+  "artistId": "48ea6bf5-4199-457e-9eb6-5024ccaa53b1",
+  "createdMinOffset": -122882
+ },
+ {
+  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
+  "artistId": "2f6e3209-e12a-4fe8-820e-a0cd222ba324",
+  "createdMinOffset": -250508
+ },
+ {
+  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
+  "artistId": "4f99a3d3-1464-4d54-b187-59f9f281c705",
+  "createdMinOffset": -225528
+ },
+ {
+  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
+  "artistId": "b8800598-c97b-4dee-8448-d8245c8a7127",
+  "createdMinOffset": -91024
+ },
+ {
+  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
+  "artistId": "69fa368c-ef12-4fc2-9060-fcc832d7fad5",
+  "createdMinOffset": -184867
+ },
+ {
+  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
+  "artistId": "3016188f-6fe2-455e-9d7c-af561d3c744e",
+  "createdMinOffset": -190276
+ },
+ {
+  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
+  "artistId": "f1e256f3-8208-42df-b6f7-f8ebb503b6bc",
+  "createdMinOffset": -211549
+ },
+ {
+  "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
+  "artistId": "f8fb1f5a-b232-4f13-8b65-b5036a9bd117",
+  "createdMinOffset": -208331
+ },
+ {
+  "userId": "91ac69d6-92f2-4ab9-aaec-001e0080ba06",
+  "artistId": "363b3ffd-6deb-4f53-96e5-d8d0f9641c28",
+  "createdMinOffset": -125218
+ },
+ {
+  "userId": "91ac69d6-92f2-4ab9-aaec-001e0080ba06",
+  "artistId": "77ceca61-6274-4bf0-bf37-73df814f7fb2",
+  "createdMinOffset": -200044
+ },
+ {
+  "userId": "91ac69d6-92f2-4ab9-aaec-001e0080ba06",
+  "artistId": "b717f015-5b55-4655-9e46-8054416c2c57",
+  "createdMinOffset": -3098
+ },
+ {
+  "userId": "91ac69d6-92f2-4ab9-aaec-001e0080ba06",
+  "artistId": "ac9835b8-cb06-4b95-9c6e-fd99e68217d9",
+  "createdMinOffset": -148621
+ },
+ {
+  "userId": "91ac69d6-92f2-4ab9-aaec-001e0080ba06",
+  "artistId": "4ae08fc0-2180-471f-8a04-9b96bc9e2d6b",
+  "createdMinOffset": -281741
+ },
+ {
+  "userId": "a9d96969-32bb-44ef-995a-feb5e8e325f8",
+  "artistId": "39b4381f-7538-4516-bb0d-af31a0cfb46f",
+  "createdMinOffset": -273655
+ },
+ {
+  "userId": "a9d96969-32bb-44ef-995a-feb5e8e325f8",
+  "artistId": "3f502187-b2a6-4607-9d6b-841d015f6580",
+  "createdMinOffset": -78318
+ },
+ {
+  "userId": "a9d96969-32bb-44ef-995a-feb5e8e325f8",
+  "artistId": "fbecdeda-b81b-47fa-9d05-bebfc9575d15",
+  "createdMinOffset": -17489
+ },
+ {
+  "userId": "a9d96969-32bb-44ef-995a-feb5e8e325f8",
+  "artistId": "79d199b8-7128-4dbb-9543-4a719b6c6bfe",
+  "createdMinOffset": -255967
+ },
+ {
+  "userId": "a9d96969-32bb-44ef-995a-feb5e8e325f8",
+  "artistId": "c61e1846-c803-4759-884b-c65f6dceda22",
+  "createdMinOffset": -556
+ },
+ {
+  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
+  "artistId": "b61bf689-7339-4d27-b1de-b28cd299aac7",
+  "createdMinOffset": -114374
+ },
+ {
+  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
+  "artistId": "9160b074-e306-4ebb-93ef-2d900aebeba6",
+  "createdMinOffset": -41142
+ },
+ {
+  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
+  "artistId": "37568763-ade6-4a9e-9e3c-9a4770822a73",
+  "createdMinOffset": -173083
+ },
+ {
+  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
+  "artistId": "5ddffc6f-1be1-402e-b838-0620605e19e8",
+  "createdMinOffset": -52610
+ },
+ {
+  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
+  "artistId": "45e8124e-013e-4258-993a-d8e5d0eaf9c1",
+  "createdMinOffset": -166456
+ },
+ {
+  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
+  "artistId": "4a4f33e0-e2c5-4878-b58d-3c34b3c5b62e",
+  "createdMinOffset": -29230
+ },
+ {
+  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
+  "artistId": "91002639-a333-40ef-b4bc-ad70ffa4bbb1",
+  "createdMinOffset": -32631
+ },
+ {
+  "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
+  "artistId": "59b235ed-8d4b-49df-a753-68ab9c457a4d",
+  "createdMinOffset": -84454
+ },
+ {
+  "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
+  "artistId": "a6566886-64c1-4433-8e3f-fbf5561c6d02",
+  "createdMinOffset": -213674
+ },
+ {
+  "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
+  "artistId": "40fcf004-f286-406a-8e88-6d71f415a7c2",
+  "createdMinOffset": -28266
+ },
+ {
+  "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
+  "artistId": "15cfb09d-4d75-4085-9f5f-9cb49a5dec95",
+  "createdMinOffset": -47669
+ },
+ {
+  "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
+  "artistId": "26475ed8-6eba-49ce-a2ec-f1161b6b25a0",
+  "createdMinOffset": -126365
+ },
+ {
+  "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
+  "artistId": "22484d3d-e116-4ed5-a9a5-88ae06866d66",
+  "createdMinOffset": -173250
+ },
+ {
+  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
+  "artistId": "81d0b71a-b63e-43fb-a770-62c0f7121a9c",
+  "createdMinOffset": -237266
+ },
+ {
+  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
+  "artistId": "5cb44bbb-4bf5-4fc1-9fe5-ea2e633a4c08",
+  "createdMinOffset": -63758
+ },
+ {
+  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
+  "artistId": "88bbf2ec-5d5b-4889-85b3-c73c62cfc17d",
+  "createdMinOffset": -268977
+ },
+ {
+  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
+  "artistId": "44423470-79d4-4240-aa4e-24cc512b2a7d",
+  "createdMinOffset": -160294
+ },
+ {
+  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
+  "artistId": "d5b7d7c9-c9c6-41f7-bdc6-22ae0ec50384",
+  "createdMinOffset": -237075
+ },
+ {
+  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
+  "artistId": "cc30f1ca-f23e-4d99-92cf-8e01cfcae5fe",
+  "createdMinOffset": -225854
+ },
+ {
+  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
+  "artistId": "6e17846c-8990-4cb3-9f44-6e69321b67ed",
+  "createdMinOffset": -229910
+ },
+ {
+  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
+  "artistId": "84260193-2daf-4c66-beb4-284e0ac864c5",
+  "createdMinOffset": -20356
+ },
+ {
+  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
+  "artistId": "76acb229-b7ec-499a-929c-7282c49a50af",
+  "createdMinOffset": -90255
+ },
+ {
+  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
+  "artistId": "ac0acd39-c2e6-4575-9c58-377ad68d6b12",
+  "createdMinOffset": -174352
+ },
+ {
+  "userId": "76fb75b4-941d-461f-8c91-9e3d3f760606",
+  "artistId": "8bdc74e9-3878-4212-b652-facf156143ba",
+  "createdMinOffset": -39404
+ },
+ {
+  "userId": "76fb75b4-941d-461f-8c91-9e3d3f760606",
+  "artistId": "68ed1f89-0f19-446f-81a7-acc464cf5d97",
+  "createdMinOffset": -22476
+ },
+ {
+  "userId": "76fb75b4-941d-461f-8c91-9e3d3f760606",
+  "artistId": "149727cd-419f-4b5a-8980-d5029ee6bfbb",
+  "createdMinOffset": -7949
+ },
+ {
+  "userId": "76fb75b4-941d-461f-8c91-9e3d3f760606",
+  "artistId": "fb761a19-38f1-4020-91a8-87f36498b6a3",
+  "createdMinOffset": -238278
  },
  {
   "userId": "13bcfde3-b8d3-40de-b320-faa1abc0d385",
-  "artistId": "820ae97d-5265-4f6e-885a-4ba2144e746b",
-  "createdMinOffset": -282809
+  "artistId": "bf7dffb2-7964-4eb1-b6ed-a5933f2c62be",
+  "createdMinOffset": -148136
+ },
+ {
+  "userId": "13bcfde3-b8d3-40de-b320-faa1abc0d385",
+  "artistId": "317f5edd-db6f-48c1-a9b5-80e4b0af4db5",
+  "createdMinOffset": -203071
+ },
+ {
+  "userId": "13bcfde3-b8d3-40de-b320-faa1abc0d385",
+  "artistId": "7dd5a868-287c-4e98-9751-f50fca7c70c9",
+  "createdMinOffset": -239116
+ },
+ {
+  "userId": "13bcfde3-b8d3-40de-b320-faa1abc0d385",
+  "artistId": "82764de9-ea6f-4c49-ba8b-085a3c1c0719",
+  "createdMinOffset": -80229
+ },
+ {
+  "userId": "13bcfde3-b8d3-40de-b320-faa1abc0d385",
+  "artistId": "35d39cba-73c2-4d1c-adf0-ab1bdd6caa5e",
+  "createdMinOffset": -211930
+ },
+ {
+  "userId": "13bcfde3-b8d3-40de-b320-faa1abc0d385",
+  "artistId": "0da6e269-2e56-496c-ae31-7fb3cbbd6b51",
+  "createdMinOffset": -30143
+ },
+ {
+  "userId": "13bcfde3-b8d3-40de-b320-faa1abc0d385",
+  "artistId": "4210fdf5-66b4-4480-9ae3-8883ee836af4",
+  "createdMinOffset": -284933
+ },
+ {
+  "userId": "13bcfde3-b8d3-40de-b320-faa1abc0d385",
+  "artistId": "38da06aa-6c3a-4750-8dc8-76e75136deb7",
+  "createdMinOffset": -81526
  },
  {
   "userId": "0c0e5ffc-2541-4a89-a91e-a96c361f3399",
-  "artistId": "61a223c7-b073-4793-b7ea-c08572055ad1",
-  "createdMinOffset": -33192
+  "artistId": "f08c73c7-2da0-4c03-9e24-f410c1569052",
+  "createdMinOffset": -145553
  },
  {
   "userId": "0c0e5ffc-2541-4a89-a91e-a96c361f3399",
-  "artistId": "95baeba5-190f-486b-912f-851ff3f2784c",
-  "createdMinOffset": -62500
+  "artistId": "58fadf3f-2086-4c09-bbab-38b0a2b49b9e",
+  "createdMinOffset": -99812
  },
  {
   "userId": "0c0e5ffc-2541-4a89-a91e-a96c361f3399",
-  "artistId": "07b4982a-4b31-41f9-b658-684df4f3f428",
-  "createdMinOffset": -235114
+  "artistId": "38e8435d-7912-495f-b438-ae692abfc181",
+  "createdMinOffset": -284199
  },
  {
   "userId": "0c0e5ffc-2541-4a89-a91e-a96c361f3399",
+  "artistId": "9d48db47-db17-4b13-9319-a205dc1dbac9",
+  "createdMinOffset": -177285
+ },
+ {
+  "userId": "0c0e5ffc-2541-4a89-a91e-a96c361f3399",
+  "artistId": "650d616e-998b-427d-8305-176598c3b432",
+  "createdMinOffset": -106174
+ },
+ {
+  "userId": "0c0e5ffc-2541-4a89-a91e-a96c361f3399",
+  "artistId": "1213793f-8170-4129-8a0f-6d6d389ed696",
+  "createdMinOffset": -5573
+ },
+ {
+  "userId": "0c0e5ffc-2541-4a89-a91e-a96c361f3399",
+  "artistId": "fcbcf7c5-9584-46be-a06b-4747aa0e0841",
+  "createdMinOffset": -24847
+ },
+ {
+  "userId": "19aaed7c-27a6-43fe-9ee1-7d47c5b5f0fb",
+  "artistId": "4c83ff2a-952f-440a-b473-5ceca0fc51b6",
+  "createdMinOffset": -130926
+ },
+ {
+  "userId": "19aaed7c-27a6-43fe-9ee1-7d47c5b5f0fb",
+  "artistId": "f43dda80-7ac5-4a2e-bad1-bcf9d635efe5",
+  "createdMinOffset": -175874
+ },
+ {
+  "userId": "19aaed7c-27a6-43fe-9ee1-7d47c5b5f0fb",
+  "artistId": "a79d62f7-d996-4823-8d6e-65ec6920f90b",
+  "createdMinOffset": -215652
+ },
+ {
+  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
+  "artistId": "c2aa02d7-3420-4a4d-960d-207bdabeb9d6",
+  "createdMinOffset": -43659
+ },
+ {
+  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
+  "artistId": "8c43998a-f3fe-4f1e-8ec9-43c12c8350de",
+  "createdMinOffset": -90580
+ },
+ {
+  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
+  "artistId": "5cc59e25-f854-4110-b2a6-3cf2d7c3e94a",
+  "createdMinOffset": -136372
+ },
+ {
+  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
+  "artistId": "8259001f-bd7b-4c76-a8ab-8ff34f2ba2ea",
+  "createdMinOffset": -63437
+ },
+ {
+  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
+  "artistId": "de3a64d1-fc54-47a4-9873-d01cd96104f5",
+  "createdMinOffset": -207116
+ },
+ {
+  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
+  "artistId": "6e17846c-8990-4cb3-9f44-6e69321b67ed",
+  "createdMinOffset": -101749
+ },
+ {
+  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
+  "artistId": "c18bb65e-5097-4364-a9af-84688c203cc8",
+  "createdMinOffset": -148735
+ },
+ {
+  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
+  "artistId": "32b8a11e-97b5-4a4e-bf56-bcb827da34f0",
+  "createdMinOffset": -106134
+ },
+ {
+  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
+  "artistId": "f70f40bd-9fda-4a60-b6b1-942938c62fbb",
+  "createdMinOffset": -214798
+ },
+ {
+  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
+  "artistId": "f275f0e3-0240-4225-be1f-7787ecb021f0",
+  "createdMinOffset": -213502
+ },
+ {
+  "userId": "6d40902b-2326-4f7b-bc4d-540bce749a4e",
+  "artistId": "2ee8d76e-f713-4473-9ad6-9d5ffc2375cf",
+  "createdMinOffset": -276587
+ },
+ {
+  "userId": "6d40902b-2326-4f7b-bc4d-540bce749a4e",
+  "artistId": "ced27cd7-5314-4522-8af6-6f6eba491aa7",
+  "createdMinOffset": -118438
+ },
+ {
+  "userId": "6d40902b-2326-4f7b-bc4d-540bce749a4e",
+  "artistId": "6066a62a-d861-45e0-8d01-bae44bb2443d",
+  "createdMinOffset": -232934
+ },
+ {
+  "userId": "6d40902b-2326-4f7b-bc4d-540bce749a4e",
+  "artistId": "e95fcbb7-3e92-4f01-b800-ecb1c602061b",
+  "createdMinOffset": -234453
+ },
+ {
+  "userId": "fd1ebd31-d69d-4658-84ff-9831e44fa343",
+  "artistId": "88c7837f-a149-4914-9d51-7ce45fb7434d",
+  "createdMinOffset": -114407
+ },
+ {
+  "userId": "fd1ebd31-d69d-4658-84ff-9831e44fa343",
+  "artistId": "b7e8ebd2-d654-4e0f-a4e6-1b9a2e0a6862",
+  "createdMinOffset": -75540
+ },
+ {
+  "userId": "fd1ebd31-d69d-4658-84ff-9831e44fa343",
+  "artistId": "a47fd7dd-ed4c-409d-8c14-6280f94377d4",
+  "createdMinOffset": -96326
+ },
+ {
+  "userId": "fd1ebd31-d69d-4658-84ff-9831e44fa343",
+  "artistId": "58a3d013-cec9-466a-83be-8c0909d7070f",
+  "createdMinOffset": -276483
+ },
+ {
+  "userId": "fd1ebd31-d69d-4658-84ff-9831e44fa343",
+  "artistId": "5fba1ab7-50bb-4088-a019-fe9934ef3817",
+  "createdMinOffset": -211129
+ },
+ {
+  "userId": "fd1ebd31-d69d-4658-84ff-9831e44fa343",
+  "artistId": "4b34966d-fe0a-49a2-8863-dfccf641f05f",
+  "createdMinOffset": -79112
+ },
+ {
+  "userId": "fd1ebd31-d69d-4658-84ff-9831e44fa343",
+  "artistId": "b2ece82e-8111-4522-88db-2d91c8f7ddcb",
+  "createdMinOffset": -124895
+ },
+ {
+  "userId": "fd1ebd31-d69d-4658-84ff-9831e44fa343",
+  "artistId": "11c86b22-b0c6-42f9-b8ed-1626b29e623c",
+  "createdMinOffset": -98097
+ },
+ {
+  "userId": "fd1ebd31-d69d-4658-84ff-9831e44fa343",
+  "artistId": "2af29878-cf59-415d-8ba8-b4f6ef2f3fcd",
+  "createdMinOffset": -79532
+ },
+ {
+  "userId": "29795777-a3ac-4925-8d18-c4071c73988d",
+  "artistId": "b7564c44-e388-4b7c-a41b-31c72cd6ac3b",
+  "createdMinOffset": -132715
+ },
+ {
+  "userId": "29795777-a3ac-4925-8d18-c4071c73988d",
+  "artistId": "3fa21cf6-dfe3-48cc-84db-a6dbd4ed2472",
+  "createdMinOffset": -199161
+ },
+ {
+  "userId": "29795777-a3ac-4925-8d18-c4071c73988d",
+  "artistId": "ba0d5430-3978-4845-9497-fb1f4d5de87e",
+  "createdMinOffset": -113554
+ },
+ {
+  "userId": "29795777-a3ac-4925-8d18-c4071c73988d",
   "artistId": "766d0932-6788-46d1-adfd-6116aebbf41a",
-  "createdMinOffset": -16729
- },
- {
-  "userId": "0c0e5ffc-2541-4a89-a91e-a96c361f3399",
-  "artistId": "0ef9f0bb-0eb4-4ffc-99c5-858da1e9a2aa",
-  "createdMinOffset": -24337
- },
- {
-  "userId": "0c0e5ffc-2541-4a89-a91e-a96c361f3399",
-  "artistId": "9d573a20-7fcf-4640-ab9d-978b55d5e9ed",
-  "createdMinOffset": -74016
- },
- {
-  "userId": "0c0e5ffc-2541-4a89-a91e-a96c361f3399",
-  "artistId": "1850d4d2-a45d-4d10-9563-7022bf29663a",
-  "createdMinOffset": -146525
- },
- {
-  "userId": "19aaed7c-27a6-43fe-9ee1-7d47c5b5f0fb",
-  "artistId": "4f2b5ab9-68cc-4101-b6c5-75bb077a79c8",
-  "createdMinOffset": -132806
- },
- {
-  "userId": "19aaed7c-27a6-43fe-9ee1-7d47c5b5f0fb",
-  "artistId": "ca4420b0-155a-41b5-ac8f-cf79bca01f2b",
-  "createdMinOffset": -181393
- },
- {
-  "userId": "19aaed7c-27a6-43fe-9ee1-7d47c5b5f0fb",
-  "artistId": "dea10172-a511-40d7-814e-5ae04f7650f2",
-  "createdMinOffset": -265809
- },
- {
-  "userId": "19aaed7c-27a6-43fe-9ee1-7d47c5b5f0fb",
-  "artistId": "1570c342-168e-4e62-9d0f-aa9a94db2b78",
-  "createdMinOffset": -38662
- },
- {
-  "userId": "19aaed7c-27a6-43fe-9ee1-7d47c5b5f0fb",
-  "artistId": "e3149e13-7848-461b-bdb6-b4f3ecbc6d57",
-  "createdMinOffset": -273539
- },
- {
-  "userId": "19aaed7c-27a6-43fe-9ee1-7d47c5b5f0fb",
-  "artistId": "63064b07-4694-44d4-874c-e6c173b3d56a",
-  "createdMinOffset": -69081
- },
- {
-  "userId": "19aaed7c-27a6-43fe-9ee1-7d47c5b5f0fb",
-  "artistId": "f7899c86-cb43-45e3-b480-0e1251105f72",
-  "createdMinOffset": -48397
- },
- {
-  "userId": "19aaed7c-27a6-43fe-9ee1-7d47c5b5f0fb",
-  "artistId": "efd8cd34-86c5-4b86-b3ca-0731b163b9ab",
-  "createdMinOffset": -268683
- },
- {
-  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
-  "artistId": "27cd1037-e5ff-4d07-8d87-4e8c86ab11db",
-  "createdMinOffset": -248101
- },
- {
-  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
-  "artistId": "b9049932-6e8a-4836-bcd5-0bdf56631d2c",
-  "createdMinOffset": -286904
- },
- {
-  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
-  "artistId": "ec59151b-5bbf-4a6b-8207-b7c7a59d8369",
-  "createdMinOffset": -33574
- },
- {
-  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
-  "artistId": "a735a699-8f6f-4f97-8a0d-78c081234fb2",
-  "createdMinOffset": -25184
- },
- {
-  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
-  "artistId": "b264abd0-e3ec-4d9d-b7a9-b44807e576fb",
-  "createdMinOffset": -180116
- },
- {
-  "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
-  "artistId": "8bcc70ec-c3c6-404a-948c-209cfa869bcd",
-  "createdMinOffset": -51884
- },
- {
-  "userId": "6d40902b-2326-4f7b-bc4d-540bce749a4e",
-  "artistId": "a307a67e-976f-4800-b5e9-38ccb60e25ff",
-  "createdMinOffset": -285484
- },
- {
-  "userId": "6d40902b-2326-4f7b-bc4d-540bce749a4e",
-  "artistId": "2472cfc7-4792-4117-881c-df8ea7f51239",
-  "createdMinOffset": -197320
- },
- {
-  "userId": "6d40902b-2326-4f7b-bc4d-540bce749a4e",
-  "artistId": "2fa2ae10-6758-42d4-85d9-887ee288b25e",
-  "createdMinOffset": -143478
- },
- {
-  "userId": "fd1ebd31-d69d-4658-84ff-9831e44fa343",
-  "artistId": "ce6ee551-d9ab-4a22-91cb-5fbdca608142",
-  "createdMinOffset": -287941
- },
- {
-  "userId": "fd1ebd31-d69d-4658-84ff-9831e44fa343",
-  "artistId": "ae3a7a7b-ccb4-4b4f-be61-1c3ee577739a",
-  "createdMinOffset": -224966
- },
- {
-  "userId": "fd1ebd31-d69d-4658-84ff-9831e44fa343",
-  "artistId": "4fb93a15-0ed9-47dd-92e7-985cdbf430da",
-  "createdMinOffset": -116475
+  "createdMinOffset": -216360
  },
  {
   "userId": "29795777-a3ac-4925-8d18-c4071c73988d",
-  "artistId": "f0a46d31-e9af-432b-bed1-d7a3a21766cf",
-  "createdMinOffset": -96777
+  "artistId": "6e581cec-0c61-4943-b9bc-9bbec1ae7766",
+  "createdMinOffset": -275588
  },
  {
   "userId": "29795777-a3ac-4925-8d18-c4071c73988d",
-  "artistId": "f8f0492a-f86a-4a8b-87fe-459a43dd9d1d",
-  "createdMinOffset": -35617
+  "artistId": "275205e7-e16d-492f-9068-58de4d68edda",
+  "createdMinOffset": -43020
  },
  {
   "userId": "29795777-a3ac-4925-8d18-c4071c73988d",
-  "artistId": "e3c7d943-005f-4751-a30c-b6d966f13718",
-  "createdMinOffset": -223123
- },
- {
-  "userId": "29795777-a3ac-4925-8d18-c4071c73988d",
-  "artistId": "c4be33ea-fed4-4ffc-b56f-821b7ed876a5",
-  "createdMinOffset": -285650
- },
- {
-  "userId": "29795777-a3ac-4925-8d18-c4071c73988d",
-  "artistId": "43a689ce-bd04-435c-a66a-1dfd05f79c55",
-  "createdMinOffset": -149130
- },
- {
-  "userId": "29795777-a3ac-4925-8d18-c4071c73988d",
-  "artistId": "60becb2b-d5cb-4793-a65b-c19acdce5ef1",
-  "createdMinOffset": -240568
+  "artistId": "5f956edf-3639-4d4e-ade7-94f0d010d001",
+  "createdMinOffset": -257737
  },
  {
   "userId": "143c7249-bbf7-4deb-b530-894ffbf3c148",
-  "artistId": "a217c551-066a-4d48-abd0-0879f40eba69",
-  "createdMinOffset": -177410
+  "artistId": "542f9bdb-2180-4c0c-95bd-46c8957bcd0b",
+  "createdMinOffset": -134534
  },
  {
   "userId": "143c7249-bbf7-4deb-b530-894ffbf3c148",
-  "artistId": "3e37dc31-901b-4d63-89ee-4ddc32de9129",
-  "createdMinOffset": -93442
+  "artistId": "a258bd52-6ce8-4a9f-8bfd-184cba588a80",
+  "createdMinOffset": -127316
  },
  {
   "userId": "143c7249-bbf7-4deb-b530-894ffbf3c148",
-  "artistId": "d19e046f-0875-4e0b-9870-52d8fedf42a8",
-  "createdMinOffset": -95639
+  "artistId": "2738511e-4ab8-4bb4-83a2-e3ee91337e61",
+  "createdMinOffset": -200196
  },
  {
   "userId": "143c7249-bbf7-4deb-b530-894ffbf3c148",
-  "artistId": "d5196d08-8cf2-4b6d-be37-83399fc53c33",
-  "createdMinOffset": -153418
+  "artistId": "776885dc-777f-46b1-bb8f-5602f8e200d8",
+  "createdMinOffset": -23482
  },
  {
   "userId": "143c7249-bbf7-4deb-b530-894ffbf3c148",
-  "artistId": "47aa0da7-2c60-49e3-b481-e73e6a190b11",
-  "createdMinOffset": -5442
+  "artistId": "54a31660-e367-48aa-b7d9-4d93729d9bfb",
+  "createdMinOffset": -99759
  },
  {
   "userId": "143c7249-bbf7-4deb-b530-894ffbf3c148",
-  "artistId": "bb22a9e9-acd1-4a79-b33d-71eed3e1e3f5",
-  "createdMinOffset": -189629
+  "artistId": "1461a479-5744-44a4-b14b-9bdc25a89a69",
+  "createdMinOffset": -29331
+ },
+ {
+  "userId": "143c7249-bbf7-4deb-b530-894ffbf3c148",
+  "artistId": "de3a64d1-fc54-47a4-9873-d01cd96104f5",
+  "createdMinOffset": -267999
+ },
+ {
+  "userId": "143c7249-bbf7-4deb-b530-894ffbf3c148",
+  "artistId": "54d8497b-5059-4692-902b-6e412a636b2a",
+  "createdMinOffset": -50400
+ },
+ {
+  "userId": "143c7249-bbf7-4deb-b530-894ffbf3c148",
+  "artistId": "f6f5688e-7bad-4506-98f5-078f6f30ee6b",
+  "createdMinOffset": -196026
+ },
+ {
+  "userId": "143c7249-bbf7-4deb-b530-894ffbf3c148",
+  "artistId": "39e970b5-d180-44b4-9e75-3310d7b1a0ec",
+  "createdMinOffset": -234505
  },
  {
   "userId": "cd9e5805-3b3a-43c4-823f-f55eb3529ebc",
-  "artistId": "d7344349-0c2e-4ebe-a5eb-cc979bca495a",
-  "createdMinOffset": -87466
+  "artistId": "91da5ae6-13f8-4be1-8c05-d101d54f8963",
+  "createdMinOffset": -139430
  },
  {
   "userId": "cd9e5805-3b3a-43c4-823f-f55eb3529ebc",
-  "artistId": "aa4a5725-b503-4be0-a5e6-ba535811e22a",
-  "createdMinOffset": -259059
+  "artistId": "6ce56649-9a5c-48a5-80e1-c798ae1a38c8",
+  "createdMinOffset": -90395
  },
  {
   "userId": "cd9e5805-3b3a-43c4-823f-f55eb3529ebc",
-  "artistId": "94b4e8b0-abf8-4a28-8a34-dac5bdd010f7",
-  "createdMinOffset": -229542
+  "artistId": "59bbf007-991b-42df-885b-6538d67e47ba",
+  "createdMinOffset": -25862
  },
  {
   "userId": "cd9e5805-3b3a-43c4-823f-f55eb3529ebc",
-  "artistId": "ab9e23a8-12ae-47de-aa3d-5b55d9a2b19a",
-  "createdMinOffset": -265084
- },
- {
-  "userId": "cd9e5805-3b3a-43c4-823f-f55eb3529ebc",
-  "artistId": "70eea3cd-a3de-45b2-b766-0c3a907ce65b",
-  "createdMinOffset": -56907
- },
- {
-  "userId": "cd9e5805-3b3a-43c4-823f-f55eb3529ebc",
-  "artistId": "97ccbe7c-c6f4-474b-bcbc-7024bd886708",
-  "createdMinOffset": -195724
- },
- {
-  "userId": "cd9e5805-3b3a-43c4-823f-f55eb3529ebc",
-  "artistId": "f3469d71-48ae-4927-9cf7-1f649e930fae",
-  "createdMinOffset": -30097
- },
- {
-  "userId": "cd9e5805-3b3a-43c4-823f-f55eb3529ebc",
-  "artistId": "e2c8fbde-995a-477c-bd96-2258320d0533",
-  "createdMinOffset": -125932
- },
- {
-  "userId": "cd9e5805-3b3a-43c4-823f-f55eb3529ebc",
-  "artistId": "d6ae3795-615b-4f01-a7ad-31e6f3bf4480",
-  "createdMinOffset": -279454
- },
- {
-  "userId": "cd9e5805-3b3a-43c4-823f-f55eb3529ebc",
-  "artistId": "617405ca-5849-439e-bf39-3bffeca23ff6",
-  "createdMinOffset": -102997
+  "artistId": "73be2db8-376a-4b04-b7e4-b67d4b719a20",
+  "createdMinOffset": -228384
  }
 ]

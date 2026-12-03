@@ -70,14 +70,13 @@ export function Ficha() {
           </ul>
 
           <h2>Tus acciones</h2>
-          <div className="flex flex-col md:flex-row md:flex-wrap md:items-end md:gap-4">
-            <div className="flex flex-wrap items-center gap-2 md:gap-4">
-              <GoingButton gig={d} />
-              <LikeButton gig={d} />
-            </div>
-            {d.isPast ? <PastActions d={d} /> : <FutureActions d={d} />}
-            <ListsPicker d={d} />
+          <div className="flex flex-wrap items-center gap-2 md:gap-4">
+            <GoingButton gig={d} />
+            <LikeButton gig={d} />
+            {d.isPast && <AttendedToggle d={d} />}
           </div>
+          {d.isPast ? <AttendedForm d={d} /> : <FutureActions d={d} />}
+          <ListsPicker d={d} />
 
           <h2>{d.isPast ? 'Amigos que fueron' : 'Amigos que van'}</h2>
           {d.contacts.length === 0 ? (
@@ -112,7 +111,7 @@ function FutureActions({ d }: { d: GigDetail }) {
   const setStatus = useSetTicketStatus()
   if (!d.inMyWishlist) return <p className="muted">Pulsa Voy a ir para guardarlo en tu Wishlist.</p>
   return (
-    <div className="mt-4 md:mt-0">
+    <div className="mt-4">
       <label htmlFor="ticket">Estado de entrada</label>
       <select
         id="ticket"
@@ -128,33 +127,36 @@ function FutureActions({ d }: { d: GigDetail }) {
   )
 }
 
-function PastActions({ d }: { d: GigDetail }) {
+/** "Fui" / "Quitar Fui": va en la misma linea que Like. */
+function AttendedToggle({ d }: { d: GigDetail }) {
   const mark = useMarkAttended()
   const unmark = useUnmarkAttended()
   const att = d.myAttendance
   return (
-    <div className={`mt-4 md:mt-0 ${att ? 'md:basis-full' : ''}`}>
+    <>
       {att ? (
         <>
-          <p>
-            <strong>Fui.</strong>{' '}
-            <button disabled={unmark.isPending} onClick={() => unmark.mutate(d.gig.id)}>
-              Quitar Fui
-            </button>
-          </p>
-          <MutationError error={unmark.error} />
-          <AttendanceForm key={att.id} d={d} />
+          <strong>Fui.</strong>
+          <button disabled={unmark.isPending} onClick={() => unmark.mutate(d.gig.id)}>
+            Quitar Fui
+          </button>
         </>
       ) : (
-        <>
-          <button  disabled={mark.isPending} onClick={() => mark.mutate(d.gig.id)}>
-            Fui
-          </button>
-          <MutationError error={mark.error} />
-        </>
+        <button disabled={mark.isPending} onClick={() => mark.mutate(d.gig.id)}>
+          Fui
+        </button>
       )}
-    </div>
+      <MutationError error={att ? unmark.error : mark.error} />
+    </>
   )
+}
+
+function AttendedForm({ d }: { d: GigDetail }) {
+  return d.myAttendance ? (
+    <div className="mt-4">
+      <AttendanceForm key={d.myAttendance.id} d={d} />
+    </div>
+  ) : null
 }
 
 function AttendanceForm({ d }: { d: GigDetail }) {
@@ -267,7 +269,7 @@ function ListsPicker({ d }: { d: GigDetail }) {
   const remove = useRemoveFromList()
   const [listId, setListId] = useState('')
   return (
-    <div className="mt-4 md:mt-0">
+    <div className="mt-4">
       <label htmlFor="list">Añadir a una lista</label>
       <Async query={lists} isEmpty={(l) => l.length === 0} empty={<>No tienes listas. <Link to="/perfil/listas">Crear una lista</Link></>}>
         {(all) => {

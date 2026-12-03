@@ -51,7 +51,7 @@ function Inbox({ tab }: { tab: NotificationTab }) {
   const hasUnread = q.data?.some((v) => !v.notification.read) ?? false
   return (
     <>
-      <div className="row mb-2">
+      <div className="row mb-2 text-[14px]">
         <button disabled={!hasUnread || markAll.isPending} onClick={() => markAll.mutate(tab)}>
           Marcar todo como leído
         </button>
@@ -113,22 +113,25 @@ function Item({ v }: { v: NotificationView }) {
   const d = describe(v)
   if (!d) return null
   const n = v.notification
+  const going = n.type === 'artist_gig_announced' && v.gig
   return (
-    <li className="border-b border-pogo-700 py-3">
-      <Link
-        to={d.to}
-        className={n.read ? '' : 'font-bold'}
-        onClick={() => {
-          if (!n.read) markRead.mutate(n.id)
-        }}
-      >
-        {!n.read && <span aria-label="Sin leer">● </span>}
-        {d.text}
-      </Link>
-      <div className="muted">{relativeTime(n.createdAt)}</div>
-      {n.type === 'artist_gig_announced' && v.gig && (
-        <div className="row mt-2">
-          <GoingButton gig={v.gig} />
+    <li className="flex flex-col gap-2 border-b border-pogo-700 py-3 text-[14px] leading-5 md:flex-row md:items-center md:justify-between md:gap-4">
+      <div className="min-w-0">
+        <Link
+          to={d.to}
+          className={`text-[14px] leading-5 ${n.read ? '' : 'font-bold'}`}
+          onClick={() => {
+            if (!n.read) markRead.mutate(n.id)
+          }}
+        >
+          {!n.read && <span aria-label="Sin leer">● </span>}
+          {d.text}
+        </Link>
+        <div className="muted text-[14px] leading-5">{relativeTime(n.createdAt)}</div>
+      </div>
+      {going && (
+        <div className="shrink-0">
+          <GoingButton gig={v.gig!} />
         </div>
       )}
     </li>
