@@ -1,44 +1,32 @@
-import { useEffect, useRef } from 'react'
-import { NavLink, Outlet, useLocation } from 'react-router-dom'
+import { Outlet, useLocation } from 'react-router-dom'
+import { Light, PogoTabs } from '@/components/pogo'
 
-const SECTIONS = [
-  { to: '/perfil', label: 'Resumen', end: true },
-  { to: '/perfil/historico', label: 'Histórico' },
-  { to: '/perfil/resenas', label: 'Reseñas' },
-  { to: '/perfil/listas', label: 'Listas' },
-  { to: '/perfil/tags', label: 'Tags' },
-  { to: '/perfil/estadisticas', label: 'Estadísticas' },
-  { to: '/perfil/artistas', label: 'Artistas' },
-  { to: '/perfil/siguiendo', label: 'Siguiendo' },
-  { to: '/perfil/seguidores', label: 'Le siguen' },
-  { to: '/perfil/ajustes', label: 'Ajustes' },
+// Pestanas del Figma (Profile). Las demas secciones (reseñas, tags, estadisticas, ajustes...) siguen
+// colgando de /perfil y se abren desde sus enlaces; ahi no hay pestaña activa.
+const TABS = [
+  { to: '/perfil', label: 'Profile', end: true },
+  { to: '/perfil/historico', label: 'Diary' },
+  { to: '/perfil/wishlist', label: 'Want to go' },
+  { to: '/perfil/actividad', label: 'Activity' },
+  { to: '/perfil/listas', label: 'Lists' },
 ]
 
 export function PerfilLayout() {
-  const nav = useRef<HTMLElement>(null)
   const { pathname } = useLocation()
-  // Deja la seccion activa a la vista cuando el menu hace scroll horizontal
-  useEffect(() => {
-    const el = nav.current?.querySelector<HTMLElement>('a.active')
-    if (el && nav.current) nav.current.scrollTo({ left: Math.max(0, el.offsetLeft - 16) })
-  }, [pathname])
+  // Solo el resumen tiene diseno Pogo completo (panel oscuro a todo el ancho); el resto va en la columna normal.
+  const pogo = pathname === '/perfil' || pathname === '/perfil/'
   return (
-    <div>
-      <nav ref={nav} aria-label="Secciones del perfil" className="subnav">
-        {SECTIONS.map((s) => (
-          <NavLink
-            key={s.to}
-            to={s.to}
-            end={s.end ?? false}
-            className={({ isActive }) => (isActive ? 'active' : '')}
-          >
-            {s.label}
-          </NavLink>
-        ))}
-      </nav>
-      <div>
+    <>
+      <Light className={pogo ? '' : 'pb-0'}>
+        <PogoTabs items={TABS} variant="tight" />
+      </Light>
+      {pogo ? (
         <Outlet />
-      </div>
-    </div>
+      ) : (
+        <div className="mx-auto w-full max-w-[1120px] px-4 pt-8 pb-16">
+          <Outlet />
+        </div>
+      )}
+    </>
   )
 }

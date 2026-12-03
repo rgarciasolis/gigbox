@@ -1,6 +1,10 @@
 import { Link, Route, Routes } from 'react-router-dom'
-import { Layout } from '@/components/Layout'
-import { Home } from '@/screens/Home'
+import { Layout, Legacy } from '@/components/Layout'
+import { HomeConcerts, HomeLayout, HomeLists, HomeReviews } from '@/screens/pogo/Home'
+import { Menu } from '@/screens/pogo/Menu'
+import { Buscar } from '@/screens/pogo/Buscar'
+import { BuscarGigs } from '@/screens/pogo/BuscarGigs'
+import { Actividad } from '@/screens/perfil/Actividad'
 import { Conciertos } from '@/screens/Conciertos'
 import { Ficha } from '@/screens/Ficha'
 import { Sala } from '@/screens/Sala'
@@ -35,23 +39,24 @@ function NotFound() {
 export function App() {
   return (
     <Routes>
+      {/* Menu a pantalla completa (movil), sin cabecera */}
+      <Route path="menu" element={<Menu />} />
       <Route element={<Layout />}>
-        <Route index element={<Home />} />
-        <Route path="conciertos" element={<Conciertos />} />
-        <Route path="conciertos/:id" element={<Ficha />} />
-        <Route path="salas/:id" element={<Sala />} />
-        <Route path="wishlist" element={<Wishlist />} />
-        <Route path="actividad/wishlists" element={<ActividadWishlists />} />
-        <Route path="actividad/resenas" element={<ActividadResenas />} />
-        <Route path="avisos" element={<Avisos />} />
-        <Route path="listas/:id" element={<ListaDetalle />} />
-        <Route path="u/:id" element={<PerfilPublico />} />
-        <Route path="personas" element={<BuscarPersonas />} />
+        {/* Pantallas con diseno Pogo */}
+        <Route element={<HomeLayout />}>
+          <Route index element={<HomeConcerts />} />
+          <Route path="reviews" element={<HomeReviews />} />
+          <Route path="lists" element={<HomeLists />} />
+        </Route>
+        <Route path="buscar" element={<Buscar />} />
+        <Route path="buscar/gigs" element={<BuscarGigs />} />
         <Route path="perfil" element={<PerfilLayout />}>
           <Route index element={<PerfilResumen />} />
           <Route path="historico" element={<Historico />} />
-          <Route path="resenas" element={<Resenas />} />
+          <Route path="wishlist" element={<Wishlist />} />
+          <Route path="actividad" element={<Actividad />} />
           <Route path="listas" element={<Listas />} />
+          <Route path="resenas" element={<Resenas />} />
           <Route path="tags" element={<Tags />} />
           <Route path="estadisticas" element={<Estadisticas />} />
           <Route path="siguiendo" element={<Siguiendo />} />
@@ -60,7 +65,20 @@ export function App() {
           <Route path="ajustes" element={<Ajustes />} />
           <Route path="ajustes/suscripcion" element={<Suscripcion />} />
         </Route>
-        <Route path="*" element={<NotFound />} />
+        {/* Pantallas todavia sin diseno Pogo: mismo contenido, dentro del marco nuevo */}
+        <Route element={<Legacy />}>
+          <Route path="conciertos" element={<Conciertos />} />
+          <Route path="conciertos/:id" element={<Ficha />} />
+          <Route path="salas/:id" element={<Sala />} />
+          <Route path="wishlist" element={<Wishlist />} />
+          <Route path="actividad/wishlists" element={<ActividadWishlists />} />
+          <Route path="actividad/resenas" element={<ActividadResenas />} />
+          <Route path="avisos" element={<Avisos />} />
+          <Route path="listas/:id" element={<ListaDetalle />} />
+          <Route path="u/:id" element={<PerfilPublico />} />
+          <Route path="personas" element={<BuscarPersonas />} />
+          <Route path="*" element={<NotFound />} />
+        </Route>
       </Route>
     </Routes>
   )

@@ -1,10 +1,13 @@
 import type { FeedRepository } from '@/domain/repositories'
 import { ACTIVITY_LIST_MAX, HOME_BLOCK_SIZE } from '@/domain/limits'
-import type { ContactWishlistAdd, HomeFeed, ReviewView } from '@/domain/types'
+import type { ContactWishlistAdd, FriendsGig, HomeFeed, ReviewView } from '@/domain/types'
 import { getMockConfig } from './config'
 import { gigs, state, userById, venueById } from './db'
 import { call } from './latency'
-import { followingIds, isPastGig, me, reviewView, summary } from './selectors'
+import { followingIds, isPastGig, me, myWishlist, reviewView, summary } from './selectors'
+
+const DAY_MS = 86_400_000
+const NEW_WINDOW_DAYS = 30
 
 function contactWishlistAdds(): ContactWishlistAdd[] {
   if (getMockConfig().empty) return []
@@ -27,43 +30,74 @@ function contactReviews(): ReviewView[] {
     .map(reviewView)
 }
 
+/** Agrupa las altas de los contactos por concierto (el mas reciente primero). */
+function groupByGig(adds: ContactWishlistAdd[]): FriendsGig[] {
+  const byGig = new Map<string, FriendsGig>()
+  for (const a of adds) {
+    const found = byGig.get(a.gig.gig.id)
+    if (found) found.users.push(a.user)
+    else byGig.set(a.gig.gig.id, { gig: a.gig, users: [a.user], addedAt: a.addedAt })
+  }
+  return [...byGig.values()]
+}
+
 export const feedRepository: FeedRepository = {
   listContactWishlistAdds: () => call(contactWishlistAdds),
   listContactReviews: () => call(contactReviews),
   getHome: () =>
     call((): HomeFeed => {
-      const empty = getMockConfig().empty
-      const following = new Set(followingIds())
-
-      if (following.size > 0) {
-        const adds = contactWishlistAdds()
-        const reviews = contactReviews()
+      const city = me().city
+      const hasContacts = followingIds().length > 0
+      if (getMockConfig().empty) {
         return {
-          mode: 'contacts',
-          wishlistAdds: adds.slice(0, HOME_BLOCK_SIZE),
-          moreWishlistAdds: adds.length > HOME_BLOCK_SIZE,
-          reviews: reviews.slice(0, HOME_BLOCK_SIZE),
-          moreReviews: reviews.length > HOME_BLOCK_SIZE,
+          city,
+          hasContacts,
+          friendsGigs: [],
+          moreFriendsGigs: false,
+          latestInCity: [],
+          friendsReviews: [],
+          moreFriendsReviews: false,
+          popularReviews: [],
+          counters: { newGigs: 0, inWishlist: 0, newReviews: 0 },
         }
       }
+      const since = Date.now() - NEW_WINDOW_DAYS * DAY_MS
 
-      // Sin contactos: novedades y wishlist de mi ciudad
-      const city = me().city
-      if (empty) return { mode: 'city', city, latestInCity: [], wishlistOfCity: [] }
+      const friendsAll = groupByGig(contactWishlistAdds())
+      const reviewsAll = contactReviews()
+
       const inCity = gigs.filter((g) => !isPastGig(g) && venueById.get(g.venueId)!.city === city)
-      const latestInCity = [...inCity]
-        .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
-        .slice(0, 10)
-        .map((g) => summary(g.id))
-      const saves = new Map<string, number>()
-      for (const l of state.gigslists.filter((x) => x.kind === 'wishlist'))
-        for (const i of l.items) saves.set(i.gigId, (saves.get(i.gigId) ?? 0) + 1)
-      const wishlistOfCity = inCity
-        .map((g) => ({ g, n: saves.get(g.id) ?? 0 }))
-        .filter((x) => x.n > 0)
-        .sort((a, b) => b.n - a.n)
-        .slice(0, 10)
-        .map((x) => ({ ...summary(x.g.id), saves: x.n }))
-      return { mode: 'city', city, latestInCity, wishlistOfCity }
+      const latestInCityAll = [...inCity].sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+
+      // Resenas populares: las mas votadas (de cualquier usuario); a igualdad, las mas recientes
+      const likes = new Map<string, number>()
+      for (const l of state.reviewLikes) likes.set(l.attendanceId, (likes.get(l.attendanceId) ?? 0) + 1)
+      const popularReviews = state.attendances
+        .filter((a) => a.review)
+        .sort(
+          (a, b) =>
+            (likes.get(b.id) ?? 0) - (likes.get(a.id) ?? 0) || b.createdAt.localeCompare(a.createdAt),
+        )
+        .slice(0, HOME_BLOCK_SIZE)
+        .map(reviewView)
+
+      const following = new Set(followingIds())
+      return {
+        city,
+        hasContacts,
+        friendsGigs: friendsAll.slice(0, HOME_BLOCK_SIZE),
+        moreFriendsGigs: friendsAll.length > HOME_BLOCK_SIZE,
+        latestInCity: latestInCityAll.slice(0, HOME_BLOCK_SIZE).map((g) => summary(g.id)),
+        friendsReviews: reviewsAll.slice(0, HOME_BLOCK_SIZE),
+        moreFriendsReviews: reviewsAll.length > HOME_BLOCK_SIZE,
+        popularReviews,
+        counters: {
+          newGigs: inCity.filter((g) => new Date(g.createdAt).getTime() >= since).length,
+          inWishlist: myWishlist().items.filter((i) => !isPastGig(gigs.find((g) => g.id === i.gigId)!)).length,
+          newReviews: state.attendances.filter(
+            (a) => a.review && following.has(a.userId) && new Date(a.createdAt).getTime() >= since,
+          ).length,
+        },
+      }
     }),
 }

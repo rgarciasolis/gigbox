@@ -25,6 +25,7 @@ export const gigRepository: GigRepository = {
         if (filters.scope === 'past' && !past) return false
         if (filters.artistId && !g.artistIds.includes(filters.artistId)) return false
         const venue = venueById.get(g.venueId)!
+        if (filters.country && venue.country !== filters.country) return false
         if (filters.city && venue.city !== filters.city) return false
         if (filters.venueId && g.venueId !== filters.venueId) return false
         if (filters.genre) {
@@ -81,6 +82,8 @@ export const gigRepository: GigRepository = {
 
   getFacets: () =>
     call(() => ({
+      gigCount: gigs.length,
+      countries: [...new Set(venues.map((v) => v.country).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es')),
       cities: [...new Set(venues.map((v) => v.city))].sort((a, b) => a.localeCompare(b, 'es')),
       genres: [...new Set(artists.map((a) => a.genre).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es')),
       venues: [...venues].sort((a, b) => a.name.localeCompare(b.name, 'es')),
