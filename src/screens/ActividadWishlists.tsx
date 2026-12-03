@@ -6,7 +6,7 @@ import { useContactWishlistAdds } from '@/queries'
 export function ActividadWishlists() {
   const q = useContactWishlistAdds()
   return (
-    <Page title="Latest gigs added by your friends" back={{ to: '/', label: 'Home' }}>
+    <Page title="Latest gigs added by your friends" parent={{ to: '/', label: 'Home' }}>
       <Async query={q} isEmpty={(d) => d.length === 0} empty="Tus contactos no han añadido conciertos recientemente.">
         {(list) => (
           <GigList>

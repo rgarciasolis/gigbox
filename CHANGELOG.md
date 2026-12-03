@@ -1,5 +1,11 @@
 # Changelog
 
+## Barra de vuelta en las pantallas sin pestañas (2026-12-03)
+
+- Nuevo `BackBar`: **Back** vuelve a la pantalla de la que se viene (Home, un perfil, una búsqueda...) y, cuando hay sección padre, un acceso a ella a la derecha (Gigs en la ficha de concierto, Venues en la sala, Lists en una lista, Reviews o Home en las actividades de amigos).
+- Si se entra directo por enlace (sin historial dentro de la app), Back va a la sección padre o a la Home.
+- Lo llevan todas las pantallas con el marco `Page` (ficha, sala, lista, avisos, personas, actividades de amigos, 404) y el perfil de un amigo. La prop `back` de `Page` pasa a llamarse `parent`.
+
 ## Venues: sin municipios apuntados como sala (2026-12-03)
 
 - El listado de Venues ya no incluye entradas que son un municipio y no una sala (nombre igual al de una ciudad del catálogo o vacío: "Bilbao", "Barcelona", "Granollers", "Chapinería", "????"...). Son 27 de 1.023 en el conjunto reales; el listado queda en 996 salas.

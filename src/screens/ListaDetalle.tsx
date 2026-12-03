@@ -15,7 +15,7 @@ export function ListaDetalle() {
         return (
           <Page
             title={list.title}
-            back={{ to: mine ? '/perfil/listas' : '/lists', label: mine ? 'Lists' : 'Back' }}
+            parent={{ to: mine ? '/perfil/listas' : '/lists', label: 'Lists' }}
             meta={
               <>
                 <div>

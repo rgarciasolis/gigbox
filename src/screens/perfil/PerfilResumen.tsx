@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Async, Avatar, FollowButton, MutationError } from '@/components/ui'
 import {
   ActivityRow,
+  BackBar,
   DarkPanel,
   EmptyNote,
   Light,
@@ -44,6 +45,7 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
       {(
         <>
           <Light className={mine ? '!pt-8 md:!pt-10' : ''}>
+            {!mine && <BackBar />}
             <div className="flex flex-col gap-4">
               <div className="flex items-center gap-2 md:gap-6">
                 <span className="md:[&>span]:!size-20 md:[&>span]:!text-[24px] md:[&>span]:!leading-[80px]">
