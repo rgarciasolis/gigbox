@@ -2,7 +2,7 @@
 // colores tal cual el Figma; las clases `pogo-*` son los tokens de src/index.css.
 
 import { useRef, useState, type ReactNode, type SVGProps } from 'react'
-import { Link, NavLink } from 'react-router-dom'
+import { Link, NavLink, useNavigate } from 'react-router-dom'
 import type { GigSummary, ReviewView, User } from '@/domain/types'
 import { lineup } from '@/domain/format'
 import { useAddToWishlist, useRemoveFromWishlist, useToggleReviewLike } from '@/queries'
@@ -133,32 +133,59 @@ export function Stat({ value, label, to }: { value: ReactNode; label: string; to
 }
 
 /**
- * Pantalla Pogo estandar: zona clara con enlace de vuelta, titulo y datos, y panel oscuro con el contenido.
- * Dentro del panel, los elementos sueltos (h2, campos, botones, tablas) ya salen con la paleta oscura.
+ * Barra de vuelta de las pantallas sin pestanas: "Back" lleva a la pantalla de la que se viene (Home, un perfil,
+ * una busqueda...) y, si hay seccion padre (Gigs, Venues...), un acceso a ella a la derecha. Si se entra directo
+ * por enlace (sin historial en la app), "Back" va a la seccion padre o a la Home.
+ */
+export function BackBar({ parent }: { parent?: { to: string; label: string } }) {
+  const navigate = useNavigate()
+  const goBack = () => {
+    const idx = (window.history.state as { idx?: number } | null)?.idx ?? 0
+    if (idx > 0) navigate(-1)
+    else navigate(parent?.to ?? '/', { replace: true })
+  }
+  const cls =
+    'flex items-center text-[12px] leading-3 font-semibold text-pogo-500 uppercase no-underline transition-colors hover:text-pogo-900 hover:no-underline'
+  return (
+    <div className="mb-4 flex items-center justify-between gap-4">
+      <button
+        type="button"
+        onClick={goBack}
+        className={`${cls} !border-0 !bg-transparent !p-0 !text-[12px] !leading-3 !font-semibold !tracking-normal hover:!bg-transparent hover:!text-pogo-900`}
+      >
+        <ChevronLeft className="-ml-2" />
+        Back
+      </button>
+      {parent && (
+        <Link to={parent.to} className={cls}>
+          {parent.label}
+          <ChevronRight className="-mr-2" />
+        </Link>
+      )}
+    </div>
+  )
+}
+
+/**
+ * Pantalla Pogo estandar: zona clara con la barra de vuelta, titulo y datos, y panel oscuro con el contenido.
+ * `parent` es la seccion padre (Gigs, Venues, Lists...). Dentro del panel, los elementos sueltos (h2, campos,
+ * botones, tablas) ya salen con la paleta oscura.
  */
 export function Page({
   title,
-  back,
+  parent,
   meta,
   children,
 }: {
   title: ReactNode
-  back?: { to: string; label: string }
+  parent?: { to: string; label: string }
   meta?: ReactNode
   children: ReactNode
 }) {
   return (
     <>
       <Light>
-        {back && (
-          <Link
-            to={back.to}
-            className="mb-4 flex w-fit items-center text-[12px] leading-3 font-semibold text-pogo-500 uppercase no-underline transition-colors hover:text-pogo-900 hover:no-underline"
-          >
-            <ChevronLeft className="-ml-2" />
-            {back.label}
-          </Link>
-        )}
+        <BackBar parent={parent} />
         <PageTitle>{title}</PageTitle>
         {meta && <div className="mt-2 flex flex-col gap-2 text-[14px] leading-[19px] text-pogo-900 md:mt-4 md:text-[16px] md:leading-6">{meta}</div>}
       </Light>

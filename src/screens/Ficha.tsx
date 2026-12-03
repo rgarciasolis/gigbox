@@ -34,7 +34,7 @@ export function Ficha() {
       {(d) => (
         <Page
           title={lineup(d.artists)}
-          back={{ to: '/buscar/gigs', label: 'Gigs' }}
+          parent={{ to: '/buscar/gigs', label: 'Gigs' }}
           meta={
             <>
               <div>{formatDateTime(d.gig.startsAt)}</div>
