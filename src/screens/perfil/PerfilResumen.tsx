@@ -37,6 +37,57 @@ function Resumen({ userId }: { userId: string }) {
  * Perfil (Figma Profile): avatar, usuario y cifras; panel oscuro con favoritos, recientes y listas.
  * Lo usan el perfil propio (`mine`, con edicion de favoritos y listas) y el de un contacto (con Seguir).
  */
+export function ProfileHeader({ p, mine }: { p: ProfileData; mine: boolean }) {
+  return (
+    <div className="flex flex-col gap-4">
+      <div className="flex items-center gap-2 md:gap-6">
+        <span className="md:[&>span]:!size-20 md:[&>span]:!text-[24px] md:[&>span]:!leading-[80px]">
+          <Avatar user={p.user} size={62} />
+        </span>
+        <div className="flex min-w-0 flex-1 flex-col gap-2 md:flex-row md:items-center md:justify-between md:gap-6">
+          <p className="m-0 truncate text-[20px] leading-6 font-semibold tracking-[-0.4px] text-pogo-900 md:text-[24px]">
+            @{p.user.username}
+          </p>
+          <div className="flex items-center gap-4">
+            <Stat value={p.stats.following} label="Following" to={mine ? '/perfil/siguiendo' : undefined} />
+            <Stat value={p.stats.followers} label="Followers" to={mine ? '/perfil/seguidores' : undefined} />
+            <Stat value={p.stats.concertsTotal} label="Gigs" to={mine ? '/perfil/historico' : undefined} />
+          </div>
+        </div>
+      </div>
+      <div className="flex flex-col gap-2 text-pogo-900">
+        <p className="m-0 text-[16px] leading-[19px] md:text-[18px] md:leading-6">
+          {p.user.displayName} · {p.user.city}
+        </p>
+        {p.user.bio && (
+          <p className="m-0 text-[14px] leading-[19px] md:max-w-[500px] md:text-[16px] md:leading-6">{p.user.bio}</p>
+        )}
+        {!mine && (
+          <div className="mt-2">
+            <FollowButton userId={p.user.id} isFollowing={p.isFollowing} />
+          </div>
+        )}
+      </div>
+    </div>
+  )
+}
+
+/** Cabecera del perfil propio: la pinta `PerfilLayout` sobre las pestañas, en todas las secciones. */
+export function OwnProfileHeader() {
+  const me = useCurrentUser()
+  return <Async query={me}>{(u) => <OwnHeader userId={u.id} />}</Async>
+}
+
+function OwnHeader({ userId }: { userId: string }) {
+  const q = useProfile(userId)
+  return <Async query={q}>{(p) => <ProfileHeader p={p} mine />}</Async>
+}
+
+/**
+ * Perfil (Figma Profile): panel oscuro con favoritos, recientes y listas.
+ * Lo usan el perfil propio (`mine`, con edicion de favoritos y listas; la cabecera la pone el layout con las
+ * pestañas) y el de un contacto (con su cabecera y Seguir).
+ */
 export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
   const lists = useLists()
   const [editing, setEditing] = useState(false)
@@ -44,39 +95,12 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
     <>
       {(
         <>
-          <Light className={mine ? '!pt-8 md:!pt-10' : ''}>
-            {!mine && <BackBar />}
-            <div className="flex flex-col gap-4">
-              <div className="flex items-center gap-2 md:gap-6">
-                <span className="md:[&>span]:!size-20 md:[&>span]:!text-[24px] md:[&>span]:!leading-[80px]">
-                  <Avatar user={p.user} size={62} />
-                </span>
-                <div className="flex min-w-0 flex-1 flex-col gap-2 md:flex-row md:items-center md:justify-between md:gap-6">
-                  <p className="m-0 truncate text-[20px] leading-6 font-semibold tracking-[-0.4px] text-pogo-900 md:text-[24px]">
-                    @{p.user.username}
-                  </p>
-                  <div className="flex items-center gap-4">
-                    <Stat value={p.stats.following} label="Following" to={mine ? '/perfil/siguiendo' : undefined} />
-                    <Stat value={p.stats.followers} label="Followers" to={mine ? '/perfil/seguidores' : undefined} />
-                    <Stat value={p.stats.concertsTotal} label="Gigs" to={mine ? '/perfil/historico' : undefined} />
-                  </div>
-                </div>
-              </div>
-              <div className="flex flex-col gap-2 text-pogo-900">
-                <p className="m-0 text-[16px] leading-[19px] md:text-[18px] md:leading-6">
-                  {p.user.displayName} · {p.user.city}
-                </p>
-                {p.user.bio && (
-                  <p className="m-0 text-[14px] leading-[19px] md:max-w-[500px] md:text-[16px] md:leading-6">{p.user.bio}</p>
-                )}
-                {!mine && (
-                  <div className="mt-2">
-                    <FollowButton userId={p.user.id} isFollowing={p.isFollowing} />
-                  </div>
-                )}
-              </div>
-            </div>
-          </Light>
+          {!mine && (
+            <Light>
+              <BackBar />
+              <ProfileHeader p={p} mine={false} />
+            </Light>
+          )}
           <DarkPanel pt="pt-[38px]">
             <div>
               <div>

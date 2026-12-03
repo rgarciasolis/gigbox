@@ -1,5 +1,10 @@
 # Changelog
 
+## Perfil: pestañas bajo la cabecera (2026-12-03)
+
+- En el perfil propio, la cabecera (avatar, usuario, cifras, nombre, ciudad y bio) va arriba y las pestañas (Profile, Diary, Want to go, Lists) justo debajo. La cabecera se mantiene en todas las pestañas y en el resto de secciones de `/perfil` (Ajustes, Siguiendo, Seguidores...).
+- El perfil de un amigo no tiene pestañas (solo Profile), así que se queda igual.
+
 ## Títulos de sección con enlace (2026-12-03)
 
 - Título con enlace: en reposo, texto gris con flecha lima; al pasar el cursor, el texto pasa a lima (Figma "Frame 120/121").
