@@ -15,7 +15,7 @@ export function Sala() {
       {({ venue, upcoming, past }) => (
         <Page
           title={venue.name}
-          back={{ to: '/buscar', label: 'Venues' }}
+          back={{ to: '/venues', label: 'Venues' }}
           meta={
             <div>
               {venue.address ? `${venue.address}, ` : ''}
