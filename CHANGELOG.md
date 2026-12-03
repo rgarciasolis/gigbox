@@ -1,5 +1,12 @@
 # Changelog
 
+## Artistas separados, Activity a 14 px y acciones de la ficha (2026-12-03)
+
+- Importación del Excel: los artistas se separan también por "," y por "con" (fuera de paréntesis y corchetes), además de "+". Ej.: "Ernesto Artillo con Rocío Molina, Niño de Elche, ..." pasa a ser un cartel de varios artistas. Se descartan "etc." y los "y/and" sobrantes al inicio de un trozo. Excepción: "Kitty, Daisy and Lewis". Algunos nombres de eventos que no son artistas (títulos largos con coma) se parten también; los "y" no se separan porque hay muchos grupos con "y" en el nombre.
+- Al regenerar el conjunto reales cambian los ids de conciertos y artistas, y se restablece el estado local guardado en el navegador.
+- Activity: texto a 14 px en móvil y escritorio; en escritorio la acción "Voy" va alineada a la derecha.
+- Ficha: en la misma línea solo Voy y Like (en conciertos pasados, Fui/Quitar Fui y Like); estado de entrada, reseña y "Añadir a una lista" van debajo, cada uno en su línea.
+
 ## Correcciones de escritorio y móvil (2026-12-03)
 
 - Resultados de búsqueda de conciertos: una sola columna a ancho completo en escritorio.

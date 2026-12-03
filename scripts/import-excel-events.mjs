@@ -78,13 +78,38 @@ function hash(s) {
   return (h >>> 0) / 4294967296
 }
 
-// "(+ B)" -> " + B"; separa por "+"; limpia cada trozo
+// Separa por "," y " con " fuera de parentesis y corchetes ("A con B", "A, B, C"). Excepciones: nombres con coma.
+const KEEP_COMMA = /Kitty, Daisy/i
+const splitTop = (s) => {
+  if (KEEP_COMMA.test(s)) return [s]
+  const out = []
+  let depth = 0
+  let cur = ''
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i]
+    if ('([«“'.includes(c)) depth++
+    if (')]»”'.includes(c)) depth = Math.max(0, depth - 1)
+    if (depth === 0 && c === ',') {
+      out.push(cur)
+      cur = ''
+    } else if (depth === 0 && /^\scon\s/i.test(s.slice(i, i + 5))) {
+      out.push(cur)
+      cur = ''
+      i += 4
+    } else cur += c
+  }
+  out.push(cur)
+  return out
+}
+
+// "(+ B)" -> " + B"; separa por "+", "," y "con"; limpia cada trozo
 const splitArtists = (name) =>
   name
     .replace(/\(\s*\+\s*([^)]*)\)/g, ' + $1 ')
     .split('+')
-    .map((p) => p.replace(/\s+/g, ' ').trim())
-    .filter((p) => /[\p{L}\p{N}]/u.test(p) && !/^\d+$/.test(p))
+    .flatMap(splitTop)
+    .map((p) => p.replace(/\s+/g, ' ').replace(/^(and|y)\s+/i, '').trim())
+    .filter((p) => /[\p{L}\p{N}]/u.test(p) && !/^\d+$/.test(p) && !/^etc\.?$/i.test(p))
 
 // --- 1. Artistas
 const skByKey = new Map()

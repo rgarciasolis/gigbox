@@ -1,3098 +1,2558 @@
 [
  {
-  "id": "6f0d4c90-34fc-4af9-b7de-43d320561376",
+  "id": "22539f11-6263-4936-8431-79cf4d84d7ff",
   "userId": "a2849d73-eb43-48a9-87d0-90402c802d7c",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "c5139888-c81f-45fd-b657-0f47cec69e16",
-    "addedMinOffset": -41017,
+    "gigId": "0c315bc7-536b-4b92-ad67-636722f63744",
+    "addedMinOffset": -1974,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "3ab52b19-8618-43bd-8c85-cbcf7291ccbf",
+    "addedMinOffset": -48467,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "7930f3be-6ef8-4603-8535-1029f9fa34be",
-    "addedMinOffset": -39450,
+    "gigId": "fcf53e21-9cd0-4644-9944-2fae0fe42aa1",
+    "addedMinOffset": -24666,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "24fabbe7-e399-486c-b33b-9b869741e672",
-    "addedMinOffset": -20844,
+    "gigId": "425b6dcb-2e7f-42b7-b636-40e2b7c3199b",
+    "addedMinOffset": -21695,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "9dd26660-deca-4460-8c8e-f81a9d2a7d18",
+    "addedMinOffset": -14830,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "eef25a2d-f3b3-4b2f-91a7-c6681a80b228",
+    "addedMinOffset": -31636,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "81108527-2df6-4268-873c-66c90cac6df7",
+    "addedMinOffset": -59318,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "bcf2ea09-56f1-4eb9-a8e5-3ef227f1ba4f",
+    "addedMinOffset": -46663,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "935661ae-b87e-4d41-800e-319ea1fa2070",
+    "addedMinOffset": -47720,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "d2bc893d-09af-467a-a560-1c2cf8fd48d6",
-    "addedMinOffset": -24884,
+    "gigId": "00bbede3-6d3c-46fd-9b97-2262bf957283",
+    "addedMinOffset": -34884,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "48e4f947-3ae6-4f3d-ba89-5744ac8f9016",
-    "addedMinOffset": -11823,
+    "gigId": "56949d69-ad23-42df-83e2-2ca13d0bde47",
+    "addedMinOffset": -25134,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "a148fee8-6653-4a2b-8ca0-b14a14fd67b1",
-    "addedMinOffset": -18389,
+    "gigId": "d2d9136e-b6db-4cb5-839d-3500fa951600",
+    "addedMinOffset": -16108,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "2f486c21-11c1-4a1b-81fb-0d7fe1758ade",
-    "addedMinOffset": -60356,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "575f176c-9c51-4eec-9f64-7aa59f2b6c94",
-    "addedMinOffset": -42556,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "1d3d9b90-d1a7-440e-a2a6-a6fc546be4e8",
-    "addedMinOffset": -37263,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "ffa8a946-1088-4227-9931-3a5c252a02e5",
-    "addedMinOffset": -7811,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "a5abc424-9c06-4ca0-9667-d6d9942dff9e",
-    "addedMinOffset": -56653,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "ca4603a9-abf7-47ff-b3d9-6a1e3c2245b1",
-    "addedMinOffset": -20099,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "0d466d07-2f09-4dcd-8eb1-a20bac6e5eaf",
+    "gigId": "27207f31-da38-4015-83be-bffd887ed4bc",
     "addedMinOffset": -86400,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "774ee182-8e87-4c33-87b9-0a1de84c38e7",
+    "gigId": "4ba02de6-43da-44fe-9d4e-435eea2cfedd",
     "addedMinOffset": -86400,
     "ticketStatus": "has_ticket"
    }
   ]
  },
  {
-  "id": "65d82b17-5356-4b0e-86a0-35fbda82edc4",
+  "id": "b62aeeb6-9759-4ec8-8fd5-51b7d7d36a30",
   "userId": "a2849d73-eb43-48a9-87d0-90402c802d7c",
   "kind": "custom",
-  "title": "Fuera de España",
-  "description": "Viajes por concierto.",
-  "items": [
-   {
-    "gigId": "0cfe136e-74bf-45d8-a0ed-7eb645641f33",
-    "addedMinOffset": -103322,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "32370011-a8c4-443b-9b7e-8bc59f45b574",
-    "addedMinOffset": -83855,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "db62ff1c-2d6f-4a43-9809-d2067c4a7b8d",
-    "addedMinOffset": -132837,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "1822101d-2eae-41b7-9818-c0571f2248bc",
-    "addedMinOffset": -92389,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "cb09ad74-a4c4-47cd-a5b0-f4637c2921ab",
-    "addedMinOffset": -2421,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "986dc74c-69e6-4ae1-b3f6-270aa593b49a",
-    "addedMinOffset": -29869,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "5891ae95-b8f5-488a-9909-61000e47ecfd",
-  "userId": "a2849d73-eb43-48a9-87d0-90402c802d7c",
-  "kind": "custom",
-  "title": "Pendientes de repetir",
+  "title": "Festivales",
   "description": null,
   "items": [
    {
-    "gigId": "c6dc9468-799b-45b7-8a2e-00dcc1903e65",
-    "addedMinOffset": -19102,
+    "gigId": "10d2d816-ca24-4292-b4d0-f7d1be30dd43",
+    "addedMinOffset": -40821,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "e152c4c9-6066-4d77-8066-c996fce9ea58",
-    "addedMinOffset": -58658,
+    "gigId": "fc9fd841-138a-401c-86be-b63c3115001e",
+    "addedMinOffset": -34613,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "c21259ce-3e38-4651-a907-e8ea22db60f1",
-    "addedMinOffset": -69954,
+    "gigId": "b8b1f0d7-2b6c-4fba-a114-e187a10a2818",
+    "addedMinOffset": -99312,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "38cf6919-e389-4f2b-bb22-859f3d7f3e92",
-    "addedMinOffset": -63580,
+    "gigId": "ff588923-eeaf-45f2-97aa-1c1147146e33",
+    "addedMinOffset": -45240,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "f252524c-dff2-405c-b6cd-fa4f8c1c0a58",
-    "addedMinOffset": -82429,
+    "gigId": "0c35b5c4-e7fc-43f3-967c-10bde47a8a63",
+    "addedMinOffset": -154374,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "64e08b2b-ac71-403c-9aa8-56590d2e1035",
-    "addedMinOffset": -54561,
+    "gigId": "4d7dc1a8-3fdc-4aab-9437-d71961856dda",
+    "addedMinOffset": -96972,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "475de711-5e40-4961-a1d9-252ef3c808df",
+    "addedMinOffset": -82036,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "faef18c4-47cf-4df6-a2d8-06c86a4263b2",
+    "addedMinOffset": -57256,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "b2ea1db2-70a6-43fd-b9f3-9f61dd48a3d0",
+  "id": "60808036-abb5-445b-9282-f444f34399d2",
   "userId": "a2849d73-eb43-48a9-87d0-90402c802d7c",
   "kind": "custom",
   "title": "Para ir en grupo",
   "description": "Planes con amigos.",
   "items": [
    {
-    "gigId": "b88cf3b9-84ad-4e8e-bbf3-a8a6b1a58253",
-    "addedMinOffset": -75654,
+    "gigId": "d9b124df-a64c-419c-9641-9cd2fde85dac",
+    "addedMinOffset": -144817,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "1f990866-f40c-4b15-9391-342bb3e06f35",
-    "addedMinOffset": -150826,
+    "gigId": "96b05e45-b92e-433c-b8ce-63506a98f01f",
+    "addedMinOffset": -81867,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "c61066bf-6979-49f6-856e-134c47d8d933",
-    "addedMinOffset": -61037,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "e7f608de-ffe0-401e-af4c-36592a65ac3e",
-    "addedMinOffset": -138079,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "bbfa4e1a-9d33-4f48-bee2-456ed17e26c7",
-    "addedMinOffset": -107502,
+    "gigId": "13c35b57-d367-4d3b-8fc8-c5f46321ae1f",
+    "addedMinOffset": -150595,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "f4aadd5e-e0aa-4432-b62f-fb331328d122",
+  "id": "5b112fd3-e17e-40bc-b08c-847841965e04",
+  "userId": "a2849d73-eb43-48a9-87d0-90402c802d7c",
+  "kind": "custom",
+  "title": "Fuera de España",
+  "description": "Viajes por concierto.",
+  "items": [
+   {
+    "gigId": "31cc2345-39ae-42b2-87b2-75c3447abf29",
+    "addedMinOffset": -72672,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "dedbbfa3-d4da-4c6a-bbfc-0385cf148eeb",
+    "addedMinOffset": -95815,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "d7404076-9ef3-4812-a4de-4cbdfa06758a",
+    "addedMinOffset": -160696,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "8691dc5b-d3c9-429c-9131-a9d3c6a43091",
+    "addedMinOffset": -36312,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "4dbf41fd-eb9e-442f-a44a-e94fd4af8c9b",
+    "addedMinOffset": -88778,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "9652c429-782e-46c3-a16d-80626f76d75b",
+    "addedMinOffset": -69310,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "6debe391-bf31-498a-b792-c883d24a353f",
   "userId": "3a34bd83-441a-4abe-8f6f-210579e1be4b",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "e687f032-0df5-4935-99f7-756f88d13a91",
-    "addedMinOffset": -11846,
+    "gigId": "d5958e08-bfe8-46be-a6f0-081b303c3348",
+    "addedMinOffset": -48282,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "3bf2dee4-e4bf-4b33-9fa8-6a3b75eef99f",
-    "addedMinOffset": -1235,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "48e3ce52-ffa8-4615-b346-3920f80739ef",
-    "addedMinOffset": -51177,
+    "gigId": "eab7c4f2-4aa6-46db-a571-503a5224401c",
+    "addedMinOffset": -37279,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "43e14ea8-02aa-4a20-951f-2c1a3d59f386",
-    "addedMinOffset": -33837,
+    "gigId": "2eb1f038-91be-4753-bd3f-5efe1e15abb7",
+    "addedMinOffset": -55164,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "db972cdd-7792-46f3-843e-f6667a12f88d",
-    "addedMinOffset": -58869,
+    "gigId": "d522f5c2-adcf-4734-a9aa-3eff1fdf31f1",
+    "addedMinOffset": -44550,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "eed70b8d-c4de-441f-83e7-494ea633d98a",
-    "addedMinOffset": -20332,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "01fe5e83-e95d-40ce-9edb-93f8f316fcc9",
-    "addedMinOffset": -16106,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "4fb23684-5ab4-4216-b11f-1d4a42e260e2",
-    "addedMinOffset": -30170,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "c6811e30-23eb-4e8d-bc02-60f921ff18f2",
-    "addedMinOffset": -10284,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "baf65889-cfbb-40c5-ab2f-0bbee467775b",
-    "addedMinOffset": -47444,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "de16aa76-29fc-45dc-b2b7-b309d796093f",
-    "addedMinOffset": -57910,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "09f28a72-4b30-4f9e-88a7-3198a4bfd7ee",
-    "addedMinOffset": -48696,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "a46a607b-32b9-43d0-924d-fc803b5fa750",
-    "addedMinOffset": -3745,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "0a80e824-9ef9-4358-b549-476c1f33b115",
-    "addedMinOffset": -40662,
+    "gigId": "abf12b0c-0f60-4b30-99fc-5ca943d07254",
+    "addedMinOffset": -10010,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "aae6213b-580e-4a93-8001-35d2be6a9dd2",
+  "id": "593fdc28-cd6b-4c4c-840a-f216bbf564be",
   "userId": "e69595b4-7dbf-4e68-91b5-ce17d2f2bb36",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "a010a756-ae23-4cfc-83a1-ca62c5c83e52",
-    "addedMinOffset": -38060,
+    "gigId": "cba94fe5-c350-4cda-ac26-de30078d7051",
+    "addedMinOffset": -47935,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "bf5df722-7ddb-4c4e-820f-93d6717839a6",
-    "addedMinOffset": -3877,
+    "gigId": "1f0f73e6-3e91-45e1-a653-be07b3c754f4",
+    "addedMinOffset": -1484,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "662fe0bc-b114-48c6-8926-e51900f12a01",
+    "addedMinOffset": -20979,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "b21898d3-121c-4724-9340-78c6cdca805f",
-    "addedMinOffset": -17223,
+    "gigId": "69724d56-337c-4370-96b2-2f7db563f9aa",
+    "addedMinOffset": -48358,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "996dfed3-ccaf-4eef-a1cc-7fb238d63233",
-    "addedMinOffset": -49096,
-    "ticketStatus": "no_ticket"
+    "gigId": "3713c109-2a74-4ec3-925e-daacf109e609",
+    "addedMinOffset": -48496,
+    "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "964a2244-6b1b-4a5e-9334-ec58d0c510df",
-    "addedMinOffset": -21267,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "cf8ff455-527a-44c9-9231-92f3bdadd3a4",
-    "addedMinOffset": -6089,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "547cd031-dce1-4798-b38b-c8095471a449",
-    "addedMinOffset": -32043,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "bed2e147-e712-494f-9242-1c6967b9b810",
-    "addedMinOffset": -37161,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "6701a45a-32bb-469b-becc-5dfc64eaf8a1",
-    "addedMinOffset": -55694,
+    "gigId": "9e3c366e-f898-4e84-950e-bdeab76143cb",
+    "addedMinOffset": -19540,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "108dc195-9d26-4392-bafe-16def7f4bfcb",
+  "id": "424345d2-78a5-4aa4-8b77-8b40e0cb592e",
   "userId": "e69595b4-7dbf-4e68-91b5-ce17d2f2bb36",
   "kind": "custom",
-  "title": "Pendientes de repetir",
-  "description": null,
+  "title": "Fuera de España",
+  "description": "Viajes por concierto.",
   "items": [
    {
-    "gigId": "ea9b0d4e-b9d2-4575-a4f4-29ff690b2daa",
-    "addedMinOffset": -110559,
+    "gigId": "a8e30121-b8af-4356-8c05-c93077f6435b",
+    "addedMinOffset": -102908,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "b823e4f4-c329-43cb-89ff-62c0ec39f299",
-    "addedMinOffset": -72534,
+    "gigId": "6fdba78f-2ad6-4795-bc89-3b68e748615f",
+    "addedMinOffset": -142182,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "91234a05-aeb9-4ffa-8ccb-58e50718c908",
-    "addedMinOffset": -53164,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "2994c486-32f2-4f9b-be82-9625b3d8decb",
-    "addedMinOffset": -143914,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "27277eba-96b2-42be-908a-1f35ec43ee9b",
-    "addedMinOffset": -64118,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "0ea06173-849b-4173-888b-b3989c55be57",
-    "addedMinOffset": -97891,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "d4323f89-47bf-4cbc-9809-d58857098713",
-    "addedMinOffset": -28998,
+    "gigId": "b92e8935-94c0-4c24-acca-decf55c9ec15",
+    "addedMinOffset": -34965,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "42ed9ef9-7e2f-458a-a53b-ec2ba79c7e36",
+  "id": "d8c64fba-1746-4d90-abb0-d6a047c20a03",
   "userId": "5c62d50b-aee3-4972-8bb4-4503f9f22846",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "99a662bb-cb48-40bf-927d-3b29c41f994b",
-    "addedMinOffset": -55453,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "0128bf6d-f00c-4b54-8c65-be616bfd1b77",
-    "addedMinOffset": -12395,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "e48d3739-5168-4630-a229-4dfb52aa8507",
-    "addedMinOffset": -9798,
+    "gigId": "bb8d50a1-c475-4bf9-8bd3-6acaea54b3fe",
+    "addedMinOffset": -22383,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "180624db-0edd-410b-8011-d45d55d891f1",
-    "addedMinOffset": -13900,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "3ab77e91-933f-4a8c-b3b8-9baac850250c",
-    "addedMinOffset": -10537,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "512ea9ec-5b35-46f8-a4aa-fbc0c85b9cd0",
-    "addedMinOffset": -52943,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "c797f19c-8a40-428d-be5c-2759c190a081",
-    "addedMinOffset": -21799,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "70f71d9e-2323-4cd2-bdec-69defc5a5bb7",
-    "addedMinOffset": -29383,
+    "gigId": "91532e13-b899-454b-aa42-fcff7da52186",
+    "addedMinOffset": -15398,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "d0886b0b-c58a-4f11-a9bf-144909957939",
-    "addedMinOffset": -38877,
-    "ticketStatus": "has_ticket"
-   }
-  ]
- },
- {
-  "id": "85d1894d-0d49-4ab0-adaa-8e5204619f01",
-  "userId": "57989354-5a32-4b51-9093-76bec72d8de7",
-  "kind": "wishlist",
-  "title": "Wishlist",
-  "description": null,
-  "items": [
-   {
-    "gigId": "7278552e-a38a-4d0a-9031-9d5cd3fd0d71",
-    "addedMinOffset": -29703,
+    "gigId": "e738a09b-ea89-440d-9c96-8e423b72f757",
+    "addedMinOffset": -56921,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "10dab14e-118c-479e-9ead-d9f2317657d3",
-    "addedMinOffset": -63511,
+    "gigId": "e40eddee-9b1d-469c-8485-d4eb5e68c788",
+    "addedMinOffset": -51762,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "ea6b6e9c-e7c9-4669-b5ba-64029d6c2837",
-    "addedMinOffset": -33267,
+    "gigId": "254efb13-f7ef-4457-b4c4-779735697d3b",
+    "addedMinOffset": -14071,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "b8ea20a4-8a33-464e-acc9-c8c6aca56fbc",
-    "addedMinOffset": -17081,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "b351eef1-0d82-4871-9a23-802f836f8c10",
-    "addedMinOffset": -58241,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "32e48491-f242-4d99-a079-5febd9e7c37f",
-    "addedMinOffset": -27180,
+    "gigId": "7b8af19a-4b1f-4cfe-a411-1581bb724209",
+    "addedMinOffset": -6153,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "4e235598-4278-435c-842f-16b697614d43",
-    "addedMinOffset": -9458,
+    "gigId": "11905baf-76bc-4704-8a10-f5d1c0585017",
+    "addedMinOffset": -47606,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "5e312a13-92da-4b3d-b741-6f01e4b18896",
-    "addedMinOffset": -51597,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "1bccf7af-5eee-43cb-b465-bae0173266e1",
-    "addedMinOffset": -56139,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "b936b4a2-39ca-45a4-85a8-9b91b68961fc",
-    "addedMinOffset": -48658,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "a7cf830a-f4f0-417d-bbdd-85bab85f0b81",
-    "addedMinOffset": -28571,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "2f909108-4861-4b00-8d08-07dcad8009ea",
-    "addedMinOffset": -38745,
+    "gigId": "f6d635db-24fc-41eb-a781-0d5a8299faf1",
+    "addedMinOffset": -1591,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "8ae4f52a-2313-4a27-92dd-c7df8a668f7e",
-  "userId": "57989354-5a32-4b51-9093-76bec72d8de7",
-  "kind": "custom",
-  "title": "Para ir en grupo",
-  "description": "Planes con amigos.",
-  "items": [
-   {
-    "gigId": "4b5753e1-c8df-43a5-ae9e-e929f50b87bc",
-    "addedMinOffset": -73065,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "ea9a5d91-96ba-497a-a962-b1d16b543042",
-    "addedMinOffset": -120202,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "b4bfe3f7-debc-4a81-a4a1-2a5d84f31f79",
-    "addedMinOffset": -40458,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "8435d8fb-3b32-4c31-a827-781e8814c071",
-    "addedMinOffset": -126713,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "31417a37-b6c5-45bb-9eab-ecef35656ad3",
-    "addedMinOffset": -163581,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "d45c5b86-2205-4781-a172-2e007de8b1e9",
-    "addedMinOffset": -44172,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "6c31d01f-742d-4caa-b982-b15d5c35375d",
-  "userId": "f7ddb012-8acf-4dad-b957-ea5fa5d2501a",
-  "kind": "wishlist",
-  "title": "Wishlist",
-  "description": null,
-  "items": [
-   {
-    "gigId": "756c35ed-e02e-402d-963e-75a43aad738d",
-    "addedMinOffset": -36611,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "21aa699e-2850-4e79-b9c4-44851b9392fb",
-    "addedMinOffset": -64066,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "441aec50-4340-44d5-bff1-7629509c4126",
-    "addedMinOffset": -2312,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "0514d9cb-c03f-4f82-83ba-4236f573b5a2",
-    "addedMinOffset": -57156,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "07d2a631-566e-48cc-ad7e-34641131cea4",
-    "addedMinOffset": -26742,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "3e7b3142-bc2f-4c05-a7f0-230430a8bca2",
-    "addedMinOffset": -22845,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "44297cc3-e344-46ff-85d9-a5c1eda40f27",
-    "addedMinOffset": -3616,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "512ea9ec-5b35-46f8-a4aa-fbc0c85b9cd0",
-    "addedMinOffset": -14409,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "9e5487e1-073b-4edd-a7b0-4a0086b5647f",
-    "addedMinOffset": -22599,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "6544a92c-48ff-4d83-ab36-8e966e350faa",
-    "addedMinOffset": -63795,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "b9deccab-f12b-40c0-b60b-3049fc5ca943",
-    "addedMinOffset": -28081,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "5e5f6ebd-4fc2-4ed8-a774-a2501bbe0ff1",
-    "addedMinOffset": -26901,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "249923d0-c402-401c-a648-3e9cbe6bc17f",
-    "addedMinOffset": -15797,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "2e94c57f-f3c0-45be-891e-2bb9eb857625",
-  "userId": "f7ddb012-8acf-4dad-b957-ea5fa5d2501a",
-  "kind": "custom",
-  "title": "Mis mejores directos",
-  "description": "Los conciertos que más recuerdo.",
-  "items": [
-   {
-    "gigId": "284de4cb-dfa0-4675-aa14-6ab1308df7d8",
-    "addedMinOffset": -132235,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "337666bb-7088-4001-b7f4-0c676f4a3b0c",
-    "addedMinOffset": -146748,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "5642b26c-3159-4de1-a959-5704b11a5ba0",
-    "addedMinOffset": -127063,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "62e1c99b-4935-4f07-8940-31d2f8855f4e",
-  "userId": "f7ddb012-8acf-4dad-b957-ea5fa5d2501a",
-  "kind": "custom",
-  "title": "Para ir en grupo",
-  "description": "Planes con amigos.",
-  "items": [
-   {
-    "gigId": "6e47d0ab-86e9-4fe0-b7cd-384b32395d0e",
-    "addedMinOffset": -83754,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "c2d95bca-baa4-4b9d-a11d-4282a7a5409c",
-    "addedMinOffset": -105768,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "ab09339d-8cd2-4f73-90bb-653cc5471b2e",
-    "addedMinOffset": -3934,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "64ed6067-56b5-4855-a974-64e3d37b6a4b",
-    "addedMinOffset": -169697,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "023e9952-de00-4f30-8a48-f7cc01c8555b",
-    "addedMinOffset": -136782,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "337c8bdd-5c05-4cc2-ab23-fad9ba0d167a",
-    "addedMinOffset": -96587,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "00d764e5-91c7-48b4-ac5d-434ce8f8401b",
-    "addedMinOffset": -144581,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "bba39f14-2f4b-48cc-b2da-c4dafe68979c",
-  "userId": "420479bc-c3a8-4777-9542-8488a6202f1d",
-  "kind": "wishlist",
-  "title": "Wishlist",
-  "description": null,
-  "items": [
-   {
-    "gigId": "82355993-9a41-4866-a87e-fffb2f81b323",
-    "addedMinOffset": -18188,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "755c98f0-01b6-45cb-8ccb-4d73e88a4cfd",
-    "addedMinOffset": -45640,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "c60ee62a-b02f-468b-9336-30ab48675f56",
-    "addedMinOffset": -15399,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "7930f3be-6ef8-4603-8535-1029f9fa34be",
-    "addedMinOffset": -31128,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "a32ec3f7-03d8-4fb0-b56f-19e15c1ead9e",
-    "addedMinOffset": -53306,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "0ebe2786-e992-485d-8e69-4d2068a2484d",
-    "addedMinOffset": -50764,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "ab5bd0f1-54d5-4fb9-8c7d-96f4e4eb4abd",
-    "addedMinOffset": -4813,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "575f176c-9c51-4eec-9f64-7aa59f2b6c94",
-    "addedMinOffset": -46844,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "a1b8174a-aeeb-4ccb-a4a5-c1e25a983745",
-    "addedMinOffset": -8082,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "2295c942-2796-4a66-b678-ccb767b4ecac",
-    "addedMinOffset": -30570,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "6416ad01-fa14-4d36-8581-96dec18bfb35",
-    "addedMinOffset": -52845,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "2aa34df2-cef7-4d4c-aa6a-7c897745ac47",
-    "addedMinOffset": -38633,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "fd62c6c2-d389-40ab-8676-4ff510c7fcca",
-    "addedMinOffset": -40294,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "d502438d-ac95-4353-9c79-40eb8abd743a",
-  "userId": "420479bc-c3a8-4777-9542-8488a6202f1d",
+  "id": "bfb24a01-7550-4d2e-acad-d5c5dfc66e68",
+  "userId": "5c62d50b-aee3-4972-8bb4-4503f9f22846",
   "kind": "custom",
   "title": "Fuera de España",
   "description": "Viajes por concierto.",
   "items": [
    {
-    "gigId": "647572ef-4469-4078-9d6d-97abb531c25c",
-    "addedMinOffset": -142656,
+    "gigId": "3b353850-e3df-4e34-8b50-29cac26f30b3",
+    "addedMinOffset": -163288,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "74bb932e-2eb0-44da-9054-700276df082a",
-    "addedMinOffset": -135720,
+    "gigId": "c7ffa797-09a9-41d1-9d78-3517bc3f0849",
+    "addedMinOffset": -17185,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "821bdc8c-33fa-45f5-9c32-7ce1c80a86fe",
-    "addedMinOffset": -27891,
+    "gigId": "fc104331-9fc8-406e-9a15-546f45fecab4",
+    "addedMinOffset": -126710,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "75574643-6123-4abc-bf68-4fa0d81c57fc",
+    "addedMinOffset": -3527,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "0051828f-f7a9-462d-bb59-6d8de3ffe127",
+    "addedMinOffset": -87893,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "3dd14dd1-9bba-440f-abcd-af37977eda50",
+    "addedMinOffset": -136922,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "10cda7a5-ce10-43a0-9483-5ff1153d2d57",
+    "addedMinOffset": -139605,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "ad69460e-3233-4c54-aa6d-af4b903ceb2d",
+    "addedMinOffset": -62329,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "66fa4757-16f9-4573-b54a-5d99f0d0f077",
-  "userId": "420479bc-c3a8-4777-9542-8488a6202f1d",
-  "kind": "custom",
-  "title": "Para ir en grupo",
-  "description": "Planes con amigos.",
-  "items": [
-   {
-    "gigId": "1d1c609b-f2a3-4b02-aa2f-8fa648aebde1",
-    "addedMinOffset": -65894,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "b98cde04-2584-4182-9be0-e6396843f6d4",
-    "addedMinOffset": -79071,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "091e8cb4-0dd6-487e-9576-4662c366f7e1",
-    "addedMinOffset": -68893,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "44e712fd-a565-4e2c-8942-65491b84b510",
-    "addedMinOffset": -25717,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "f6a5e6ae-9966-4124-87b0-8b662b24cf72",
-    "addedMinOffset": -66110,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "ac8e0327-2599-4f3d-a6ab-54b376df17ae",
-    "addedMinOffset": -165024,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "72c25093-cc35-4916-8907-bd211a7b5204",
-  "userId": "3b91fcac-8c82-4110-9aa8-f0654d83ff48",
+  "id": "704cb73d-9500-4ce9-8947-d95a68066423",
+  "userId": "57989354-5a32-4b51-9093-76bec72d8de7",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "86557732-e8c3-4384-8b52-a3772b32d733",
-    "addedMinOffset": -10464,
+    "gigId": "9bdcd102-e2a9-4b20-bca1-ba38046c2809",
+    "addedMinOffset": -15312,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "ac9b7d62-a9f5-4c48-adf9-3f560755b88a",
-    "addedMinOffset": -2407,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "e91ee87d-b402-45a5-935e-64e1088adfd0",
-    "addedMinOffset": -23800,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "d369ebd6-3e19-41da-a903-efcc3dcf8904",
-    "addedMinOffset": -54451,
+    "gigId": "b80f1314-296e-4fde-9bd0-dca4603a9abf",
+    "addedMinOffset": -41257,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "8795714d-5fbe-463c-aeb9-36ad73e8ea06",
-    "addedMinOffset": -26797,
+    "gigId": "17b02e0c-6409-4104-81d7-d672a2c2d70e",
+    "addedMinOffset": -3096,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "b7e406d0-2ce1-40ce-9b83-7fb9d80e12a2",
-    "addedMinOffset": -37197,
+    "gigId": "56ae23cf-c13a-41ca-92c5-c83e52673f3a",
+    "addedMinOffset": -28058,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "fcc6f537-9d42-417f-bd74-e1f097eb3274",
-    "addedMinOffset": -45400,
+    "gigId": "6f17a848-b808-41fa-86df-5917727f8bcb",
+    "addedMinOffset": -44233,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "21a0e980-65f4-441c-8287-499b3ee657fe",
-    "addedMinOffset": -30181,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "0cfd8183-d6db-42c2-92bf-5a83f6f27684",
-    "addedMinOffset": -57755,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "c39eab53-8ba1-48d8-9a93-937749f60312",
-    "addedMinOffset": -44229,
+    "gigId": "4db92e74-7dfd-4820-9ecf-91f2046b4358",
+    "addedMinOffset": -4934,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "6a2dd69e-30ac-4ca6-aee6-073f75a417e2",
-    "addedMinOffset": -28469,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "4fb23684-5ab4-4216-b11f-1d4a42e260e2",
-    "addedMinOffset": -26978,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "c797f19c-8a40-428d-be5c-2759c190a081",
-    "addedMinOffset": -47342,
+    "gigId": "935661ae-b87e-4d41-800e-319ea1fa2070",
+    "addedMinOffset": -36689,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "4852b429-4874-4020-98c1-e3def195fa2a",
-    "addedMinOffset": -18852,
+    "gigId": "a3a52954-11e9-416f-8601-30c5e6e5a8a9",
+    "addedMinOffset": -18510,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "a79a6251-6ccd-4761-955c-11d9e51e590c",
+    "addedMinOffset": -6225,
     "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "fcf53e21-9cd0-4644-9944-2fae0fe42aa1",
+    "addedMinOffset": -38378,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "67d46183-84c1-4572-b36f-463eb39fd6ac",
+    "addedMinOffset": -14318,
+    "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "ceef02de-e502-477e-8d79-fb4839701573",
-  "userId": "3b91fcac-8c82-4110-9aa8-f0654d83ff48",
+  "id": "f3172ba9-44f7-4c1a-a0a3-7024bf0aae91",
+  "userId": "57989354-5a32-4b51-9093-76bec72d8de7",
   "kind": "custom",
-  "title": "Salas pequeñas",
-  "description": "Aforo reducido y mucho ruido.",
-  "items": [
-   {
-    "gigId": "f2298ee4-f132-491a-b5ef-d804edb20885",
-    "addedMinOffset": -11229,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "14b31052-2b0f-4839-86e0-c211a7c5fa9a",
-    "addedMinOffset": -52926,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "d4323f89-47bf-4cbc-9809-d58857098713",
-    "addedMinOffset": -74366,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "9504673e-c877-4fcf-b01d-f594ac2a0996",
-    "addedMinOffset": -78192,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "fdc6a6ad-b767-4ed2-9e2e-f8aa8f922207",
-    "addedMinOffset": -151074,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "42f95502-a0a8-4eff-b183-de1e11dc52e0",
-    "addedMinOffset": -1316,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "7165a2f2-a2c3-455b-b100-7d505f604841",
-    "addedMinOffset": -55383,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "a057ec57-0194-4551-b585-199c210f9090",
-    "addedMinOffset": -154308,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "ba454fed-6b6d-4e28-9819-8cc070f4dec2",
-  "userId": "7c8a88ff-c4aa-4d6e-9e65-8d9db24f74ac",
-  "kind": "wishlist",
-  "title": "Wishlist",
+  "title": "Pendientes de repetir",
   "description": null,
   "items": [
    {
-    "gigId": "62270231-7b91-402c-9f13-3b084a679187",
-    "addedMinOffset": -8817,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "a05690fd-4088-49e7-bc68-8a136c97a2eb",
-    "addedMinOffset": -25547,
+    "gigId": "7395261a-0b4d-4eea-88a4-23a919643e24",
+    "addedMinOffset": -167856,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "01fe5e83-e95d-40ce-9edb-93f8f316fcc9",
-    "addedMinOffset": -50045,
+    "gigId": "6e15ef13-7194-4bf4-a6aa-50d3522528cc",
+    "addedMinOffset": -165891,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "9922b908-d053-4abb-8e96-3819019081ec",
-    "addedMinOffset": -57945,
+    "gigId": "2cca7f21-a924-44b2-b80a-00a3c22f052b",
+    "addedMinOffset": -57937,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "8224b215-b46e-4ff5-8b98-b75920323e7b",
-    "addedMinOffset": -11936,
+    "gigId": "229b719d-570f-44e9-80b1-123630cbb367",
+    "addedMinOffset": -19287,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "ff9a2e7b-c6a6-4906-bb02-da1bab3ed078",
-    "addedMinOffset": -27411,
+    "gigId": "5a56ba0d-3310-4236-a8fe-a52548b756f3",
+    "addedMinOffset": -143027,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "cb992d61-6268-4b75-a29a-378c8e68453b",
-    "addedMinOffset": -59035,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "abf2d7d3-fbee-497a-a52c-3e1950dd01ce",
-    "addedMinOffset": -55689,
+    "gigId": "ebc54732-c527-4437-89d7-6132d62f01be",
+    "addedMinOffset": -32959,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "4c4d9183-eca3-4390-809e-fb70f8f9899a",
-    "addedMinOffset": -7320,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "327974d5-789e-4327-bcb7-b10acce3ba4e",
-    "addedMinOffset": -40632,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "3d622ad2-e067-437c-94e6-66f115fcad58",
-    "addedMinOffset": -28212,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "2f909108-4861-4b00-8d08-07dcad8009ea",
-    "addedMinOffset": -48814,
+    "gigId": "03bf0de0-1ddf-4f7d-8273-6f337a2205f2",
+    "addedMinOffset": -110075,
     "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "db710366-815d-4241-aee6-44a248d02d4e",
-    "addedMinOffset": -60631,
-    "ticketStatus": "has_ticket"
    }
   ]
  },
  {
-  "id": "5bbc9d5b-1066-4063-b819-8d27ad5e1df6",
-  "userId": "7c8a88ff-c4aa-4d6e-9e65-8d9db24f74ac",
+  "id": "620f242e-d0bf-4ed5-8339-e33b03ef4fd7",
+  "userId": "57989354-5a32-4b51-9093-76bec72d8de7",
   "kind": "custom",
   "title": "Festivales",
   "description": null,
   "items": [
    {
-    "gigId": "f1181cda-7a98-44a8-b4ab-59c106f85f1d",
-    "addedMinOffset": -64030,
+    "gigId": "012b5ecc-1924-4b8e-befd-6dee7bea459f",
+    "addedMinOffset": -158430,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "51b2de06-c8c9-496f-ae06-9d007aa9cc98",
-    "addedMinOffset": -13399,
+    "gigId": "c5b0e315-efe6-492d-9b20-ebae699a1f99",
+    "addedMinOffset": -10950,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "ec7fec5e-1725-445c-9147-b1d9ffd832d7",
-    "addedMinOffset": -74224,
+    "gigId": "9fe7865a-c2e2-4497-bb7a-50816fc49746",
+    "addedMinOffset": -15242,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "f556e05a-d7cf-4aa5-bf10-ae34098a8969",
-    "addedMinOffset": -144525,
+    "gigId": "d726333b-fba2-464d-ac00-bd0ab50ffe6d",
+    "addedMinOffset": -145194,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "e6f892de-65b7-49b9-b4e9-23edd76c95bf",
-    "addedMinOffset": -124985,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "9c14ace0-7e38-423b-bb7f-b0a3ced6f2b5",
-    "addedMinOffset": -61539,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "a76bd0b4-a657-4b03-adfe-649c11d124da",
-    "addedMinOffset": -115847,
+    "gigId": "22525e5b-fc3c-4adf-bf0c-c082ed68cf4f",
+    "addedMinOffset": -120630,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "fa1a6c13-30ab-42c4-88d2-e794e2323ccc",
-  "userId": "7c8a88ff-c4aa-4d6e-9e65-8d9db24f74ac",
+  "id": "c6fc06c4-47cd-4505-88ba-79852fc92bb0",
+  "userId": "f7ddb012-8acf-4dad-b957-ea5fa5d2501a",
+  "kind": "wishlist",
+  "title": "Wishlist",
+  "description": null,
+  "items": [
+   {
+    "gigId": "a95ab8d3-1196-4195-9523-b85c96901724",
+    "addedMinOffset": -61027,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "10bfd9e9-e45d-40b0-ab11-8855d3d7d770",
+    "addedMinOffset": -25595,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "77d89a92-0676-47b3-b577-f2759f498619",
+    "addedMinOffset": -32907,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "f56d1b78-8c08-464e-a9a5-d9196ba97ab9",
+    "addedMinOffset": -35975,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "9896cf2a-55cd-4dd1-8fb8-a3c324613eb6",
+    "addedMinOffset": -55083,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "880598fa-5ae6-49e0-8dda-49021ba52497",
+    "addedMinOffset": -33394,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "a0667871-5f27-4a52-b8c1-5b5e992b6388",
+  "userId": "f7ddb012-8acf-4dad-b957-ea5fa5d2501a",
+  "kind": "custom",
+  "title": "Fuera de España",
+  "description": "Viajes por concierto.",
+  "items": [
+   {
+    "gigId": "85ec6e61-85cf-416a-9524-61bc23d541ee",
+    "addedMinOffset": -121601,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "27101da5-e018-47d4-a1ad-dea8fb30928e",
+    "addedMinOffset": -66544,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "164b377a-24c5-4a34-b4d9-183eca339030",
+    "addedMinOffset": -151225,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "c58598c7-87ce-4f01-b0ae-c0caa03a44e3",
+    "addedMinOffset": -73476,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "d0723060-63da-447d-8b13-005f5885a978",
+    "addedMinOffset": -33227,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "54c06f0c-1cfd-470f-98cf-b2fd220edb00",
+  "userId": "f7ddb012-8acf-4dad-b957-ea5fa5d2501a",
+  "kind": "custom",
+  "title": "Para ir en grupo",
+  "description": "Planes con amigos.",
+  "items": [
+   {
+    "gigId": "15b12c9d-b307-439c-8a22-e259eb6c3f85",
+    "addedMinOffset": -86915,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "4fd03014-f8fa-4135-828e-ddd677957c97",
+    "addedMinOffset": -106250,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "cafa1311-cce7-4db1-877f-111299f111b2",
+    "addedMinOffset": -41458,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "3570d191-23cb-4bf8-a830-c3e503a6972d",
+  "userId": "420479bc-c3a8-4777-9542-8488a6202f1d",
+  "kind": "wishlist",
+  "title": "Wishlist",
+  "description": null,
+  "items": [
+   {
+    "gigId": "cf211c43-1657-4f21-8888-9798efe206e4",
+    "addedMinOffset": -50153,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "7d28f6b8-3ffe-451c-afbd-3134ac248406",
+    "addedMinOffset": -2192,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "dd0704fc-0300-40c3-b05f-960860efcc6f",
+    "addedMinOffset": -55155,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "f6acd572-cc7f-4f32-baa2-6003ae9ba725",
+    "addedMinOffset": -10961,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "5ce4b8de-2eb6-4780-9615-cfc3d851a16f",
+    "addedMinOffset": -54435,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "ece457e2-889c-4366-823e-14f31d64f8a4",
+    "addedMinOffset": -44373,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "8d835bd1-0c6d-4254-bd2c-adca439c2760",
+    "addedMinOffset": -20177,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "558cf0d7-e4c3-4b67-99c9-c2161f893140",
+    "addedMinOffset": -3216,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "c715a071-a3f7-41c7-9138-33e860c12700",
+    "addedMinOffset": -10396,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "d55ea333-e066-4055-9103-d1b95fb8224b",
+    "addedMinOffset": -53595,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "3e27ca4e-9de0-4a1a-9e92-37626baf651a",
+    "addedMinOffset": -22041,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "95c98cdb-b58b-44ce-ac57-0217efa8e38b",
+    "addedMinOffset": -11998,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "cb4f2aae-3221-4dc8-a1fc-fa1f72166043",
+    "addedMinOffset": -17764,
+    "ticketStatus": "has_ticket"
+   }
+  ]
+ },
+ {
+  "id": "8bc687d2-a797-487f-bc02-8487969b2f3b",
+  "userId": "420479bc-c3a8-4777-9542-8488a6202f1d",
   "kind": "custom",
   "title": "Salas pequeñas",
   "description": "Aforo reducido y mucho ruido.",
   "items": [
    {
-    "gigId": "d78636da-0245-4fe3-8b97-c762ab57f8c1",
-    "addedMinOffset": -108972,
+    "gigId": "8edcf654-da81-41ed-a51b-774180047dcd",
+    "addedMinOffset": -15572,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "94126cc0-446e-4514-9792-009ab547b53e",
-    "addedMinOffset": -139952,
+    "gigId": "e7c45366-815c-4391-ad20-0e8ddcafe017",
+    "addedMinOffset": -162801,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "0d51ba95-e411-4d9d-8712-0a97b85e8ab0",
-    "addedMinOffset": -112325,
+    "gigId": "4f3e1de9-2ae5-4c39-b202-d869f4462d59",
+    "addedMinOffset": -62061,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "3dbbf337-da9c-4b73-90af-05439428df95",
-    "addedMinOffset": -115751,
+    "gigId": "02770cb9-4057-41f9-85cc-e0108c901d05",
+    "addedMinOffset": -98242,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "917afff4-99df-4fb4-934c-8991cba9bfb6",
-    "addedMinOffset": -52510,
+    "gigId": "c633d6db-ad08-446f-81b4-0a030decdfc1",
+    "addedMinOffset": -122698,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "a37cee83-b101-4d18-bf2c-f46dd1253647",
-    "addedMinOffset": -90481,
+    "gigId": "301d31b1-b759-46d9-8efd-24dbb4ed27b1",
+    "addedMinOffset": -56126,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "2920a7e4-83e7-417c-9300-325da31da46a",
-    "addedMinOffset": -151020,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "7b68e6f7-abe4-4759-ad80-642c3635abc3",
-    "addedMinOffset": -116692,
+    "gigId": "9d5a4e6d-fda8-4fb6-94e3-7848525702ee",
+    "addedMinOffset": -165132,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "904f805f-f5ff-4806-920c-05606b61cbe2",
+  "id": "18cce054-f819-42c6-9670-207ce9c3f7b8",
+  "userId": "3b91fcac-8c82-4110-9aa8-f0654d83ff48",
+  "kind": "wishlist",
+  "title": "Wishlist",
+  "description": null,
+  "items": [
+   {
+    "gigId": "aaeebccb-b4a5-4c1e-85a9-83745b550487",
+    "addedMinOffset": -59182,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "0012a737-132f-4c6f-aafd-b39972f97655",
+    "addedMinOffset": -37338,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "f5c00c42-f7c0-4a79-9d5b-8e5621e86b1b",
+    "addedMinOffset": -37304,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "e98065f4-41c3-4287-999b-3ee657feeafa",
+    "addedMinOffset": -43824,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "ff6d3b2d-7f0d-4edd-bd63-f03c953df948",
+  "userId": "7c8a88ff-c4aa-4d6e-9e65-8d9db24f74ac",
+  "kind": "wishlist",
+  "title": "Wishlist",
+  "description": null,
+  "items": [
+   {
+    "gigId": "c43c33c3-f547-4b19-8a79-fb4a5f89483c",
+    "addedMinOffset": -12638,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "52582aae-8a8b-40dd-aed7-fc326d049d47",
+    "addedMinOffset": -6255,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "6e471f29-ece7-405a-bf1d-b31c61353ff5",
+    "addedMinOffset": -57286,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "87ed8ca1-f1c8-490f-82d0-3f5e404f9cf5",
+    "addedMinOffset": -16710,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "a79a6251-6ccd-4761-955c-11d9e51e590c",
+    "addedMinOffset": -47885,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "80f468df-47c7-473d-b99e-9d5daf20f9ea",
+    "addedMinOffset": -25529,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "729e936f-76b5-405a-9a8c-7e5bfb2b1d6b",
+    "addedMinOffset": -13008,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "c40201ca-6483-4e9c-ae6b-c17f71bee566",
+    "addedMinOffset": -19381,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "3be5f17b-0a26-4ff6-949c-8e7df1bb0866",
+    "addedMinOffset": -41347,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "ab26b00a-10d1-4fdf-a5d2-e0331189017a",
+  "userId": "7c8a88ff-c4aa-4d6e-9e65-8d9db24f74ac",
+  "kind": "custom",
+  "title": "Mis mejores directos",
+  "description": "Los conciertos que más recuerdo.",
+  "items": [
+   {
+    "gigId": "b6abc8f5-3a8e-4f7a-9f18-a48d64bbf1af",
+    "addedMinOffset": -34034,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "2a1928b5-3e7a-4562-a613-e723e8154f61",
+    "addedMinOffset": -18602,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "ac499431-6b8c-49ed-bbf8-ce180f6b199d",
+    "addedMinOffset": -103294,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "e84b97bf-9e27-497a-8626-83aaaa36a2a7",
+    "addedMinOffset": -2825,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "d88fe98c-9690-4961-bfc5-adb24a04113b",
+    "addedMinOffset": -148495,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "cd9c2787-88eb-4acb-a5ef-a9d1c4dc701d",
+  "userId": "7c8a88ff-c4aa-4d6e-9e65-8d9db24f74ac",
+  "kind": "custom",
+  "title": "Fuera de España",
+  "description": "Viajes por concierto.",
+  "items": [
+   {
+    "gigId": "e820a757-2c8b-49b9-91c3-3e8e6f0e791b",
+    "addedMinOffset": -35127,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "400ad0df-9dcd-4c79-8445-c4e3b7541994",
+    "addedMinOffset": -84316,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "7953464c-fe83-43a9-a257-19e88e47e5af",
+    "addedMinOffset": -108213,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "6fe31455-4fe9-4f4c-bdc9-b8633ccf3119",
   "userId": "717ea679-b802-4116-bda1-04b4daee51a3",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "c797f19c-8a40-428d-be5c-2759c190a081",
-    "addedMinOffset": -4487,
+    "gigId": "29f28b2c-b460-41fa-a0e4-feb8971d2aa3",
+    "addedMinOffset": -57822,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "1b53a0c3-52c2-49c0-a076-40c266a4fdbb",
-    "addedMinOffset": -14143,
+    "gigId": "3e7a173b-30b5-48d4-96b9-91b80b9952df",
+    "addedMinOffset": -116,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "41834ccb-6289-4f3b-9ecd-5ebb5a89e3bc",
+    "addedMinOffset": -23866,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "beb370c9-c191-4eba-8f81-65038c7ebf73",
-    "addedMinOffset": -51478,
+    "gigId": "5ce924f5-3f66-466e-82b2-532e7683d66f",
+    "addedMinOffset": -18331,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "dc99e9d5-daf2-40f9-ba0f-61f0f73e63e9",
-    "addedMinOffset": -18254,
+    "gigId": "22fe22f8-103b-47eb-bb86-ae00e955516c",
+    "addedMinOffset": -56682,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "e9994e15-afe4-46a3-9199-f3c7b91827d4",
-    "addedMinOffset": -16609,
+    "gigId": "02e3ff93-3bba-48f2-99cd-21dc1b04cfb1",
+    "addedMinOffset": -34799,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "25063a66-dbd7-4a43-89cd-c97d5360c6d0",
-    "addedMinOffset": -30994,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "58814e44-4776-4f76-848f-beaff417f190",
-    "addedMinOffset": -22113,
+    "gigId": "ed3cf3d4-82f2-4875-ac8d-bc3459761111",
+    "addedMinOffset": -17751,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "3fa3e167-c52e-4ebc-b804-036078940f1b",
-    "addedMinOffset": -37807,
+    "gigId": "0be794ae-1bbf-41ec-961f-3528186c59ff",
+    "addedMinOffset": -3843,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "b699c6a9-148c-493d-8fdf-a0017eda836f",
-    "addedMinOffset": -63754,
+    "gigId": "61ab6f39-6791-4cc8-ab75-2695a028560f",
+    "addedMinOffset": -51444,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "0300b239-17b8-4af1-aa4b-1fcfe9411158",
-    "addedMinOffset": -42001,
-    "ticketStatus": "has_ticket"
+    "gigId": "9d64cc76-bdbe-4b07-9ec3-16ccf8ff4555",
+    "addedMinOffset": -35646,
+    "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "5d836699-eef1-4ed1-8c70-cda5f9035839",
+  "id": "1b823375-5a99-47ae-b460-a73bcf37231a",
+  "userId": "717ea679-b802-4116-bda1-04b4daee51a3",
+  "kind": "custom",
+  "title": "Salas pequeñas",
+  "description": "Aforo reducido y mucho ruido.",
+  "items": [
+   {
+    "gigId": "030586c2-a7ca-4371-8489-1cd14a0af2b0",
+    "addedMinOffset": -104270,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "6adc4964-c68e-4ccf-a342-8436a9d0a47d",
+    "addedMinOffset": -48195,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "09167f9a-3882-4550-b791-cf56641c4d50",
+    "addedMinOffset": -97876,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "019496b5-9e44-4b66-b4d8-fb8d5d526557",
+    "addedMinOffset": -108037,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "88ab9d57-cb88-4a9c-81e6-be6586fd139f",
+    "addedMinOffset": -37395,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "562245dc-7449-4488-af44-41ca8735cfc9",
+    "addedMinOffset": -6943,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "855ef097-e139-414b-94d4-c4a13e3fd06d",
+  "userId": "717ea679-b802-4116-bda1-04b4daee51a3",
+  "kind": "custom",
+  "title": "Para ir en grupo",
+  "description": "Planes con amigos.",
+  "items": [
+   {
+    "gigId": "88fe7f03-c631-4aee-9df4-3bce182abc0e",
+    "addedMinOffset": -34624,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "96b9dfe9-72c1-4aa2-bd92-cb32150d5dc6",
+    "addedMinOffset": -46649,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "33816918-ed00-4b4c-8275-3d0d75763172",
+    "addedMinOffset": -130855,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "6f23f3b3-aabd-424c-8443-4dbea5c18a51",
+    "addedMinOffset": -112149,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "48632ddc-3363-4ad7-8311-b025a9aaea85",
+    "addedMinOffset": -76614,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "d42a1908-bcdc-4725-900c-5bb73123f33d",
+    "addedMinOffset": -69243,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "f8f7a514-251e-4f38-b3f0-005d6355b64f",
+    "addedMinOffset": -117506,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "0b4769a9-d975-410e-acea-3c3a0d75d7e6",
   "userId": "91cbe100-533f-49d5-a0bc-63c821c6dc7f",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "d419ff78-0f25-4aeb-a90a-024c0ad43a01",
-    "addedMinOffset": -49154,
+    "gigId": "430354ff-d5ef-43e5-8654-bf552f39f236",
+    "addedMinOffset": -52203,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "14b99c69-0035-44b9-8b0e-f14da7e271a7",
-    "addedMinOffset": -1224,
+    "gigId": "6c9ee9ed-735b-424f-a51f-9ec6bdc4736c",
+    "addedMinOffset": -19173,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "8355ed9f-fa7c-4b4a-b6a0-4bdd829b6726",
-    "addedMinOffset": -227,
+    "gigId": "58e9a756-3682-465a-a8d5-5d0a3f1caa83",
+    "addedMinOffset": -56408,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "6e70956b-2a13-4fb0-a9be-90fb32d2625d",
-    "addedMinOffset": -57007,
+    "gigId": "c889b2f8-8d50-4096-a8bf-4d86d663e2ac",
+    "addedMinOffset": -49805,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "d990e39d-232d-48bc-9f2c-18355c6e205f",
-    "addedMinOffset": -37486,
+    "gigId": "9bdcd102-e2a9-4b20-bca1-ba38046c2809",
+    "addedMinOffset": -48653,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "ac98d2bd-4e2f-4ed1-9a18-884dff38dd9a",
-    "addedMinOffset": -29282,
+    "gigId": "b7beb073-b966-4f61-ae08-682ebc9531c5",
+    "addedMinOffset": -22634,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "d45298a5-1675-4545-b091-532e13b89954",
-    "addedMinOffset": -34252,
+    "gigId": "4d091872-ff6b-44dd-8a30-4da504e5bcbb",
+    "addedMinOffset": -48929,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "73311b02-5a9a-4aea-a5d2-0ee3f2c48f80",
-    "addedMinOffset": -60108,
+    "gigId": "704648fb-0963-44a1-ab09-096a04029220",
+    "addedMinOffset": -60813,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "103ccc24-ff28-4e1b-99dd-26660deca460",
-    "addedMinOffset": -27965,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "fdf31f15-ff43-46ad-a39e-4b409c04a952",
-    "addedMinOffset": -20594,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "ea9a5d91-96ba-497a-a962-b1d16b543042",
-    "addedMinOffset": -32262,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "fea3fd50-17b4-43f3-ae5f-17b0a26ff644",
-    "addedMinOffset": -25869,
+    "gigId": "8917e398-c195-41d1-aa54-7cd031dce179",
+    "addedMinOffset": -55194,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "fe7be26f-4461-45bc-970f-02d2477eb735",
-  "userId": "91cbe100-533f-49d5-a0bc-63c821c6dc7f",
-  "kind": "custom",
-  "title": "Festivales",
-  "description": null,
-  "items": [
-   {
-    "gigId": "c3785c69-94ab-44b2-9326-cd8fc6033347",
-    "addedMinOffset": -86543,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "b5b65ee9-b7f1-43d6-b1d9-e55227cb8cf6",
-    "addedMinOffset": -64613,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "5c268c18-c38d-4d0f-b9eb-fd5ab52dbe75",
-    "addedMinOffset": -132064,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "89910a64-3ce3-48d0-a9c1-dfd0210ba097",
+  "id": "396916d3-30e8-4f1a-9012-b6394c8eb7b2",
   "userId": "32a983e8-b0f9-4405-ac4d-72a83d12f378",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "5cd61e26-689d-4ca8-a697-aa8528aebb24",
-    "addedMinOffset": -21218,
+    "gigId": "3e7a173b-30b5-48d4-96b9-91b80b9952df",
+    "addedMinOffset": -35474,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "dc1566c2-b09c-4a34-a969-7653aa432c4c",
-    "addedMinOffset": -23035,
+    "gigId": "c9312c67-a722-4c51-af6c-b6bd3594369f",
+    "addedMinOffset": -36823,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "67cb91c7-5089-4820-a86b-8e8288342ab1",
-    "addedMinOffset": -42508,
+    "gigId": "ae983b7c-7f57-4e9b-b2d8-d39eac49d1d3",
+    "addedMinOffset": -21937,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "3e88cb2d-062d-4708-8b90-2ae2008459f2",
+    "addedMinOffset": -30109,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "95eaddd8-1db8-4ac0-ac27-e9071076f6f8",
+    "addedMinOffset": -42898,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "083e3656-4941-4814-aea3-381a718379c4",
+    "addedMinOffset": -942,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "59cae143-f452-4f9d-897b-0ad53cb84fad",
+    "addedMinOffset": -4465,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "d0ff94a4-3854-41fb-a456-aaef5fa6771d",
+    "addedMinOffset": -18732,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "744ac8f9-0164-4623-b547-51422d8e0705",
+    "addedMinOffset": -15465,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "af39355c-9169-44db-a38d-6cfe0fe97282",
+    "addedMinOffset": -11283,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "b3142bc2-fc05-487f-8230-430a8bca2362",
+    "addedMinOffset": -36756,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "d4e1f5db-c84b-4f90-8e1b-84c856dd457b",
-    "addedMinOffset": -2255,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "b71effe3-beaa-474f-bbda-b0c7f3789740",
-    "addedMinOffset": -54194,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "b4e8143d-6b09-4aaf-a336-f0d0a26ade1c",
-    "addedMinOffset": -45380,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "1859f810-c1b2-482d-aacd-24c300b39fde",
-    "addedMinOffset": -25761,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "fa8246d8-d7e9-4194-8c21-7470a9a7e4da",
-    "addedMinOffset": -22275,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "eed70b8d-c4de-441f-83e7-494ea633d98a",
-    "addedMinOffset": -61373,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "45ccbc5e-3f3c-4d16-995e-62edeed4660e",
-    "addedMinOffset": -10917,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "d7fc5143-e75a-464b-b110-aef5d85625f7",
-    "addedMinOffset": -7968,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "7a0887f2-8892-4f02-8ebf-429c6fb8f220",
-    "addedMinOffset": -13777,
+    "gigId": "e4043a41-67c5-4f80-8e0a-0731f4824ee1",
+    "addedMinOffset": -12741,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "4fc1c469-076f-4d58-aaa6-98a405c5a3d3",
+  "id": "4497e10b-5491-43dd-b30a-6e666dcfc99a",
   "userId": "538c7747-0d56-4480-a1ec-ac098787790b",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "01fe5e83-e95d-40ce-9edb-93f8f316fcc9",
-    "addedMinOffset": -59629,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "919cafd3-f775-44ba-b487-c7f3f072c07c",
-    "addedMinOffset": -40620,
+    "gigId": "52083e3f-6057-45c6-bde2-f1b9fca084ad",
+    "addedMinOffset": -25300,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "120a4162-97fc-4b6f-9393-d6a31a25aef9",
-    "addedMinOffset": -9898,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "856906d6-c2a2-45f5-ae01-183aa0053b4f",
-    "addedMinOffset": -52878,
+    "gigId": "78c8e684-53b6-4ea1-9215-fd149acc4941",
+    "addedMinOffset": -56397,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "673d962e-ccd5-4c52-ae9e-b9c68ba8580f",
-    "addedMinOffset": -55618,
+    "gigId": "b3142bc2-fc05-487f-8230-430a8bca2362",
+    "addedMinOffset": -55604,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "fdc24d17-9167-4563-ab77-e91933fa8ce3",
+    "addedMinOffset": -676,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "fef1460c-70c6-4ea2-80c6-77c25cdf6d9b",
-    "addedMinOffset": -51219,
+    "gigId": "707d5b6e-29e4-4ff7-b37c-d7a8057e1113",
+    "addedMinOffset": -54788,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "dd002aad-8f72-4c57-b284-b2ce2d196648",
+    "addedMinOffset": -54761,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "6c2111c1-a1b1-41fb-8d7f-e1758ade91e5",
+    "addedMinOffset": -38450,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "a8b2ab53-fa69-4d7a-86fa-cac1ac74fb02",
+    "addedMinOffset": -32220,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "d522f5c2-adcf-4734-a9aa-3eff1fdf31f1",
+    "addedMinOffset": -3762,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "9170707f-d890-48f2-a3c7-01d49fab85f7",
+    "addedMinOffset": -50421,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "ba5e6334-ec58-4d0c-910d-f087e0365bae",
+    "addedMinOffset": -49035,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "980486ab-1f4b-4ac2-a84f-9c9c44d967e4",
+    "addedMinOffset": -7010,
+    "ticketStatus": "has_ticket"
+   }
+  ]
+ },
+ {
+  "id": "6e2b116d-367c-4926-90c2-09e7cb586a19",
+  "userId": "538c7747-0d56-4480-a1ec-ac098787790b",
+  "kind": "custom",
+  "title": "Festivales",
+  "description": null,
+  "items": [
+   {
+    "gigId": "f98134bc-7303-4eae-a38f-cd9db0b239d9",
+    "addedMinOffset": -142600,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "e11f0347-7cbd-4416-ab63-d1388914ae71",
+    "addedMinOffset": -147268,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "44eb807b-95ad-4f78-b9df-a39243194340",
+    "addedMinOffset": -145604,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "ea575ee0-68fd-43f6-a5a3-a1fb6e1a99d3",
+  "id": "721bff1a-948f-4f4d-b67c-813a75d3576b",
   "userId": "49e70977-7c1b-49fd-90e0-87a89dafffcf",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "88669804-86ab-41f4-aac2-b84f9c9c44d9",
-    "addedMinOffset": -46537,
+    "gigId": "520e6fda-a7fa-405a-bba8-752126a09d2b",
+    "addedMinOffset": -4985,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "02f836f8-c10f-4827-b9bb-005811049006",
+    "addedMinOffset": -59042,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "465bae01-7326-46e1-95f4-c4ade07d76d4",
+    "addedMinOffset": -13945,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "5a814651-6608-4cba-a6e4-cc101d7b128b",
-    "addedMinOffset": -29920,
+    "gigId": "7b5870a9-5ed3-4a2f-b77a-6e822ad26179",
+    "addedMinOffset": -2398,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "cc481a4c-3859-4222-a309-6485f2e561c9",
-    "addedMinOffset": -41893,
+    "gigId": "e5517360-79d2-483d-a90e-39d232d8bc4f",
+    "addedMinOffset": -23304,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "a2e33236-8bc0-49b2-9946-1401052b256b",
-    "addedMinOffset": -62222,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "7165a2f2-a2c3-455b-b100-7d505f604841",
-    "addedMinOffset": -21956,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "093543fd-131c-47d7-9d8b-e30621e5332d",
-    "addedMinOffset": -15905,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "43e92553-6e70-4580-8c70-cc4f860aa917",
-    "addedMinOffset": -8796,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "6412f3ab-adb4-4d0f-839f-4f9ca3396b63",
-    "addedMinOffset": -13712,
+    "gigId": "01a79555-d9bd-4dd4-9f90-ac639d608afc",
+    "addedMinOffset": -52742,
     "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "92013c89-9139-4f9f-8802-ba3f09be01dd",
-    "addedMinOffset": -12159,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "ea9a5d91-96ba-497a-a962-b1d16b543042",
-    "addedMinOffset": -42898,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "06254d43-4b74-4534-a273-0f6c3aa3b673",
-    "addedMinOffset": -20791,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "d579c408-f8a5-4ee6-ab45-43319fb6a953",
-    "addedMinOffset": -1786,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "02912f55-399c-4a66-ba26-469613686276",
-    "addedMinOffset": -13773,
-    "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "35dc80ea-6127-4bea-a959-20d957dadcb3",
+  "id": "f21735bf-9a71-4039-9d35-4abcf5f3801a",
   "userId": "dac5d7ea-425b-4023-a5af-6cb0ae49e76d",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "b5562066-067c-4d1d-8828-5c93013143f3",
-    "addedMinOffset": -47322,
+    "gigId": "cbb437d3-20c8-468c-ae71-ff4fe7528862",
+    "addedMinOffset": -58425,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "4b92df39-7d28-4f6b-a3ff-e51c9fbd3134",
-    "addedMinOffset": -33183,
+    "gigId": "1a88263b-a23f-4cc7-b9c3-990fafc557fc",
+    "addedMinOffset": -34514,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "6bec238d-c6cd-4ba5-bab2-7c4ce8e723bb",
-    "addedMinOffset": -50417,
+    "gigId": "cc09f67a-080c-440d-91fb-cc50ec0d6d45",
+    "addedMinOffset": -57001,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "a2e33236-8bc0-49b2-9946-1401052b256b",
-    "addedMinOffset": -20779,
+    "gigId": "d1850e73-7eb4-4acc-954a-7930f3be6ef8",
+    "addedMinOffset": -15447,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "f4df617a-9a84-4067-acdc-bd395a26dd2b",
-    "addedMinOffset": -21319,
+    "gigId": "e694d206-8a24-484d-9763-676f6de03131",
+    "addedMinOffset": -32711,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "089fc1a8-1377-4843-ab20-ae5d0b38b9ba",
-    "addedMinOffset": -11736,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "c2b508b5-2ed5-4cf4-aa1a-9d206635220c",
-    "addedMinOffset": -7531,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "287cd558-4a44-47a9-a96f-a194968e8c0f",
-    "addedMinOffset": -36052,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "f905f646-bc49-46ca-85d5-d2c8619f9717",
-    "addedMinOffset": -17017,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "e8a110f8-7b34-4de5-888f-0709ea949bc3",
-    "addedMinOffset": -9800,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "a1527c73-51f9-45d9-a4ae-046d6d7998f3",
-    "addedMinOffset": -60187,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "446f8ddf-3d6a-4091-9f70-6242af7ef666",
-    "addedMinOffset": -13226,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "6c58ee80-11bd-476e-8f78-548632ddc336",
-    "addedMinOffset": -28762,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "3a464876-8c9e-431c-8aaf-c9752a5b69ff",
-    "addedMinOffset": -60996,
+    "gigId": "5e104b78-0004-41e7-a71e-775920dacda7",
+    "addedMinOffset": -57293,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "fc80a08e-69dc-47c5-a1fd-90eaa12eb58f",
+  "id": "7e90d03c-419f-40b9-acfd-fccbeb818066",
   "userId": "91ac69d6-92f2-4ab9-aaec-001e0080ba06",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "4f05ac6c-8949-448f-acce-bd85fa4be882",
-    "addedMinOffset": -6964,
+    "gigId": "a8edcd62-7252-45c5-8fbb-873b21aa699e",
+    "addedMinOffset": -14438,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "92b96dae-691b-4605-9d8e-4370d53c65a2",
-    "addedMinOffset": -34536,
+    "gigId": "74a9a911-64e4-492d-bab9-788ee6b75797",
+    "addedMinOffset": -11145,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "bb0dd2d8-4fc9-4e13-9276-d3091511e1a1",
-    "addedMinOffset": -21211,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "02dda490-21ba-4524-a7d8-d494fb7fc63a",
-    "addedMinOffset": -39932,
+    "gigId": "1d16b543-042f-470f-9f19-0d2d5c7c7d70",
+    "addedMinOffset": -41848,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "36097dbc-8501-433b-9e7e-6914f045f5ac",
-    "addedMinOffset": -16235,
-    "ticketStatus": "no_ticket"
+    "gigId": "a392dee8-9018-4123-ab3b-2392c26a0f9c",
+    "addedMinOffset": -5483,
+    "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "43f7afd6-be8f-4a32-bab4-fbca7764d3e0",
-    "addedMinOffset": -45868,
-    "ticketStatus": "no_ticket"
+    "gigId": "b1c8ff1b-992c-40b4-aaae-a9ef0b78c2fc",
+    "addedMinOffset": -23490,
+    "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "4aac8834-abcf-4a23-a739-e797f7f846e6",
-    "addedMinOffset": -54284,
+    "gigId": "8917e398-c195-41d1-aa54-7cd031dce179",
+    "addedMinOffset": -4504,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "6e6471ad-db2b-49f6-9763-c0889b169b1e",
+  "id": "d28ef3bc-4b15-4cf9-a16a-be4f2d57e240",
+  "userId": "91ac69d6-92f2-4ab9-aaec-001e0080ba06",
+  "kind": "custom",
+  "title": "Mis mejores directos",
+  "description": "Los conciertos que más recuerdo.",
+  "items": [
+   {
+    "gigId": "d7e3539a-8d23-40fc-a4d1-06337d06f65b",
+    "addedMinOffset": -125533,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "ab30022c-1270-4f1c-b879-4158470247c1",
+    "addedMinOffset": -161765,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "aa041d8d-ad36-404a-92c2-3e2bcfc5488c",
+    "addedMinOffset": -12337,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "ac3b3315-ba3f-4e25-97ed-671ecdcbbd24",
+    "addedMinOffset": -12528,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "00d74dbe-0fa2-487e-a01e-b99f7cca2fb5",
   "userId": "91ac69d6-92f2-4ab9-aaec-001e0080ba06",
   "kind": "custom",
   "title": "Fuera de España",
   "description": "Viajes por concierto.",
   "items": [
    {
-    "gigId": "f60a00f2-9a5a-4a29-b352-e627dcd3c6f3",
-    "addedMinOffset": -40674,
+    "gigId": "a95a3889-83e4-49a1-80aa-8e0bdefa55f7",
+    "addedMinOffset": -66703,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "b47167cb-b7be-47e1-9339-d15cee01973b",
-    "addedMinOffset": -9850,
+    "gigId": "fda44800-d847-46b9-a530-52397b6e00ec",
+    "addedMinOffset": -144708,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "5f59c741-65ef-4cfd-a69f-727c557f7d5f",
-    "addedMinOffset": -171398,
+    "gigId": "7c81837e-86aa-417f-898b-30c943451d52",
+    "addedMinOffset": -50097,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "4269fe10-d754-4c0b-a301-b615b59cf373",
-    "addedMinOffset": -75350,
+    "gigId": "670c4b51-2b39-475c-aab6-acfe4ca152d4",
+    "addedMinOffset": -35553,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "da76ab50-873e-40dc-a008-641ac2d3eeec",
+    "addedMinOffset": -145745,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "54fe5271-c6ad-4941-87ff-f9dc397cbb59",
+    "addedMinOffset": -151143,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "0bfdd0fa-5c3a-4904-8acf-759d73b7e4b2",
+    "addedMinOffset": -132766,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "e980d9f8-f4c2-46a5-94d1-c43d9ca65fb4",
+    "addedMinOffset": -133976,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "1ff2d825-22d0-4f6c-b987-b9fd203a5818",
+  "id": "2ea5b18e-d8c2-48e7-83bd-d63265f4115f",
   "userId": "a9d96969-32bb-44ef-995a-feb5e8e325f8",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "f25ff7ae-285d-496b-93b0-188f77c94696",
-    "addedMinOffset": -24565,
+    "gigId": "390e541b-aeb7-40a3-8f26-0efbdc788a66",
+    "addedMinOffset": -23563,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "164b377a-24c5-4a34-b4d9-183eca339030",
+    "addedMinOffset": -26200,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "e2bd4003-8ffc-4066-b02a-f87e04965002",
-    "addedMinOffset": -41073,
+    "gigId": "b70f8f98-99a9-4117-8ec4-b3476ea77974",
+    "addedMinOffset": -40142,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "284d2cf4-2db8-46ef-aee8-8fd85d8d0d0f",
-    "addedMinOffset": -47177,
+    "gigId": "00bbede3-6d3c-46fd-9b97-2262bf957283",
+    "addedMinOffset": -53799,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "ab036efd-d585-4077-8374-97c2568a6f28",
-    "addedMinOffset": -16867,
+    "gigId": "e9fcfee9-bf0f-4e9d-935a-61968c9da796",
+    "addedMinOffset": -11325,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "148ed283-9c9a-435c-bd73-ae1b076ed079",
-    "addedMinOffset": -11526,
+    "gigId": "48fe777a-7e2a-44bf-8b56-c6575aa65458",
+    "addedMinOffset": -53743,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "c8d443b7-067c-4585-8fc4-7bc795dbe491",
+    "addedMinOffset": -57568,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "c40201ca-6483-4e9c-ae6b-c17f71bee566",
+    "addedMinOffset": -53292,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "3def195f-a2a8-4b88-855e-d9ffa7cb4ac6",
+    "addedMinOffset": -25029,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "2b9644ca-3476-48c5-a73c-ca3e411cd449",
+    "addedMinOffset": -16287,
     "ticketStatus": "has_ticket"
-   },
+   }
+  ]
+ },
+ {
+  "id": "d1a94781-24aa-4b47-94fc-b20f0a8cc4d6",
+  "userId": "a9d96969-32bb-44ef-995a-feb5e8e325f8",
+  "kind": "custom",
+  "title": "Festivales",
+  "description": null,
+  "items": [
    {
-    "gigId": "e62deb7f-9de2-4d7f-9c2f-ec5d3635aeaf",
-    "addedMinOffset": -28998,
+    "gigId": "b4a496e2-4071-4a0d-b1f2-d04026c6abcb",
+    "addedMinOffset": -66627,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "f4c4ade0-7d76-4d47-bdc6-8b5481fc4b17",
-    "addedMinOffset": -53236,
+    "gigId": "a79d3087-9678-436c-b6e2-79f052683481",
+    "addedMinOffset": -163475,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "9033954c-2ce6-4206-92d6-6b2184ce4aca",
+    "addedMinOffset": -135811,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "3af9116f-cef5-4175-9b6f-379f5d56295b",
+    "addedMinOffset": -95325,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "b0d90b8c-b082-4c06-8234-a36ed52efadb",
+    "addedMinOffset": -8869,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "cd96e82f-459c-48ce-9560-02eb34304642",
+    "addedMinOffset": -102513,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "ad7fe81c-de3d-4285-a9a5-64c6e524e1db",
+    "addedMinOffset": -97761,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "921e8301-43bb-4b2d-9c2a-92cee0f76e3f",
+  "id": "1defc6b8-cee5-4576-942b-b4bb02abc011",
   "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "702de0e0-179f-4bf9-be94-a60137289b9f",
-    "addedMinOffset": -57089,
+    "gigId": "7caee8ef-a7b1-4b1a-8525-dcf198550dd5",
+    "addedMinOffset": -26512,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "ab036efd-d585-4077-8374-97c2568a6f28",
-    "addedMinOffset": -3407,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "4a868eb9-c58a-47e4-a0b8-8e58c9e6714a",
-    "addedMinOffset": -57252,
+    "gigId": "fa31f0e6-5199-4a19-95f5-1828f875a440",
+    "addedMinOffset": -27707,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "34eaf69c-8ff4-405f-bf9d-92e40b27360c",
-    "addedMinOffset": -42076,
+    "gigId": "1242449a-3e05-468d-8ba2-096cdd5740fc",
+    "addedMinOffset": -60604,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "0eea0921-1f50-4370-8029-fb396eb4d471",
-    "addedMinOffset": -42044,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "441aec50-4340-44d5-bff1-7629509c4126",
-    "addedMinOffset": -21412,
+    "gigId": "7f2f3e13-c8b0-4b23-8ddb-c1a1ce38ca24",
+    "addedMinOffset": -16750,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "11d4b355-fefb-4e38-9331-766343b8bf9c",
-    "addedMinOffset": -55854,
+    "gigId": "a8edcd62-7252-45c5-8fbb-873b21aa699e",
+    "addedMinOffset": -10925,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "db51b774-1800-447d-bdd3-33e88cb2d062",
-    "addedMinOffset": -27607,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "8ccb87fb-8232-4982-9833-1525ab46c499",
-    "addedMinOffset": -1168,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "d71091ae-01cb-444f-9427-489d26e7ace5",
-    "addedMinOffset": -56155,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "1797a6da-4231-46d7-a855-3b6ea624e063",
-    "addedMinOffset": -32033,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "94293bab-4e25-4b52-9a4a-4066a7dafaf0",
-    "addedMinOffset": -22038,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "9e3f1744-df24-4f34-994b-ecfb5a7328fe",
-    "addedMinOffset": -18447,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "b89371cf-e84d-405e-9757-7753f065fd59",
-    "addedMinOffset": -4657,
+    "gigId": "8355c6e2-05f4-4e28-8957-f0ae5a3ae492",
+    "addedMinOffset": -33875,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "a10ddd4f-4d7b-4605-ac11-cee0323ed703",
-  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
-  "kind": "custom",
-  "title": "Para ir en grupo",
-  "description": "Planes con amigos.",
-  "items": [
-   {
-    "gigId": "b5c9a9da-ea52-45d8-a289-a7e677e05c07",
-    "addedMinOffset": -89198,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "9b10ef71-716f-459a-98f0-1a8e51c5953c",
-    "addedMinOffset": -24888,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "7ebdc7eb-2b79-44c5-92a7-63e20f2b93fd",
-    "addedMinOffset": -93364,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "e81b1b21-f9fb-4ac1-a768-c78b585082ba",
-  "userId": "f3f48634-fa58-4572-aea8-e9d7a79aa620",
-  "kind": "custom",
-  "title": "Fuera de España",
-  "description": "Viajes por concierto.",
-  "items": [
-   {
-    "gigId": "65aaa80e-1a03-47db-a031-3f7bd3170cbb",
-    "addedMinOffset": -170982,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "a20ea577-5166-41d5-afd9-182d753d144e",
-    "addedMinOffset": -63390,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "8b51990c-bfd1-421a-a0e2-9bca267b510b",
-    "addedMinOffset": -75479,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "c75f689e-6138-40a9-9c80-54b1730f5d94",
-    "addedMinOffset": -103791,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "336aed8d-8939-494e-8190-69c7c4b96407",
-    "addedMinOffset": -104790,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "d51bcf4d-ea71-48dc-8df5-6142d73040ab",
-    "addedMinOffset": -166830,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "84b5f1be-f4b0-4d78-9931-fff04379d833",
-    "addedMinOffset": -51510,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "d2cf48dc-2c8e-4695-8668-a99394f0ac74",
-    "addedMinOffset": -148634,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "6f56ef4c-651c-4629-98f7-a47823904806",
+  "id": "36e43d33-418a-423a-aa58-882762ba3a32",
   "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "d950989e-f636-4b9e-a839-cf8f1a97f376",
-    "addedMinOffset": -35336,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "106e101d-e8d6-4361-aae2-f28f0858f4cd",
-    "addedMinOffset": -26501,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "cc3e6fb0-c470-452f-8bda-ad103aa7ec4e",
-    "addedMinOffset": -56834,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "61d927b4-e096-496f-8a49-563dfa1b1c49",
-    "addedMinOffset": -10696,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "cb86e31c-9dfe-471a-a717-fe128c1258cd",
-    "addedMinOffset": -59617,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "04708d45-3716-4b3d-b647-1a2499dba3b9",
-    "addedMinOffset": -48067,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "ce19a88d-f552-4c1f-a61b-455b7fc5e06d",
-    "addedMinOffset": -6011,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "b8466bc2-ea02-408c-b18b-0b99f4f98522",
-    "addedMinOffset": -57408,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "3f3922cc-4822-4671-8b90-cf8f9c0620c1",
-    "addedMinOffset": -7791,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "0bd70624-3e28-4c07-ba31-7e57a6d0864a",
-    "addedMinOffset": -40552,
+    "gigId": "13cc4fca-44cd-4b55-9f9e-f383e811c400",
+    "addedMinOffset": -32353,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "d854e463-dd34-4c41-98c1-afa31f0e6519",
-    "addedMinOffset": -52971,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "4fb23684-5ab4-4216-b11f-1d4a42e260e2",
-    "addedMinOffset": -7020,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "c32753d0-d757-4631-92f5-3f5988fb8271",
-    "addedMinOffset": -31767,
+    "gigId": "2fa58195-c0b7-4910-8f22-6f0f637430df",
+    "addedMinOffset": -49451,
     "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "194e5b40-480d-473a-8292-2c5cc9c20a74",
+    "addedMinOffset": -60767,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "a95ab8d3-1196-4195-9523-b85c96901724",
+    "addedMinOffset": -48875,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "ac0e4cbe-989b-4ffb-b076-d449edc91232",
+    "addedMinOffset": -43440,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "ed862bce-3a8b-4a43-83f8-fcfb777d2bc5",
+    "addedMinOffset": -38028,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "fc0427bf-043f-4e2e-a9f2-89d800b85683",
+    "addedMinOffset": -56620,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "c2cf8fd4-8d66-4c18-84ff-f88e272bde12",
+    "addedMinOffset": -49845,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "0e79d9c4-4485-41b9-892f-bce98cfdd877",
+    "addedMinOffset": -35641,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "6447a62e-8e75-4d6c-bdaf-48f28baa148f",
+    "addedMinOffset": -33781,
+    "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "7edbceba-0b85-49f5-8756-9dda521cff5f",
+  "id": "caffe84b-b686-4304-89c8-b51f3e233111",
   "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
-  "kind": "custom",
-  "title": "Mis mejores directos",
-  "description": "Los conciertos que más recuerdo.",
-  "items": [
-   {
-    "gigId": "c979a76e-17b6-4eb9-bebb-5101c6cb41ba",
-    "addedMinOffset": -21792,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "59c0a01e-a55a-403e-bfca-3e51c899fa06",
-    "addedMinOffset": -94541,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "56e4576e-901c-4c39-8dbc-60859d065c9a",
-    "addedMinOffset": -103769,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "6b4343f6-9371-407f-9e41-6f79075e519a",
-    "addedMinOffset": -129635,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "16f0fac5-2689-4531-9e6f-1666f8afe55c",
-    "addedMinOffset": -7658,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "77bde231-3a20-42df-8046-a36145085c15",
-    "addedMinOffset": -140549,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "714f3de1-a234-4b83-810c-f32d58dd5bd6",
-    "addedMinOffset": -144149,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "7fb2d30b-a089-4cba-9ce5-a70cc2571968",
-  "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
-  "kind": "custom",
-  "title": "Fuera de España",
-  "description": "Viajes por concierto.",
-  "items": [
-   {
-    "gigId": "0685dff0-e3fd-4b59-8e03-b57a8f0208cd",
-    "addedMinOffset": -5656,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "1f83a29f-3a49-458d-97fc-339e9757d4da",
-    "addedMinOffset": -158718,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "474d3919-2ebb-4a5c-a230-1babaecc199c",
-    "addedMinOffset": -112532,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "a74a6d07-47bd-48c6-b04a-371be990e451",
-    "addedMinOffset": -7729,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "e8070345-5945-4475-942f-7e17c7010745",
-    "addedMinOffset": -234,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "374f1e31-0b2d-493a-9cff-ff1e49395556",
-  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
-  "kind": "wishlist",
-  "title": "Wishlist",
-  "description": null,
-  "items": [
-   {
-    "gigId": "1fc2de52-d784-49a0-816d-c559bb629e3a",
-    "addedMinOffset": -22548,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "b5ecd5eb-b5a8-49e3-ac15-aa844fdf5ebc",
-    "addedMinOffset": -20302,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "fd4910dd-0de7-4250-bbdf-1d7df6ba5cf6",
-    "addedMinOffset": -6058,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "04876447-d0f5-4d2c-8ad2-8607940bcd81",
-    "addedMinOffset": -50025,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "58f0a122-00ca-4598-868b-194146dc78a7",
-    "addedMinOffset": -54212,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "60641106-932e-4f5c-8ff3-b5052adef687",
-    "addedMinOffset": -51598,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "95b8c337-95fe-4f00-ace2-7ce3390535a6",
-    "addedMinOffset": -54692,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "1e4bf2fa-73cc-457f-8777-11de1c7c85cf",
-    "addedMinOffset": -24135,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "f7b7eb42-7f5c-400c-92f7-c0a797d5b8e5",
-    "addedMinOffset": -63376,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "40d5d838-bb07-4609-91f9-ebc62de2ebc7",
-    "addedMinOffset": -17823,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "35799710-eb8c-4472-8b0a-687c97969174",
-  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
-  "kind": "custom",
-  "title": "Mis mejores directos",
-  "description": "Los conciertos que más recuerdo.",
-  "items": [
-   {
-    "gigId": "1efc5adb-24a0-4411-8b8a-21fbd313e3ac",
-    "addedMinOffset": -87028,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "6141c6a1-f88e-42a7-8cfb-644447200da4",
-    "addedMinOffset": -46075,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "c11341bd-d1ab-4af2-b241-7e8ee8c6a6f5",
-    "addedMinOffset": -72531,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "cb992d61-6268-4b75-a29a-378c8e68453b",
-    "addedMinOffset": -151628,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "38e57e8c-592d-456c-8085-d51b1b2e43de",
-  "userId": "76fb75b4-941d-461f-8c91-9e3d3f760606",
-  "kind": "wishlist",
-  "title": "Wishlist",
-  "description": null,
-  "items": [
-   {
-    "gigId": "8ce8abef-abe2-46c6-bc7e-0e2a3fcb8d44",
-    "addedMinOffset": -27280,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "814fff88-e272-4bde-82b7-04ed0e7a68a7",
-    "addedMinOffset": -62517,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "5885329b-f9c5-447e-9eb9-91fda324a21a",
-    "addedMinOffset": -26707,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "f6decc42-80e3-4359-b066-fbc4f338b13c",
-    "addedMinOffset": -23140,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "ec502992-039c-4721-a5cd-b17d799b947e",
-    "addedMinOffset": -16270,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "1ba3ce22-1f0a-48b2-ab53-fa69d7a36fac",
-    "addedMinOffset": -40916,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "1201267a-1c84-46b0-a4ce-c0ba17646cc5",
-    "addedMinOffset": -39016,
-    "ticketStatus": "has_ticket"
-   }
-  ]
- },
- {
-  "id": "c6a2ee10-2959-4f2d-b5a4-4815a7c7700d",
-  "userId": "76fb75b4-941d-461f-8c91-9e3d3f760606",
-  "kind": "custom",
-  "title": "Mis mejores directos",
-  "description": "Los conciertos que más recuerdo.",
-  "items": [
-   {
-    "gigId": "62fc8a8a-baa2-4b61-9662-0b4a496e2407",
-    "addedMinOffset": -17480,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "8a572049-6d48-43d8-b390-9e7e36734c2f",
-    "addedMinOffset": -157110,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "6ea434d4-1f31-44a0-9c7e-994f7dcffa18",
-    "addedMinOffset": -89549,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "893920eb-105d-4013-b82f-b163f3f3d03f",
-    "addedMinOffset": -27020,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "3952c1fc-fb39-4636-86a0-964ea0325bf9",
-    "addedMinOffset": -34486,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "e687f032-0df5-4935-99f7-756f88d13a91",
-    "addedMinOffset": -142024,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "d73fd429-32bd-40d3-8ac9-2722649146d3",
-    "addedMinOffset": -106140,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "d4e03466-8eb5-489d-9bdc-ff7badb36d5f",
-    "addedMinOffset": -150034,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "fadc8328-5c98-4ae8-937b-148841e5f26d",
-  "userId": "76fb75b4-941d-461f-8c91-9e3d3f760606",
   "kind": "custom",
   "title": "Pendientes de repetir",
   "description": null,
   "items": [
    {
-    "gigId": "2c72a0a8-632e-4fd8-ae18-7b4fcf0394f6",
-    "addedMinOffset": -3117,
+    "gigId": "0179c6d6-7f17-4fc3-ba23-681fd1895442",
+    "addedMinOffset": -816,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "de35e89e-08a4-4e8a-addf-5cd1a64a8d55",
-    "addedMinOffset": -54462,
+    "gigId": "ce522ef5-6943-4ef4-b2cf-973987bebfc1",
+    "addedMinOffset": -106330,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "400bfb78-dd2f-4a6c-9307-bc48e77e9468",
-    "addedMinOffset": -134643,
+    "gigId": "908c3ad3-6870-4db9-89f6-ce325e53bc3f",
+    "addedMinOffset": -95801,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "b09b9dde-e733-4760-afeb-59455cdf18ad",
-    "addedMinOffset": -142469,
+    "gigId": "80c10465-f5ff-4508-8dea-3a4158430cab",
+    "addedMinOffset": -158925,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "90137c9f-0f6b-4ab7-af55-e50a90758f4b",
-    "addedMinOffset": -157536,
+    "gigId": "20f560a2-82e1-4339-acce-0c980f0f9cf0",
+    "addedMinOffset": -125986,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "9f54df60-ea74-404c-a22c-27ec9df6d209",
-    "addedMinOffset": -67936,
+    "gigId": "644e07d8-9e76-4044-a935-3e3a48e3fc31",
+    "addedMinOffset": -171354,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "eccc5382-3977-4fb4-bd8f-b845bf71ea98",
+    "addedMinOffset": -42561,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "55f31b09-96dc-4331-bf7c-1086d31e5178",
+    "addedMinOffset": -151221,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "5285a201-69dc-4e40-b648-959b41e7f11f",
+  "id": "46490d2c-a3f9-4007-9943-5e09b6584c4e",
+  "userId": "407b2b34-9559-47d1-85ed-f72a9cf662e9",
+  "kind": "custom",
+  "title": "Salas pequeñas",
+  "description": "Aforo reducido y mucho ruido.",
+  "items": [
+   {
+    "gigId": "a981067f-5715-4fb5-8956-ea1dd4fbedd0",
+    "addedMinOffset": -117160,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "8e865cd0-8896-40ca-9a94-34e139aa5b88",
+    "addedMinOffset": -59431,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "8c8e8c18-e65e-4b55-ae0f-fcbc899a84f3",
+    "addedMinOffset": -130037,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "41737e0a-baf2-4d1f-8dd2-f7c9d4229bd7",
+    "addedMinOffset": -126324,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "2569759c-fe1c-4c11-a56c-82efb50dc99e",
+    "addedMinOffset": -53407,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "15887b43-c59c-4cf5-a10a-3c8cc8bf821a",
+  "userId": "9f8a8ee1-3e6b-4875-95ad-e3978b96f360",
+  "kind": "wishlist",
+  "title": "Wishlist",
+  "description": null,
+  "items": [
+   {
+    "gigId": "f60c4b0a-ca21-41c0-b00c-59916cd9c574",
+    "addedMinOffset": -20763,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "255fb149-cebb-4ea6-9426-ae137ff06c18",
+    "addedMinOffset": -9418,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "27e36478-a4eb-4703-bad2-ea14b3e5f1fa",
+    "addedMinOffset": -12360,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "2b9644ca-3476-48c5-a73c-ca3e411cd449",
+    "addedMinOffset": -1349,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "eae4a273-dc54-43aa-ba72-725c3a93ed91",
+    "addedMinOffset": -61980,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "daa12e7c-b250-4cb4-af64-dffe0657d649",
+    "addedMinOffset": -34730,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "0047347d-8b2d-47cb-95ef-ebcb1a9d7415",
+    "addedMinOffset": -60834,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "7115c744-1c97-4e02-bdf4-41543d84a25a",
+    "addedMinOffset": -58838,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "b547e1b2-0912-4305-81b9-831445908e8f",
+    "addedMinOffset": -33358,
+    "ticketStatus": "has_ticket"
+   }
+  ]
+ },
+ {
+  "id": "522d1451-7fdb-44c4-9508-e738daa8e9b7",
+  "userId": "76fb75b4-941d-461f-8c91-9e3d3f760606",
+  "kind": "wishlist",
+  "title": "Wishlist",
+  "description": null,
+  "items": [
+   {
+    "gigId": "c09b2694-6140-4105-8b25-6b72423b5a00",
+    "addedMinOffset": -60061,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "17105b70-3aaa-4049-8f52-b579aad2887b",
+    "addedMinOffset": -14890,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "45010e21-1486-4e9f-8b6d-cc7f31c642a1",
+    "addedMinOffset": -6316,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "f29aef67-23fc-42cd-b10d-70b66a288f9e",
+    "addedMinOffset": -15654,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "b9c9cac1-49ac-40d5-ab66-107a2daf08a6",
+    "addedMinOffset": -24092,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "0c548746-b19e-4b74-9556-9c62bd6edbea",
+    "addedMinOffset": -63157,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "a8edcd62-7252-45c5-8fbb-873b21aa699e",
+    "addedMinOffset": -50529,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "f57c09d6-df1d-4227-a257-7f905f646bc4",
+    "addedMinOffset": -57477,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "ef72541a-21d7-4f9b-b2e6-2e52fefe28ad",
   "userId": "13bcfde3-b8d3-40de-b320-faa1abc0d385",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "eacf1a5e-1ad7-4401-a07f-eefda664073b",
-    "addedMinOffset": -20386,
+    "gigId": "a392dee8-9018-4123-ab3b-2392c26a0f9c",
+    "addedMinOffset": -62669,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "20fcb747-7d89-4a92-8676-7b3f577f2759",
-    "addedMinOffset": -27812,
+    "gigId": "10bfd9e9-e45d-40b0-ab11-8855d3d7d770",
+    "addedMinOffset": -36921,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "219024e8-4a85-4988-8a15-9ea43a33066f",
-    "addedMinOffset": -54187,
+    "gigId": "9e057388-49b4-43d6-9509-9eec8cc6c91b",
+    "addedMinOffset": -6771,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "aed410bd-0be7-44cb-8b79-fc366572c2a4",
+    "addedMinOffset": -46650,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "3a568a74-01e4-4549-bbaa-a043102980eb",
+    "addedMinOffset": -62089,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "9a212bd2-e9c0-486a-80c9-51a12ba704cb",
-    "addedMinOffset": -32241,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "c32bceb8-2779-4ce2-b491-a800bee2c2a4",
-    "addedMinOffset": -58179,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "ad9cf600-d7ad-4dc0-a1b8-6704648fb096",
-    "addedMinOffset": -4656,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "6fb2f8ff-f390-4e2e-9da8-c314bf63e43c",
-    "addedMinOffset": -7479,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "a4f09cc2-e74b-48d8-8f41-c4c846d05e60",
-    "addedMinOffset": -137,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "9eb8f5e0-8198-4532-8f77-fe7e30f9fc90",
-    "addedMinOffset": -10091,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "7ba662cc-5b30-43f7-b666-82b9644ca347",
-    "addedMinOffset": -35347,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "1200e319-ea1f-4a20-9031-60dd940097bf",
-    "addedMinOffset": -20275,
+    "gigId": "3c458eff-0b96-4e26-8669-5c450f4e5f67",
+    "addedMinOffset": -38236,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "3fa28a8b-604c-4a47-a8a4-7d1a772c623c",
+  "id": "f7ab15fc-933d-4840-bef3-77f1d2463194",
   "userId": "0c0e5ffc-2541-4a89-a91e-a96c361f3399",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "61ae494a-457d-4687-b083-2f42e9b51977",
-    "addedMinOffset": -53218,
+    "gigId": "89b8c10d-4ecf-4794-a094-5130ec98096e",
+    "addedMinOffset": -43087,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "99a662bb-cb48-40bf-927d-3b29c41f994b",
-    "addedMinOffset": -36941,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "6c58ee80-11bd-476e-8f78-548632ddc336",
-    "addedMinOffset": -6688,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "7ba662cc-5b30-43f7-b666-82b9644ca347",
-    "addedMinOffset": -15533,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "946acc9f-3be6-41db-97c8-609511ab807f",
-    "addedMinOffset": -60396,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "533bebff-d887-4ed4-ac1a-e1e5d96361b9",
-    "addedMinOffset": -56987,
+    "gigId": "479c0b62-0cc2-4a2e-bdba-50e502cfee08",
+    "addedMinOffset": -42209,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "86623568-d312-4772-b20c-43cff4385099",
-    "addedMinOffset": -45532,
+    "gigId": "a95ab8d3-1196-4195-9523-b85c96901724",
+    "addedMinOffset": -57448,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "b483faaf-0918-4ce2-8ec2-14a25c02fd1c",
+    "addedMinOffset": -48544,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "93a56d67-965e-4a78-b21f-555f9ef32f43",
+    "addedMinOffset": -2340,
     "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "102d1312-36db-4dff-9520-5c0bdb904ff8",
+    "addedMinOffset": -11306,
+    "ticketStatus": "has_ticket"
    }
   ]
  },
  {
-  "id": "4d0c2241-6024-4b43-a1ef-22eeeb1bd3fa",
+  "id": "ab410e55-3963-44e9-998e-44138d5fd0dc",
   "userId": "0c0e5ffc-2541-4a89-a91e-a96c361f3399",
   "kind": "custom",
-  "title": "Pendientes de repetir",
-  "description": null,
+  "title": "Fuera de España",
+  "description": "Viajes por concierto.",
   "items": [
    {
-    "gigId": "6425b2b7-8c81-4534-974e-a191ebdc3656",
-    "addedMinOffset": -153874,
+    "gigId": "2eb3aa13-2efc-4742-8fd0-bd239ec2a3f5",
+    "addedMinOffset": -13426,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "228defcf-7b97-419a-a367-30f03db97fc9",
-    "addedMinOffset": -167802,
+    "gigId": "59994c75-3c5d-48dc-b6b3-706f31193aed",
+    "addedMinOffset": -138010,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "8109d542-31a2-413a-974c-b62eecb64ab2",
-    "addedMinOffset": -134958,
+    "gigId": "5be1eeb5-6a28-4494-9c04-cb10bac8e5d3",
+    "addedMinOffset": -85694,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "c61066bf-6979-49f6-856e-134c47d8d933",
-    "addedMinOffset": -116547,
+    "gigId": "0463a601-e11f-425b-a469-797a1fd0a4cd",
+    "addedMinOffset": -122472,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "447035f6-c3fd-457b-bd89-b7f38f972d44",
-    "addedMinOffset": -131384,
+    "gigId": "4fc01546-f22d-40b2-bc22-b7a1d4048ee1",
+    "addedMinOffset": -624,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "79369962-34d2-45c5-afd5-6cf13ad23db0",
-    "addedMinOffset": -12556,
+    "gigId": "58e02dd0-ea98-404c-85e2-00e48ef52dd2",
+    "addedMinOffset": -68559,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "71bf21a4-9185-4a93-84ec-11f9f4d24050",
-    "addedMinOffset": -64737,
+    "gigId": "3979c3b0-7be5-461e-9d86-140764c1091b",
+    "addedMinOffset": -26768,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "92c270ed-e93b-41df-b898-d88ef05417a6",
-  "userId": "0c0e5ffc-2541-4a89-a91e-a96c361f3399",
-  "kind": "custom",
-  "title": "Mis mejores directos",
-  "description": "Los conciertos que más recuerdo.",
-  "items": [
-   {
-    "gigId": "4566023e-7074-4a8a-947d-06997b30f376",
-    "addedMinOffset": -141465,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "f2e8ce00-882f-4c23-8dc5-9d0cbfe01233",
-    "addedMinOffset": -20292,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "96983627-2622-4a45-8238-06aba64ea429",
-    "addedMinOffset": -58145,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "979251d7-81e9-4827-a950-d051cefa4937",
-    "addedMinOffset": -43839,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "ee4b254d-a210-4647-9d4d-7e7befd7dbce",
+  "id": "c46f1763-213a-43f6-9501-728af8bf7e48",
   "userId": "19aaed7c-27a6-43fe-9ee1-7d47c5b5f0fb",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "05e87934-8163-493a-8604-57f42d497664",
-    "addedMinOffset": -56728,
+    "gigId": "a3a52954-11e9-416f-8601-30c5e6e5a8a9",
+    "addedMinOffset": -36393,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "cc3e6fb0-c470-452f-8bda-ad103aa7ec4e",
-    "addedMinOffset": -8624,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "d3a65523-5322-4423-85fe-52ad5d83904b",
-    "addedMinOffset": -27043,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "2050dac7-7415-469c-b8d6-5eb84e1fed85",
-    "addedMinOffset": -42539,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "ab7d48f3-829b-4779-b63f-b2b06e12fd50",
-    "addedMinOffset": -22171,
+    "gigId": "95c98cdb-b58b-44ce-ac57-0217efa8e38b",
+    "addedMinOffset": -8406,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "3f975ff3-005b-4625-a14d-9203908c5404",
-    "addedMinOffset": -24347,
+    "gigId": "17028d8a-c971-49c8-b154-ad36fda686f0",
+    "addedMinOffset": -56478,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "2fdae08f-d7bf-4f06-a1ec-b1b95623f13c",
-    "addedMinOffset": -39199,
+    "gigId": "5e1160a0-4483-4fe8-afbe-0b8652df5ed1",
+    "addedMinOffset": -23580,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "0eea0921-1f50-4370-8029-fb396eb4d471",
-    "addedMinOffset": -40738,
+    "gigId": "2ea1e6ee-7036-4177-af1c-32eeef414d47",
+    "addedMinOffset": -61971,
     "ticketStatus": "has_ticket"
-   }
-  ]
- },
- {
-  "id": "d473c618-8a1b-4f58-8138-556aaaa14ef8",
-  "userId": "19aaed7c-27a6-43fe-9ee1-7d47c5b5f0fb",
-  "kind": "custom",
-  "title": "Mis mejores directos",
-  "description": "Los conciertos que más recuerdo.",
-  "items": [
+   },
    {
-    "gigId": "7d15030b-6ae7-4903-9bc8-e2358798a4dc",
-    "addedMinOffset": -165082,
+    "gigId": "bcc9bd2d-a631-4fa7-a03b-bf0f2fd24441",
+    "addedMinOffset": -62077,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "50dee2b1-ceaa-46cb-a3e1-8025ab9a463a",
-    "addedMinOffset": -164791,
+    "gigId": "8f3a89d0-4f19-43be-859a-f88ae746207c",
+    "addedMinOffset": -57435,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "60a12e4a-623b-4b2b-9196-913c14476a15",
-    "addedMinOffset": -69503,
-    "ticketStatus": "no_ticket"
+    "gigId": "ea9b9bfa-2673-4306-a0d5-ec960bc97488",
+    "addedMinOffset": -16725,
+    "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "52644249-5cc6-45a8-a8f2-7e1b86ae2b47",
-    "addedMinOffset": -47321,
-    "ticketStatus": "no_ticket"
+    "gigId": "9f26b241-559a-4ad4-91ae-c5043404d5df",
+    "addedMinOffset": -21709,
+    "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "24fabbe7-e399-486c-b33b-9b869741e672",
-    "addedMinOffset": -134918,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "11e92456-6846-44b8-b959-84137f8f2cfc",
-    "addedMinOffset": -109759,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "23df6ea2-c16f-4050-adfe-07ce53fe0c8a",
-    "addedMinOffset": -90643,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "f0d302db-e75f-4806-b2b1-23e55418545c",
-    "addedMinOffset": -4958,
+    "gigId": "39a41866-887e-4fff-a2f8-1b3230a613f2",
+    "addedMinOffset": -44421,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "2c289db5-04c0-4ed2-91ba-a845a612a6ad",
+  "id": "56b5fa04-0e6b-47e1-9c28-1100daedfeb2",
   "userId": "19aaed7c-27a6-43fe-9ee1-7d47c5b5f0fb",
   "kind": "custom",
   "title": "Fuera de España",
   "description": "Viajes por concierto.",
   "items": [
    {
-    "gigId": "0c5cbccc-6f29-4a0a-b148-81a64452f94e",
-    "addedMinOffset": -89427,
+    "gigId": "08910666-4d83-427d-a957-035840407db7",
+    "addedMinOffset": -145843,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "014c643d-7331-486c-a007-0a2f92c7dba4",
-    "addedMinOffset": -156430,
+    "gigId": "a62a1836-4279-436e-b9b9-66729a2b1052",
+    "addedMinOffset": -45001,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "f30dd812-7aab-424d-90a7-7a299d24c06b",
-    "addedMinOffset": -99732,
+    "gigId": "8a420238-9d5e-426e-a320-242f49a67fcd",
+    "addedMinOffset": -85182,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "c59b11ec-c1a0-48fa-af43-6f5cfbb950fc",
-    "addedMinOffset": -24188,
+    "gigId": "5a2a51d0-00dc-4d5c-93b7-9b3efa2d5bed",
+    "addedMinOffset": -8580,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "257d12aa-9bd6-4ffa-b586-c2495afbf7a5",
-    "addedMinOffset": -164450,
+    "gigId": "00ff61ef-a015-478a-9582-5dfad483a0b7",
+    "addedMinOffset": -74397,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "953c4fc6-7316-4cec-8051-ab7a4d149859",
+    "addedMinOffset": -97336,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "d38221d7-7c2d-434f-94e9-ff9f20f4fb47",
+  "id": "fdb0debb-f86c-41e8-9eaa-99ce6897c6a0",
+  "userId": "19aaed7c-27a6-43fe-9ee1-7d47c5b5f0fb",
+  "kind": "custom",
+  "title": "Salas pequeñas",
+  "description": "Aforo reducido y mucho ruido.",
+  "items": [
+   {
+    "gigId": "290d70de-63bf-403c-9fb3-2f1a781d36b6",
+    "addedMinOffset": -143404,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "749fa3dd-beef-4084-96b6-9f7e777118d7",
+    "addedMinOffset": -49087,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "77104fb9-980c-423c-8979-ac6657f5f376",
+    "addedMinOffset": -50986,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "b890d0d4-c31d-4936-8c24-81f75eb74a25",
+    "addedMinOffset": -28242,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "c3f703d8-fb0f-456f-89e1-5c1ead9e613d",
+    "addedMinOffset": -157618,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "949f0ce8-9374-4ee4-ac85-00e5d5cf87ea",
+    "addedMinOffset": -54135,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "d85fa4be-8822-4b22-8ace-ace4b6e94e52",
+    "addedMinOffset": -32914,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "893db8ff-a1ea-4cb6-bec5-b178adc5857d",
   "userId": "0b240c1b-875a-494c-bba7-59f4664a53ac",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "833e860c-1270-4084-a48e-2206a9453890",
-    "addedMinOffset": -50657,
+    "gigId": "076cc85a-6b15-4914-b617-3200e1d264e9",
+    "addedMinOffset": -4206,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "ca4603a9-abf7-47ff-b3d9-6a1e3c2245b1",
-    "addedMinOffset": -53492,
+    "gigId": "42595168-d402-43b4-8766-f3ffbdf4357f",
+    "addedMinOffset": -3636,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "58f0a122-00ca-4598-868b-194146dc78a7",
-    "addedMinOffset": -53742,
+    "gigId": "2f32f770-9757-459a-88bf-ffd89ab58528",
+    "addedMinOffset": -41428,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "a7d2de85-6e05-4ee2-88dc-894e9f3106d3",
-    "addedMinOffset": -54592,
+    "gigId": "7bc4a292-d826-4a56-904e-3667f844257b",
+    "addedMinOffset": -31555,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "74043e5f-b7bd-4630-9931-1bbac412b2cf",
-    "addedMinOffset": -40888,
+    "gigId": "f6d635db-24fc-41eb-a781-0d5a8299faf1",
+    "addedMinOffset": -23310,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "226908e8-3f07-4120-8e19-6dccaa86ed16",
+    "addedMinOffset": -2553,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "d522f5c2-adcf-4734-a9aa-3eff1fdf31f1",
+    "addedMinOffset": -49743,
     "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "e5d20eec-2c04-4bbf-978a-c52e7fc1eb19",
+    "addedMinOffset": -29054,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "1135f739-0018-4636-b871-c3e007f2eed2",
+    "addedMinOffset": -54335,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "da65c7f8-8eba-42d2-bb15-4c39396dc365",
+    "addedMinOffset": -50469,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "676343be-043f-4503-9275-2ee3b6090b86",
+    "addedMinOffset": -22094,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "3c0868e4-66ca-434d-8886-b0bc58af11b9",
+    "addedMinOffset": -54321,
+    "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "f9bc9429-5b0e-4c34-8e37-3b1c72e84441",
+  "id": "00fc909d-430a-4310-92e7-388d829f78cf",
   "userId": "6d40902b-2326-4f7b-bc4d-540bce749a4e",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "b10f0e10-e256-4545-95bb-875b9c99dc54",
-    "addedMinOffset": -25178,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "00f226f0-f637-4430-bfec-b6fc32e1ba15",
-    "addedMinOffset": -13414,
+    "gigId": "6c55f98c-8f2d-47b8-b048-0b6fa99c922f",
+    "addedMinOffset": -14815,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "ca900f92-13c6-4238-9e23-2599df0c51a8",
-    "addedMinOffset": -43822,
+    "gigId": "520e6fda-a7fa-405a-bba8-752126a09d2b",
+    "addedMinOffset": -57667,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "28f0858f-4cd9-4c25-94c4-896f2461ce0a",
+    "addedMinOffset": -31491,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "75864185-2dcf-476e-86cf-3c49773cf9e7",
+    "addedMinOffset": -56925,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "d7e33fc8-ec18-4557-a44e-3aaefdf85e60",
+    "addedMinOffset": -50061,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "8e7df1bb-0866-4641-a804-f046e9b0ed57",
-    "addedMinOffset": -18021,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "a8504da8-1118-449d-aaae-6dad1efc0685",
-    "addedMinOffset": -10006,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "3589b570-d870-43e0-804c-5a39e5b85ffe",
-    "addedMinOffset": -27458,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "0926e471-f29e-4ce7-85ae-f1db31c61353",
-    "addedMinOffset": -44905,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "189e29a9-1612-451d-8be6-1e7ecca70014",
-    "addedMinOffset": -42720,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "ed164aee-f25a-42df-8b3b-2f61a7c6681a",
-    "addedMinOffset": -26863,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "ea06befd-7de4-4636-9d79-f88cc14a8f90",
-    "addedMinOffset": -57588,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "6502a39f-0989-46cf-8a55-cddd11fb8a3c",
-    "addedMinOffset": -19735,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "43e14ea8-02aa-4a20-951f-2c1a3d59f386",
-    "addedMinOffset": -7946,
+    "gigId": "b2a6d231-d677-4868-b134-0aeef517c208",
+    "addedMinOffset": -40354,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "bcb33c34-a199-4b67-bd33-3d5cf2b6579f",
-  "userId": "6d40902b-2326-4f7b-bc4d-540bce749a4e",
-  "kind": "custom",
-  "title": "Mis mejores directos",
-  "description": "Los conciertos que más recuerdo.",
-  "items": [
-   {
-    "gigId": "50a2e153-da50-4438-a29b-9f12a87ead6f",
-    "addedMinOffset": -144211,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "b852cdef-7f58-45db-97fe-41a9a0384407",
-    "addedMinOffset": -149036,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "246ce319-19cb-4383-b77d-2df7805946e6",
-    "addedMinOffset": -133004,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "8fdac800-630e-4203-aca2-a9f8c6fe88e4",
-    "addedMinOffset": -122456,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "25da910e-2971-46db-9382-210d2ac2e6aa",
-    "addedMinOffset": -71287,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "985c61a8-af4b-4f1b-8b54-7b0f61fd6fc8",
-    "addedMinOffset": -165017,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "885527fa-bbe2-4543-8e44-0580e86e1e97",
-    "addedMinOffset": -76544,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "e7e154b8-9e78-47f8-b500-364055038ef4",
-  "userId": "6d40902b-2326-4f7b-bc4d-540bce749a4e",
-  "kind": "custom",
-  "title": "Fuera de España",
-  "description": "Viajes por concierto.",
-  "items": [
-   {
-    "gigId": "0d829651-1e59-422a-8488-7fd83112cb5f",
-    "addedMinOffset": -136381,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "fe0b992c-9c20-44f6-b9eb-695d093dd187",
-    "addedMinOffset": -79244,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "814011bf-d84b-4f58-93f8-b8930082803e",
-    "addedMinOffset": -54170,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "ecec6ae5-9f9a-435c-bba7-6511e516256d",
-    "addedMinOffset": -94525,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "0ae40883-99ab-4d1d-926d-c573b074eb40",
+  "id": "6868421c-0edc-4f0b-b45c-13dba35042c8",
   "userId": "fd1ebd31-d69d-4658-84ff-9831e44fa343",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "677570cb-d418-4e35-baf4-9d1e8959150e",
-    "addedMinOffset": -57817,
+    "gigId": "676343be-043f-4503-9275-2ee3b6090b86",
+    "addedMinOffset": -4825,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "c4d599bf-636f-4693-b2e0-9e32c0c2882b",
-    "addedMinOffset": -46933,
+    "gigId": "78c8e684-53b6-4ea1-9215-fd149acc4941",
+    "addedMinOffset": -37821,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "955d157e-ce45-47e2-a89c-366123e14f31",
-    "addedMinOffset": -16635,
+    "gigId": "c8e5c4e4-a5d3-4be9-b2b5-85930fdcac8f",
+    "addedMinOffset": -24752,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "cb5901f5-b384-4f1d-8a60-b37589f85e7f",
-    "addedMinOffset": -36106,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "0d4ec78a-60eb-4d08-92f6-fcce937b0d65",
-    "addedMinOffset": -44660,
+    "gigId": "2039c721-b5cd-4b17-b799-b947e162f531",
+    "addedMinOffset": -62261,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "a521e27b-c2e1-42db-b3a4-5cccf5186c2b",
-    "addedMinOffset": -23884,
+    "gigId": "7c6ed26a-db60-442b-89cb-23944f45421a",
+    "addedMinOffset": -42988,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "49153d7e-5eee-4845-bb9b-9e62a8606f85",
+    "addedMinOffset": -56085,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "5a814651-6608-4cba-a6e4-cc101d7b128b",
-    "addedMinOffset": -10442,
+    "gigId": "2aad8179-9b6e-4486-a39d-deab9b7aee5c",
+    "addedMinOffset": -43357,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "646946fe-d9e4-4433-bfeb-dfa107e4a5d8",
+    "addedMinOffset": -53024,
     "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "2891a86c-2683-434a-9893-d090de2192f2",
-    "addedMinOffset": -53481,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "e47d7425-b6dc-4b2e-9f2b-7e63640e2b7c",
-    "addedMinOffset": -58678,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "1549180b-5466-4700-b2e0-542c3e4420dc",
-    "addedMinOffset": -38138,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "753b91d9-581b-4961-92a7-c57180682341",
-    "addedMinOffset": -9576,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "c17339a0-7fc7-4252-8641-981ce11e5d5d",
-    "addedMinOffset": -37234,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "07a09152-c039-4730-8388-2f802e5f89a6",
-    "addedMinOffset": -54456,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "7b81dc9f-5535-4d6f-9a0e-6686838e3d71",
-    "addedMinOffset": -4430,
-    "ticketStatus": "has_ticket"
    }
   ]
  },
  {
-  "id": "e6aa6059-2103-444d-9a2d-7a2b817a09ad",
+  "id": "56281440-1d25-4477-b00d-85f0cee57e46",
   "userId": "fd1ebd31-d69d-4658-84ff-9831e44fa343",
-  "kind": "custom",
-  "title": "Mis mejores directos",
-  "description": "Los conciertos que más recuerdo.",
-  "items": [
-   {
-    "gigId": "d142611d-9c79-43ff-b5d6-81046fef527b",
-    "addedMinOffset": -142705,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "a1e9a707-fc6a-43b0-9f13-e41f40b7568f",
-    "addedMinOffset": -164244,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "282a7e18-a66b-4c7b-94d1-ec8afde18085",
-    "addedMinOffset": -156026,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "b92b4fe4-aab7-459c-8390-fd21700c3fe9",
-    "addedMinOffset": -107379,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "148b547a-c100-4cce-98c3-af54530a0aa3",
-    "addedMinOffset": -166548,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "5b7d28a4-21ff-47c5-a51a-fc4f3b7c4403",
-    "addedMinOffset": -71841,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "6af3c61d-3d39-4e45-9a3c-b3139791a035",
-  "userId": "29795777-a3ac-4925-8d18-c4071c73988d",
-  "kind": "wishlist",
-  "title": "Wishlist",
-  "description": null,
-  "items": [
-   {
-    "gigId": "fa8246d8-d7e9-4194-8c21-7470a9a7e4da",
-    "addedMinOffset": -44746,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "1549180b-5466-4700-b2e0-542c3e4420dc",
-    "addedMinOffset": -32906,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "94d86023-d3ba-4680-b177-7369d9694ad9",
-    "addedMinOffset": -4683,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "435bd006-70b1-4fef-ac64-949153d7e5ee",
-    "addedMinOffset": -23147,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "022a3db9-e1ab-454a-ad1c-68cee87c34f4",
-    "addedMinOffset": -34193,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "bc1396b9-0c84-45f2-918e-a2a345649610",
-    "addedMinOffset": -37665,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "29a7c9a7-98c9-4c97-a9c3-089a9681c481",
-    "addedMinOffset": -418,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "e47d7425-b6dc-4b2e-9f2b-7e63640e2b7c",
-    "addedMinOffset": -24569,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "284d2cf4-2db8-46ef-aee8-8fd85d8d0d0f",
-    "addedMinOffset": -55688,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "218b403f-7c8c-4687-aeac-12653c4a28b9",
-    "addedMinOffset": -56196,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "20fcb747-7d89-4a92-8676-7b3f577f2759",
-    "addedMinOffset": -52543,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "2f5314bf-6fc4-4dd9-a748-4c0b194744a8",
-    "addedMinOffset": -727,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "a0cee55f-284b-4e53-872d-6778e2af7bf9",
-  "userId": "29795777-a3ac-4925-8d18-c4071c73988d",
   "kind": "custom",
   "title": "Salas pequeñas",
   "description": "Aforo reducido y mucho ruido.",
   "items": [
    {
-    "gigId": "f0302b60-ccdc-4d20-8b7a-e0e87b5318b3",
-    "addedMinOffset": -93982,
+    "gigId": "c62e46db-b02c-4d37-bffb-067392ec9dc6",
+    "addedMinOffset": -60321,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "6462b9a1-3c17-46d9-8683-485378072953",
-    "addedMinOffset": -10605,
+    "gigId": "a4e055cc-7a47-4c46-9ca7-f79c82225af4",
+    "addedMinOffset": -101699,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "b09b9dde-e733-4760-afeb-59455cdf18ad",
-    "addedMinOffset": -7823,
+    "gigId": "b4bfdac4-80cf-40cc-9cfe-f2aa79f6a94f",
+    "addedMinOffset": -75707,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "84e598fb-0e89-45bf-a62e-ef258d3f90e9",
-    "addedMinOffset": -89388,
+    "gigId": "4d3dc02d-306a-41d4-a51e-9ccea71902f0",
+    "addedMinOffset": -14254,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "bf18abbb-af81-4e96-b284-05b7b54bd364",
-    "addedMinOffset": -24407,
+    "gigId": "c058b5cf-aeee-49c8-9409-ccb3a58e0b37",
+    "addedMinOffset": -123464,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "b82e3256-6e8e-426a-8e11-711b3d2b3031",
-    "addedMinOffset": -28106,
+    "gigId": "95fc10ff-316b-4f8b-80f7-26c535b38ca5",
+    "addedMinOffset": -160589,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "bc85374a-0315-43f9-b32f-94550cf39d62",
+    "addedMinOffset": -96559,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "c283cce4-44a4-48a6-bf54-bf899f372b2c",
+    "addedMinOffset": -20040,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "15b14cdb-b6f3-423f-a3d8-3572f304ddd1",
+  "id": "f162c7d0-4a9d-45a6-8098-8320c636af15",
+  "userId": "29795777-a3ac-4925-8d18-c4071c73988d",
+  "kind": "wishlist",
+  "title": "Wishlist",
+  "description": null,
+  "items": [
+   {
+    "gigId": "c6e7196a-82a8-4005-a450-76134cfef894",
+    "addedMinOffset": -39409,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "558cf0d7-e4c3-4b67-99c9-c2161f893140",
+    "addedMinOffset": -685,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "e5fb7bd6-3059-4311-abac-412b2cfe88cf",
+    "addedMinOffset": -2754,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "a1aba76c-ff29-442b-bc8d-8b4847ab1bb2",
+    "addedMinOffset": -46299,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "c5879bc6-d06a-4e54-9ccb-c5e3f3cd1679",
+    "addedMinOffset": -35161,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "5f4adda0-543a-4d95-8726-a8d79998936b",
+    "addedMinOffset": -20094,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "cfb5a732-8feb-4275-b2ab-7195a2b6018c",
+    "addedMinOffset": -63587,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "4189fc3a-1255-4d18-bd81-625fa003eaee",
+    "addedMinOffset": -13079,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "9f40a0a3-3077-44f0-9abe-7f178f3213c5",
+    "addedMinOffset": -54786,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "c8c687be-ac12-4653-b4a2-8b940be85df5",
+    "addedMinOffset": -38967,
+    "ticketStatus": "has_ticket"
+   },
+   {
+    "gigId": "961feefe-7d7d-49eb-8230-98330abe5b92",
+    "addedMinOffset": -20559,
+    "ticketStatus": "has_ticket"
+   }
+  ]
+ },
+ {
+  "id": "2f6649f2-d6ca-4fb1-bba9-0832bf0453bd",
   "userId": "29795777-a3ac-4925-8d18-c4071c73988d",
   "kind": "custom",
   "title": "Para ir en grupo",
   "description": "Planes con amigos.",
   "items": [
    {
-    "gigId": "48fd58cd-8b41-4f7d-a6b2-ba232dc76d07",
-    "addedMinOffset": -126445,
+    "gigId": "b3d3162c-efae-4985-b3c8-f3f5fbc45d8c",
+    "addedMinOffset": -9287,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "045044d7-9c90-49ff-a326-6664a110ee51",
-    "addedMinOffset": -77980,
+    "gigId": "10bfd9e9-e45d-40b0-ab11-8855d3d7d770",
+    "addedMinOffset": -126561,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "a492bda5-0643-40cc-a140-4944e5742e4f",
-    "addedMinOffset": -133466,
+    "gigId": "1e11a641-faf7-41bd-85fe-2fc4ceed8b11",
+    "addedMinOffset": -42103,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "adc91d5b-8369-429a-b60a-d52ff72195fe",
-    "addedMinOffset": -2475,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "e73f0adc-03a0-4e8d-93f0-aa382eaf96d1",
-    "addedMinOffset": -148626,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "d579c408-f8a5-4ee6-ab45-43319fb6a953",
-    "addedMinOffset": -169803,
+    "gigId": "cfcd7a8a-c6f8-443f-9ec9-6abf868b50f1",
+    "addedMinOffset": -35701,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "9b1c2a8b-6960-446e-a619-eb6b456e4b0e",
+  "id": "5b066a2b-4505-4807-8a2a-d77df62a723c",
+  "userId": "29795777-a3ac-4925-8d18-c4071c73988d",
+  "kind": "custom",
+  "title": "Festivales",
+  "description": null,
+  "items": [
+   {
+    "gigId": "138f7052-f7b0-448d-b0d5-f4b9a1e9b7be",
+    "addedMinOffset": -36472,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "f186eb35-511d-4553-ab67-6f2d68c9349e",
+    "addedMinOffset": -78142,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "50993554-823e-4748-bc89-2c75243d50ef",
+    "addedMinOffset": -14589,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "4d72a74a-5f36-42ca-92c3-e1a975304535",
   "userId": "143c7249-bbf7-4deb-b530-894ffbf3c148",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "f53ca1ef-c9df-4ae8-bfa7-97f297ad39aa",
-    "addedMinOffset": -39112,
+    "gigId": "a513ae04-41ca-468b-b80b-0d83ba4451d6",
+    "addedMinOffset": -7093,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "4fb23684-5ab4-4216-b11f-1d4a42e260e2",
-    "addedMinOffset": -64062,
+    "gigId": "7bb03380-2e1d-4fa2-99f9-560bbfb35bc0",
+    "addedMinOffset": -53055,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "e6f892de-65b7-49b9-b4e9-23edd76c95bf",
-    "addedMinOffset": -51091,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "926a3442-8a48-40fb-8119-48cc3b4ecca7",
-    "addedMinOffset": -32088,
+    "gigId": "26527555-6844-4f8f-a0b9-daeb0437a913",
+    "addedMinOffset": -28239,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "80081f3c-8dd9-4e7b-bed1-b07bf6a8a704",
-    "addedMinOffset": -13710,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "43e14ea8-02aa-4a20-951f-2c1a3d59f386",
-    "addedMinOffset": -57701,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "dd0fdff6-47ef-4937-bd07-1736be07e5f8",
-    "addedMinOffset": -14648,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "50b5401e-0512-4448-9a04-76a82bfcbb4f",
-    "addedMinOffset": -50156,
-    "ticketStatus": "has_ticket"
-   },
-   {
-    "gigId": "88669804-86ab-41f4-aac2-b84f9c9c44d9",
-    "addedMinOffset": -41517,
+    "gigId": "54f71efe-a773-4877-b274-b0730058db0f",
+    "addedMinOffset": -14079,
     "ticketStatus": "no_ticket"
    }
   ]
  },
  {
-  "id": "618fd40b-7a9f-4781-a18a-6c997cfbaf9b",
+  "id": "1791b6c0-fe69-4987-b89a-4c99b12cc98c",
+  "userId": "143c7249-bbf7-4deb-b530-894ffbf3c148",
+  "kind": "custom",
+  "title": "Para ir en grupo",
+  "description": "Planes con amigos.",
+  "items": [
+   {
+    "gigId": "3b96d14b-b1ad-410d-91d7-4bb177689d1e",
+    "addedMinOffset": -148565,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "e8ccc3ba-d382-4087-add8-6e737c9efb6b",
+    "addedMinOffset": -95455,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "adde4188-0c12-44d4-bbe1-c0724e7b0cce",
+    "addedMinOffset": -119160,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "83eddcd8-5865-41c1-9470-f1d1a2b028c8",
+    "addedMinOffset": -162680,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "e62e1872-9d85-471a-ab15-c5abe8ba2969",
+    "addedMinOffset": -148597,
+    "ticketStatus": "no_ticket"
+   },
+   {
+    "gigId": "7cab42f6-5f50-449d-ae02-80467c473f8d",
+    "addedMinOffset": -81916,
+    "ticketStatus": "no_ticket"
+   }
+  ]
+ },
+ {
+  "id": "d1e92a36-ef5e-4b9e-bbab-cd283a0a5585",
   "userId": "cd9e5805-3b3a-43c4-823f-f55eb3529ebc",
   "kind": "wishlist",
   "title": "Wishlist",
   "description": null,
   "items": [
    {
-    "gigId": "5a814651-6608-4cba-a6e4-cc101d7b128b",
-    "addedMinOffset": -53797,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "beb86ae0-0e95-4551-9c65-fee4cf068eeb",
-    "addedMinOffset": -24519,
+    "gigId": "a0d322b5-0364-44e0-bba3-f7f01d01c723",
+    "addedMinOffset": -24693,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "00830c31-5bc7-4536-ab92-bd67636722f6",
-    "addedMinOffset": -22887,
+    "gigId": "d0ff94a4-3854-41fb-a456-aaef5fa6771d",
+    "addedMinOffset": -15359,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "5cbbca18-dd66-4f27-a0e6-8c679ceb6f9c",
-    "addedMinOffset": -48703,
+    "gigId": "3dd14dd1-9bba-440f-abcd-af37977eda50",
+    "addedMinOffset": -46965,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "525fd9f4-2df6-4532-935b-6e644b79a798",
-    "addedMinOffset": -692,
+    "gigId": "c5ddc258-d9b2-4545-9199-31732e512d10",
+    "addedMinOffset": -17920,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "61559910-a4b7-41b6-9e2d-7c10f7613ce2",
-    "addedMinOffset": -13274,
+    "gigId": "e220f93d-6717-4839-a625-ac26ec76d6be",
+    "addedMinOffset": -26193,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "533bebff-d887-4ed4-ac1a-e1e5d96361b9",
-    "addedMinOffset": -38476,
+    "gigId": "1ca6fe57-455f-4ff5-b2fd-ec04da608c12",
+    "addedMinOffset": -21632,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "626695c4-50f4-4e5f-9786-9e86a417e853",
-    "addedMinOffset": -964,
+    "gigId": "dbe244b3-2c54-422e-b14c-f29a3f2f7b0c",
+    "addedMinOffset": -8039,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "5a5abce9-fbc3-4f58-af40-a0a330774f07",
-    "addedMinOffset": -63837,
+    "gigId": "9997e0af-cc18-428c-b067-5eebaae03c60",
+    "addedMinOffset": -9712,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "6276cbf7-f9a8-4e1e-943b-17e476c14f00",
-    "addedMinOffset": -18323,
+    "gigId": "ab54a9d1-c68c-4ee8-9c34-f4e060efe069",
+    "addedMinOffset": -16312,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "961928a7-91ad-47cc-ab7f-5bcd2ae449ff",
-    "addedMinOffset": -8718,
+    "gigId": "cbe6a927-a8e6-49ad-b96c-dcc67eca06b1",
+    "addedMinOffset": -28082,
     "ticketStatus": "has_ticket"
    },
    {
-    "gigId": "02c5dfe2-2362-4a6b-8bc6-343724ee6902",
-    "addedMinOffset": -39441,
+    "gigId": "8230ee30-1037-40d1-8254-9e9bf550981b",
+    "addedMinOffset": -19534,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "c5139888-c81f-45fd-b657-0f47cec69e16",
-    "addedMinOffset": -64738,
+    "gigId": "10bfd9e9-e45d-40b0-ab11-8855d3d7d770",
+    "addedMinOffset": -32893,
     "ticketStatus": "has_ticket"
-   }
-  ]
- },
- {
-  "id": "d3ee2665-fcd5-463a-b6f8-7a3a832ec8c6",
-  "userId": "cd9e5805-3b3a-43c4-823f-f55eb3529ebc",
-  "kind": "custom",
-  "title": "Para ir en grupo",
-  "description": "Planes con amigos.",
-  "items": [
+   },
    {
-    "gigId": "802ae126-4bf6-4d08-a918-80d06dfa0a83",
-    "addedMinOffset": -115919,
+    "gigId": "cfcecd1d-b4f1-4d06-ade8-9c287afa1b81",
+    "addedMinOffset": -5391,
     "ticketStatus": "no_ticket"
    },
    {
-    "gigId": "3d075319-2c58-4adc-983c-ab01e0dd957a",
-    "addedMinOffset": -163443,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "7fd6b577-ac7b-4e8a-9a64-9be9825a950f",
-    "addedMinOffset": -78434,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "da201337-ace4-40c0-b1cd-542651e8bce2",
-    "addedMinOffset": -90635,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "921e57c8-e4a6-4d0f-9a7b-5751030dda73",
-    "addedMinOffset": -156702,
-    "ticketStatus": "no_ticket"
-   }
-  ]
- },
- {
-  "id": "912a6eef-7f54-45bb-8119-7b8e3f6b0300",
-  "userId": "cd9e5805-3b3a-43c4-823f-f55eb3529ebc",
-  "kind": "custom",
-  "title": "Salas pequeñas",
-  "description": "Aforo reducido y mucho ruido.",
-  "items": [
-   {
-    "gigId": "c526ee77-a4d9-4e8f-bb4f-0edeaa8d0dc8",
-    "addedMinOffset": -7817,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "b44c01db-0252-4f9c-9df3-3c1a6650fce6",
-    "addedMinOffset": -169258,
-    "ticketStatus": "no_ticket"
-   },
-   {
-    "gigId": "c5b28157-87b3-4cdb-9a8f-9c84a06fed70",
-    "addedMinOffset": -57448,
+    "gigId": "9e803c20-afb5-46c7-ad0b-f18abbbaf81e",
+    "addedMinOffset": -54325,
     "ticketStatus": "no_ticket"
    }
   ]
