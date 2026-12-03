@@ -1,5 +1,6 @@
 import { lazy, Suspense, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { PanelRule } from '@/components/pogo'
 import { Async, MutationError } from '@/components/ui'
 import { DATA_ADAPTER } from '@/data'
 import { NOTIFICATION_RADIUS_OPTIONS, type User } from '@/domain/types'
@@ -17,14 +18,18 @@ export function Ajustes() {
   const me = useCurrentUser()
   const sub = useSubscription()
   return (
-    <div>
+    <div className="settings-flat">
       <h1>Ajustes</h1>
 
       <h2>Editar perfil</h2>
       <Async query={me}>{(u) => <ProfileForm user={u} />}</Async>
 
+      <PanelRule />
+
       <h2>Avisos</h2>
       <RadiusSetting />
+
+      <PanelRule />
 
       <h2>Suscripción</h2>
       <p>
@@ -34,6 +39,7 @@ export function Ajustes() {
 
       {DATA_ADAPTER === 'mock' && (
         <>
+          <PanelRule />
           <h2>Herramientas de desarrollo</h2>
           <Suspense fallback={<p className="muted">Cargando...</p>}>
             <MockDevPanel />

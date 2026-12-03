@@ -162,7 +162,7 @@ export function BuscarGigs() {
                 <p className="m-0 mb-6 text-[12px] leading-3 font-semibold tracking-[0.1px] text-pogo-400 uppercase">
                   {list.length} gigs
                 </p>
-                <ul className="m-0 flex list-none flex-col gap-6 p-0 md:grid md:grid-cols-2 md:gap-x-16">
+                <ul className="m-0 flex list-none flex-col gap-6 p-0">
                   {list.slice(0, visible).map((s) => (
                     <GigItem key={s.gig.id} s={s} />
                   ))}
