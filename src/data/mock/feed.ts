@@ -1,8 +1,8 @@
 import type { FeedRepository } from '@/domain/repositories'
 import { ACTIVITY_LIST_MAX, HOME_BLOCK_SIZE } from '@/domain/limits'
-import type { ContactWishlistAdd, FriendsGig, HomeFeed, ReviewView } from '@/domain/types'
+import type { ContactWishlistAdd, FriendsGig, HomeFeed, ListSummary, ReviewView } from '@/domain/types'
 import { getMockConfig } from './config'
-import { gigs, state, userById, venueById } from './db'
+import { ME_ID, gigs, state, userById, venueById } from './db'
 import { call } from './latency'
 import { followingIds, isPastGig, me, myWishlist, reviewView, summary } from './selectors'
 
@@ -30,6 +30,19 @@ function contactReviews(): ReviewView[] {
     .map(reviewView)
 }
 
+/** Listas propias (no la Wishlist) con alta conocida: la de la lista o la de su primer concierto. */
+function listSummaries(pick: (ownerId: string) => boolean): ListSummary[] {
+  return state.gigslists
+    .filter((l) => l.kind === 'custom' && l.items.length > 0 && pick(l.userId))
+    .map((l) => ({
+      list: l,
+      owner: userById.get(l.userId)!,
+      createdAt: l.createdAt ?? l.items.map((i) => i.addedAt).sort()[0],
+    }))
+    .filter((s) => s.owner)
+    .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+}
+
 /** Agrupa las altas de los contactos por concierto (el mas reciente primero). */
 function groupByGig(adds: ContactWishlistAdd[]): FriendsGig[] {
   const byGig = new Map<string, FriendsGig>()
@@ -55,6 +68,8 @@ export const feedRepository: FeedRepository = {
           friendsGigs: [],
           moreFriendsGigs: false,
           latestInCity: [],
+          friendsLists: [],
+          cityLists: [],
           friendsReviews: [],
           moreFriendsReviews: false,
           popularReviews: [],
@@ -88,6 +103,8 @@ export const feedRepository: FeedRepository = {
         friendsGigs: friendsAll.slice(0, HOME_BLOCK_SIZE),
         moreFriendsGigs: friendsAll.length > HOME_BLOCK_SIZE,
         latestInCity: latestInCityAll.slice(0, HOME_BLOCK_SIZE).map((g) => summary(g.id)),
+        friendsLists: listSummaries((id) => following.has(id)).slice(0, HOME_BLOCK_SIZE),
+        cityLists: listSummaries((id) => id !== ME_ID && userById.get(id)?.city === city).slice(0, HOME_BLOCK_SIZE),
         friendsReviews: reviewsAll.slice(0, HOME_BLOCK_SIZE),
         moreFriendsReviews: reviewsAll.length > HOME_BLOCK_SIZE,
         popularReviews,

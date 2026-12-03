@@ -13,6 +13,7 @@ import type {
   GigSummary,
   Gigslist,
   HomeFeed,
+  PopularSearch,
   ID,
   ListDetail,
   NotificationSettings,
@@ -34,6 +35,8 @@ export interface GigRepository {
   search(filters: GigFilters): Promise<GigSummary[]>
   getById(id: ID): Promise<GigDetail>
   getFacets(): Promise<GigFacets>
+  /** Artistas mas buscados en una ciudad (los 5 primeros). */
+  getPopularSearches(city: string): Promise<PopularSearch[]>
   searchArtists(query: string): Promise<Artist[]>
   getVenue(id: ID): Promise<{ venue: Venue; upcoming: GigSummary[]; past: GigSummary[] }>
   setLike(gigId: ID, liked: boolean): Promise<void>

@@ -20,9 +20,8 @@ export function Wishlist() {
 
   return (
     <div>
-      <h1>Wishlist</h1>
-      <p className="muted">
-        Tus próximos conciertos. <Link to="/conciertos?scope=future">Buscar conciertos</Link>
+      <p className="muted m-0 mb-8">
+        Tus próximos conciertos. <Link to="/buscar/gigs">Buscar conciertos</Link>
       </p>
       <Async
         query={q}
@@ -76,7 +75,7 @@ export function Wishlist() {
                   { value: 'calendar', label: 'Calendario' },
                 ]}
               />
-              <div className="mt-3">
+              <div className="mt-6">
                 {upcoming.length === 0 ? (
                   <Empty>No tienes conciertos futuros guardados.</Empty>
                 ) : view === 'list' ? (

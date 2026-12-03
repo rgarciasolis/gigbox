@@ -32,6 +32,15 @@ export function useFacets() {
   return useQuery({ queryKey: ['facets'], queryFn: () => gigs.getFacets(), staleTime: Infinity })
 }
 
+export function usePopularSearches(city: string) {
+  const { gigs } = useRepositories()
+  return useQuery({
+    queryKey: ['gigs', 'popular', city],
+    queryFn: () => gigs.getPopularSearches(city),
+    enabled: city.length > 0,
+  })
+}
+
 export function useArtistSearch(query: string) {
   const { gigs } = useRepositories()
   return useQuery({

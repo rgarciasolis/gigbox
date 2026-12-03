@@ -1,25 +1,20 @@
-import { Link } from 'react-router-dom'
-import { Async } from '@/components/ui'
-import { HomeReviewRow } from '@/components/home'
+import { Async, GigList, ReviewCard } from '@/components/ui'
+import { Page } from '@/components/pogo'
 import { useContactReviews } from '@/queries'
 
 export function ActividadResenas() {
   const q = useContactReviews()
   return (
-    <div>
-      <p>
-        <Link to="/">Volver a Home</Link>
-      </p>
-      <h1>Reseñas de tus contactos</h1>
+    <Page title="Latest reviews added by your friends" back={{ to: '/reviews', label: 'Reviews' }}>
       <Async query={q} isEmpty={(d) => d.length === 0} empty="Tus contactos no han escrito reseñas recientemente.">
         {(list) => (
-          <ul className="m-0 list-none p-0">
+          <GigList>
             {list.map((r) => (
-              <HomeReviewRow key={r.attendance.id} r={r} />
+              <ReviewCard key={r.attendance.id} r={r} />
             ))}
-          </ul>
+          </GigList>
         )}
       </Async>
-    </div>
+    </Page>
   )
 }

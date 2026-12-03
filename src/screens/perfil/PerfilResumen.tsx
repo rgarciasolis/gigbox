@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Async, Avatar, MutationError } from '@/components/ui'
+import { Async, Avatar, FollowButton, MutationError } from '@/components/ui'
 import {
   DarkPanel,
   EmptyNote,
@@ -11,6 +11,7 @@ import {
   TextGigRow,
 } from '@/components/pogo'
 import { formatDate } from '@/domain/format'
+import type { ProfileView as ProfileData } from '@/domain/types'
 import {
   useCurrentUser,
   useFavoriteIds,
@@ -25,16 +26,23 @@ export function PerfilResumen() {
   return <Async query={me}>{(u) => <Resumen userId={u.id} />}</Async>
 }
 
-/** Perfil (Figma Profile): avatar, usuario y cifras; panel oscuro con favoritos, recientes y listas. */
 function Resumen({ userId }: { userId: string }) {
   const q = useProfile(userId)
+  return <Async query={q}>{(p) => <ProfileBody p={p} mine />}</Async>
+}
+
+/**
+ * Perfil (Figma Profile): avatar, usuario y cifras; panel oscuro con favoritos, recientes y listas.
+ * Lo usan el perfil propio (`mine`, con edicion de favoritos y listas) y el de un contacto (con Seguir).
+ */
+export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
   const lists = useLists()
   const [editing, setEditing] = useState(false)
   return (
-    <Async query={q}>
-      {(p) => (
+    <>
+      {(
         <>
-          <Light className="!pt-8 md:!pt-10">
+          <Light className={mine ? '!pt-8 md:!pt-10' : ''}>
             <div className="flex flex-col gap-4">
               <div className="flex items-center gap-2 md:gap-6">
                 <span className="md:[&>span]:!size-20 md:[&>span]:!text-[24px] md:[&>span]:!leading-[80px]">
@@ -45,9 +53,9 @@ function Resumen({ userId }: { userId: string }) {
                     @{p.user.username}
                   </p>
                   <div className="flex items-center gap-4">
-                    <Stat value={p.stats.following} label="Following" to="/perfil/siguiendo" />
-                    <Stat value={p.stats.followers} label="Followers" to="/perfil/seguidores" />
-                    <Stat value={p.stats.concertsTotal} label="Gigs" to="/perfil/historico" />
+                    <Stat value={p.stats.following} label="Following" to={mine ? '/perfil/siguiendo' : undefined} />
+                    <Stat value={p.stats.followers} label="Followers" to={mine ? '/perfil/seguidores' : undefined} />
+                    <Stat value={p.stats.concertsTotal} label="Gigs" to={mine ? '/perfil/historico' : undefined} />
                   </div>
                 </div>
               </div>
@@ -57,6 +65,11 @@ function Resumen({ userId }: { userId: string }) {
                 </p>
                 {p.user.bio && (
                   <p className="m-0 text-[14px] leading-[19px] md:max-w-[500px] md:text-[16px] md:leading-6">{p.user.bio}</p>
+                )}
+                {!mine && (
+                  <div className="mt-2">
+                    <FollowButton userId={p.user.id} isFollowing={p.isFollowing} />
+                  </div>
                 )}
               </div>
             </div>
@@ -70,14 +83,14 @@ function Resumen({ userId }: { userId: string }) {
                   ) : p.favorites.length === 0 ? (
                     <EmptyNote>Todavía no has elegido favoritos.</EmptyNote>
                   ) : (
-                    <ul className="m-0 flex list-none flex-col gap-6 p-0 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-1">
+                    <ul className="m-0 flex list-none flex-col gap-6 p-0">
                       {p.favorites.map((s) => (
                         <TextGigRow key={s.gig.id} s={s} />
                       ))}
                     </ul>
                   )}
                 </Section>
-                {!editing && (
+                {mine && !editing && (
                   <button
                     type="button"
                     onClick={() => setEditing(true)}
@@ -89,7 +102,7 @@ function Resumen({ userId }: { userId: string }) {
                 <PanelRule />
               </div>
               <div>
-                <Section title="Recent gigs" to="/perfil/historico" listTop="mt-4 md:mt-8">
+                <Section title="Recent gigs" to={mine ? '/perfil/historico' : undefined} arrow={mine} listTop="mt-4 md:mt-8">
                   {p.latest.length === 0 ? (
                     <EmptyNote>Todavía no has registrado conciertos.</EmptyNote>
                   ) : (
@@ -100,8 +113,8 @@ function Resumen({ userId }: { userId: string }) {
                     </ul>
                   )}
                 </Section>
-                <PanelRule />
-                <Section title="Listas" to="/perfil/listas" gap="gap-0" listTop="mt-[10px]">
+                {mine && <PanelRule />}
+                {mine && <Section title="Listas" to="/perfil/listas" gap="gap-0" listTop="mt-[10px]">
                   {!lists.data || lists.data.length === 0 ? (
                     <EmptyNote>Todavía no tienes listas.</EmptyNote>
                   ) : (
@@ -111,13 +124,13 @@ function Resumen({ userId }: { userId: string }) {
                       ))}
                     </ul>
                   )}
-                </Section>
+                </Section>}
               </div>
             </div>
           </DarkPanel>
         </>
       )}
-    </Async>
+    </>
   )
 }
 

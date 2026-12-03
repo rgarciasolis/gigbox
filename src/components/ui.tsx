@@ -2,29 +2,14 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import type { UseQueryResult } from '@tanstack/react-query'
 import type { GigSummary, ReviewView, User, UserSummary } from '@/domain/types'
-import { formatDate, formatRating, lineup, relativeTime } from '@/domain/format'
+import { formatRating } from '@/domain/format'
+import { ChevronRight, GigHead, ReviewItem, ROW_HOVER, VoyButton } from '@/components/pogo'
 
-const MONTHS = ['ENE', 'FEB', 'MAR', 'ABR', 'MAY', 'JUN', 'JUL', 'AGO', 'SEP', 'OCT', 'NOV', 'DIC']
-
-/** Cuadrado de fecha del Figma: mes / dia / ano. */
-export function DateSquare({ iso }: { iso: string }) {
-  const d = new Date(iso)
-  return (
-    <div className="date-sq" aria-label={formatDate(iso)}>
-      <span>{MONTHS[d.getMonth()]}</span>
-      <b>{d.getDate()}</b>
-      <span>{d.getFullYear()}</span>
-    </div>
-  )
-}
 import {
-  useAddToWishlist,
   useFollow,
   useFollowArtist,
   useFollowedArtistIds,
-  useRemoveFromWishlist,
   useSetLike,
-  useToggleReviewLike,
   useUnfollow,
   useUnfollowArtist,
 } from '@/queries'
@@ -135,6 +120,7 @@ export function LikeButton({ gig }: { gig: GigSummary }) {
   return (
     <button
       aria-pressed={gig.likedByMe}
+      className="!h-[43px] !px-4"
       disabled={like.isPending}
       onClick={() => like.mutate({ gigId: gig.gig.id, liked: !gig.likedByMe })}
     >
@@ -143,21 +129,10 @@ export function LikeButton({ gig }: { gig: GigSummary }) {
   )
 }
 
-/** "Voy a ir": unica accion para guardar un concierto futuro en la Wishlist. */
+/** "Voy": unica accion para guardar un concierto futuro en la Wishlist (lima; con borde si ya esta guardado). */
 export function GoingButton({ gig }: { gig: GigSummary }) {
-  const add = useAddToWishlist()
-  const remove = useRemoveFromWishlist()
   if (gig.isPast) return null
-  const busy = add.isPending || remove.isPending
-  return gig.inMyWishlist ? (
-    <button disabled={busy} onClick={() => remove.mutate(gig.gig.id)}>
-      Quitar de Wishlist
-    </button>
-  ) : (
-    <button disabled={busy} onClick={() => add.mutate(gig.gig.id)}>
-      Voy a ir
-    </button>
-  )
+  return <VoyButton gig={gig} />
 }
 
 export function FollowButton({ userId, isFollowing }: { userId: string; isFollowing: boolean }) {
@@ -204,7 +179,7 @@ export function Venue({ gig, className }: { gig: GigSummary; className?: string 
   )
 }
 
-/** Fila de concierto (diseno del Home): fecha y datos a la izquierda, titulo grande y sala a la derecha. */
+/** Fila de concierto con el diseno Pogo: fecha | titulo, sala y nota | acciones y flecha. Hover de escritorio en zinc-900. */
 export function GigRow({
   s,
   actions,
@@ -220,31 +195,26 @@ export function GigRow({
     s.inMyWishlist ? 'En tu Wishlist' : null,
     s.likedByMe ? 'Like' : null,
   ].filter(Boolean)
+  const line = [note, status.length > 0 ? status.join(' · ') : null].filter(Boolean)
   return (
-    <li className="home-row">
-      <div className="home-row__date">
-        <DateSquare iso={s.gig.startsAt} />
-      </div>
-      <div className="home-row__meta">
-        {note && <div className="muted">{note}</div>}
-        {status.length > 0 && <div className="muted">{status.join(' · ')}</div>}
-        {actions && <div className="row">{actions}</div>}
-      </div>
-      <div className="home-row__body">
-        <Link to={`/conciertos/${s.gig.id}`} className="display-title">
-          {lineup(s.artists)}
-        </Link>
-        <Venue gig={s} className="mt-2 text-base leading-6 text-[var(--zinc-500)]" />
+    <li className={`${ROW_HOVER} m-0 list-none`}>
+      <div className="flex flex-col gap-3 md:flex-row md:items-center md:gap-4">
+        <GigHead
+          s={s}
+          note={line.length > 0 ? line.map((l, i) => <span key={i}>{i > 0 && ' · '}{l}</span>) : undefined}
+        />
+        {actions && <div className="flex flex-wrap items-center gap-2">{actions}</div>}
+        <ChevronRight className="hidden shrink-0 text-pogo-400 transition-colors group-hover:text-pogo-100 md:block" />
       </div>
     </li>
   )
 }
 
 export function GigList({ children }: { children: ReactNode }) {
-  return <ul className="m-0 list-none p-0">{children}</ul>
+  return <ul className="m-0 flex list-none flex-col gap-6 p-0">{children}</ul>
 }
 
-/** Resena (diseno del Home). Con `hideGig` solo muestra autor y texto (p. ej. dentro de la ficha del concierto). */
+/** Resena con el diseno Pogo. Con `hideGig` solo muestra autor y texto (p. ej. dentro de la ficha del concierto). */
 export function ReviewCard({
   r,
   footer,
@@ -254,59 +224,21 @@ export function ReviewCard({
   footer?: ReactNode
   hideGig?: boolean
 }) {
-  const like = useToggleReviewLike()
-  const rating = r.attendance.rating !== null ? `Nota ${formatRating(r.attendance.rating)} / 5` : null
-  return (
-    <li className={`home-row home-row--review${hideGig ? ' home-row--nodate' : ''}`}>
-      {!hideGig && (
-        <div className="home-row__date">
-          <DateSquare iso={r.gig.gig.startsAt} />
-        </div>
-      )}
-      <div className="home-row__meta">
-        <div className="text-xl leading-8">
-          <UserLink user={r.user} />
-        </div>
-        <div className="muted">
-          {relativeTime(r.attendance.createdAt)}
-          {rating && ` · ${rating}`}
-        </div>
-        {!hideGig && <Venue gig={r.gig} className="muted" />}
-      </div>
-      <div className="home-row__body">
-        {!hideGig && (
-          <Link to={`/conciertos/${r.gig.gig.id}`} className="display-title">
-            {lineup(r.gig.artists)}
-          </Link>
-        )}
-        <p className={hideGig ? 'review-text !mt-0' : 'review-text'}>{r.attendance.review}</p>
-        <div className="row mt-4 !gap-2">
-          <button
-            aria-pressed={r.likedByMe}
-            disabled={like.isPending}
-            className="!border-0 !bg-transparent !p-0 !normal-case"
-            onClick={() => like.mutate({ attendanceId: r.attendance.id, liked: !r.likedByMe })}
-          >
-            {r.likedByMe ? '❤️' : '🤍'}
-          </button>
-          <span className="muted">{r.likeCount} Me gusta</span>
-          {footer}
-        </div>
-      </div>
-    </li>
-  )
+  return <ReviewItem r={r} footer={footer} hideGig={hideGig} />
 }
 
 export function UserRow({ s }: { s: UserSummary }) {
   return (
-    <li className="row py-3">
-      <Avatar user={s.user} />
-      <div className="grow">
-        <UserLink user={s.user} />
-        <div className="muted">
-          @{s.user.username} · {s.user.city} · {s.concertsTotal} conciertos
+    <li className={`${ROW_HOVER} m-0 flex list-none items-center gap-4`}>
+      <Link to={`/u/${s.user.id}`} className="flex min-w-0 flex-1 items-center gap-4 no-underline hover:no-underline">
+        <Avatar user={s.user} size={48} />
+        <div className="min-w-0">
+          <div className="truncate text-[20px] leading-6 text-pogo-100">{s.user.displayName}</div>
+          <div className="truncate text-[12px] leading-4 text-pogo-400">
+            @{s.user.username} · {s.user.city} · {s.concertsTotal} conciertos
+          </div>
         </div>
-      </div>
+      </Link>
       <FollowButton userId={s.user.id} isFollowing={s.isFollowing} />
     </li>
   )

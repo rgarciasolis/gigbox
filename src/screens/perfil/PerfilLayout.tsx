@@ -1,5 +1,5 @@
 import { Outlet, useLocation } from 'react-router-dom'
-import { Light, PogoTabs } from '@/components/pogo'
+import { DarkPanel, Light, PogoTabs } from '@/components/pogo'
 
 // Pestanas del Figma (Profile). Las demas secciones (reseñas, tags, estadisticas, ajustes...) siguen
 // colgando de /perfil y se abren desde sus enlaces; ahi no hay pestaña activa.
@@ -13,19 +13,19 @@ const TABS = [
 
 export function PerfilLayout() {
   const { pathname } = useLocation()
-  // Solo el resumen tiene diseno Pogo completo (panel oscuro a todo el ancho); el resto va en la columna normal.
+  // El resumen pinta su propia cabecera y panel; el resto de secciones van en el panel oscuro bajo las pestanas.
   const pogo = pathname === '/perfil' || pathname === '/perfil/'
   return (
     <>
-      <Light className={pogo ? '' : 'pb-0'}>
+      <Light>
         <PogoTabs items={TABS} variant="tight" />
       </Light>
       {pogo ? (
         <Outlet />
       ) : (
-        <div className="mx-auto w-full max-w-[1120px] px-4 pt-8 pb-16 md:max-w-[840px]">
+        <DarkPanel>
           <Outlet />
-        </div>
+        </DarkPanel>
       )}
     </>
   )

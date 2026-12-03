@@ -49,7 +49,7 @@ export function HomeLayout() {
             {onReviews ? (
               <Stat value={f?.counters.newReviews ?? '–'} label="New reviews" />
             ) : onLists ? (
-              <Stat value={lists.data?.length ?? '–'} label="Lists" />
+              <Stat value={lists.data?.length ?? '–'} label="Your lists" to="/perfil/listas" />
             ) : (
               <>
                 <Stat value={f?.counters.newGigs ?? '–'} label="New gigs" />
@@ -161,23 +161,36 @@ export function HomeReviews() {
 }
 
 export function HomeLists() {
-  const lists = useLists()
+  const f = useFeed()
   return (
-    <Section title="Listas" to="/perfil/listas" gap="gap-0">
-      <Async query={lists} isEmpty={(d) => d.length === 0} empty={<EmptyNote>Todavía no tienes listas.</EmptyNote>}>
-        {(ls) => (
+    <div>
+      <Section title="Latest lists by your friends" arrow={false} gap="gap-0">
+        {!f.hasContacts ? (
+          <EmptyNote>
+            Todavía no sigues a nadie. <Link to="/buscar">Buscar personas</Link>
+          </EmptyNote>
+        ) : f.friendsLists.length === 0 ? (
+          <EmptyNote>Tus contactos no han creado listas recientemente.</EmptyNote>
+        ) : (
           <ul className="m-0 list-none p-0">
-            {ls.map((l) => (
-              <ListRow
-                key={l.id}
-                to={`/listas/${l.id}`}
-                title={l.title}
-                count={l.items.length}
-              />
+            {f.friendsLists.map((l) => (
+              <ListRow key={l.list.id} to={`/listas/${l.list.id}`} title={l.list.title} count={l.list.items.length} by={shortName(l.owner)} />
             ))}
           </ul>
         )}
-      </Async>
-    </Section>
+      </Section>
+      <PanelRule />
+      <Section title="Latest lists in your city" arrow={false} gap="gap-0">
+        {f.cityLists.length === 0 ? (
+          <EmptyNote>No hay listas nuevas en tu ciudad.</EmptyNote>
+        ) : (
+          <ul className="m-0 list-none p-0">
+            {f.cityLists.map((l) => (
+              <ListRow key={l.list.id} to={`/listas/${l.list.id}`} title={l.list.title} count={l.list.items.length} by={shortName(l.owner)} />
+            ))}
+          </ul>
+        )}
+      </Section>
+    </div>
   )
 }

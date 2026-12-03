@@ -1,9 +1,21 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { Async, useDebounced } from '@/components/ui'
-import { DarkPanel, EmptyNote, GigItem, Light, PageTitle, SelectField, TextField } from '@/components/pogo'
+import {
+  ChevronRight,
+  DarkPanel,
+  EmptyNote,
+  GigItem,
+  Light,
+  PageTitle,
+  PanelRule,
+  Section,
+  SelectField,
+  TextField,
+} from '@/components/pogo'
+import { RECENT_MAX, addRecent, clearRecent, loadRecent, type RecentSearch } from '@/screens/pogo/recentSearches'
 import type { GigFilters } from '@/domain/types'
-import { useFacets, useGigSearch } from '@/queries'
+import { useCurrentUser, useFacets, useGigSearch, usePopularSearches } from '@/queries'
 
 const PAGE = 20
 
@@ -64,6 +76,43 @@ export function BuscarGigs() {
     filters.artistId || filters.artistQuery || filters.country || filters.city || filters.venueId || dateFrom || dateTo,
   )
   const results = useGigSearch(filters)
+
+  // Historial: se guarda la busqueda cuando se queda quieta 1,5 s y ha dado resultados
+  const [recent, setRecent] = useState<RecentSearch[]>(loadRecent)
+  const venueName = venues.find((v) => v.id === get('venueId'))?.name ?? ''
+  const snapshot: RecentSearch = {
+    label: '',
+    artist: artistText.trim(),
+    artistId: get('artistId'),
+    country,
+    city,
+    venueId: get('venueId'),
+    from: from.trim(),
+    to: to.trim(),
+  }
+  snapshot.label = [
+    snapshot.artist,
+    venueName,
+    snapshot.city || snapshot.country,
+    snapshot.from && snapshot.to ? `${snapshot.from} – ${snapshot.to}` : snapshot.from || snapshot.to,
+  ]
+    .filter(Boolean)
+    .join(' · ')
+  const settled = useDebounced(snapshot.label, 1500)
+  useEffect(() => {
+    if (active && results.isSuccess && settled && settled === snapshot.label) setRecent(addRecent(snapshot))
+  }, [settled, results.isSuccess])
+
+  const me = useCurrentUser().data
+  const popular = usePopularSearches(me?.city ?? '')
+  const apply = (r: RecentSearch) => {
+    setArtistText(r.artist)
+    setFrom(r.from)
+    setTo(r.to)
+    set({ artistId: r.artistId, country: r.country, city: r.city, venueId: r.venueId })
+  }
+  const searchRow =
+    'group flex w-full items-center justify-between gap-4 !rounded-lg !bg-transparent !px-3 !py-3 text-left !text-[16px] !leading-6 !font-normal !normal-case !tracking-normal !text-pogo-100 hover:!bg-pogo-900 hover:!text-pogo-100 md:!text-[20px]'
 
   return (
     <>
@@ -132,7 +181,63 @@ export function BuscarGigs() {
           </Async>
         </DarkPanel>
       ) : (
-        <div className="pb-16" />
+        <DarkPanel>
+          <Section title={`Your last ${RECENT_MAX} searches`} arrow={false} gap="gap-0">
+            {recent.length === 0 ? (
+              <EmptyNote>Todavía no has buscado nada.</EmptyNote>
+            ) : (
+              <>
+                <ul className="m-0 list-none p-0">
+                  {recent.map((r) => (
+                    <li key={r.label} className="m-0 list-none">
+                      <button type="button" className={searchRow} onClick={() => apply(r)}>
+                        <span className="truncate">{r.label}</span>
+                        <ChevronRight className="shrink-0 text-pogo-400 group-hover:text-pogo-100" />
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+                <button
+                  type="button"
+                  onClick={() => setRecent(clearRecent())}
+                  className="mt-4 self-start !border-0 !bg-transparent !p-0 !text-[12px] !leading-3 !font-semibold !normal-case !text-pogo-400 underline hover:!bg-transparent hover:!text-pogo-100"
+                >
+                  Borrar historial
+                </button>
+              </>
+            )}
+          </Section>
+          <PanelRule />
+          <Section title={me?.city ? `Most searched in ${me.city}` : 'Most searched in your city'} arrow={false} gap="gap-0">
+            {!popular.data || popular.data.length === 0 ? (
+              <EmptyNote>Aún no hay búsquedas destacadas en tu ciudad.</EmptyNote>
+            ) : (
+              <ol className="m-0 list-none p-0">
+                {popular.data.map((p, i) => (
+                  <li key={p.artist.id} className="m-0 list-none">
+                    <button
+                      type="button"
+                      className={searchRow}
+                      onClick={() => {
+                        setArtistText(p.artist.name)
+                        set({ artistId: p.artist.id })
+                      }}
+                    >
+                      <span className="flex min-w-0 items-baseline gap-4">
+                        <span className="w-4 text-[12px] leading-3 text-pogo-400">{i + 1}</span>
+                        <span className="truncate">{p.artist.name}</span>
+                      </span>
+                      <span className="flex shrink-0 items-center gap-2 text-[12px] leading-3 text-pogo-400">
+                        {p.searches} búsquedas
+                        <ChevronRight className="group-hover:text-pogo-100" />
+                      </span>
+                    </button>
+                  </li>
+                ))}
+              </ol>
+            )}
+          </Section>
+        </DarkPanel>
       )}
     </>
   )

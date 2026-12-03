@@ -1,7 +1,8 @@
 import { useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { useParams } from 'react-router-dom'
 import { MonthCalendar } from '@/components/MonthCalendar'
 import { Async, Empty, GigList, GigRow, GoingButton, Tabs } from '@/components/ui'
+import { Page } from '@/components/pogo'
 import { lineup } from '@/domain/format'
 import { useVenue } from '@/queries'
 
@@ -12,15 +13,16 @@ export function Sala() {
   return (
     <Async query={q}>
       {({ venue, upcoming, past }) => (
-        <div>
-          <p>
-            <Link to="/conciertos">Volver a Conciertos</Link>
-          </p>
-          <h1>{venue.name}</h1>
-          <p>
-            {venue.address ? `${venue.address}, ` : ''}{venue.city} ({venue.country})
-          </p>
-
+        <Page
+          title={venue.name}
+          back={{ to: '/buscar', label: 'Venues' }}
+          meta={
+            <div>
+              {venue.address ? `${venue.address}, ` : ''}
+              {venue.city} ({venue.country})
+            </div>
+          }
+        >
           <h2>Próximos conciertos</h2>
           <Tabs
             value={view}
@@ -30,7 +32,7 @@ export function Sala() {
               { value: 'calendar', label: 'Calendario' },
             ]}
           />
-          <div className="mt-3">
+          <div className="mt-6">
             {upcoming.length === 0 ? (
               <Empty>No hay conciertos próximos en esta sala.</Empty>
             ) : view === 'list' ? (
@@ -61,7 +63,7 @@ export function Sala() {
               ))}
             </GigList>
           )}
-        </div>
+        </Page>
       )}
     </Async>
   )

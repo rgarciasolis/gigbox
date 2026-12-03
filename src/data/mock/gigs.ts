@@ -89,6 +89,30 @@ export const gigRepository: GigRepository = {
       venues: [...venues].sort((a, b) => a.name.localeCompare(b.name, 'es')),
     })),
 
+  getPopularSearches: (city) =>
+    call(() => {
+      if (getMockConfig().empty) return []
+      // Sin registro real de busquedas: se estima por el interes en los conciertos futuros de la ciudad
+      // (Wishlists, likes y asistentes), que es lo que la gente acaba buscando.
+      const score = new Map<string, number>()
+      for (const g of gigs) {
+        if (isPastGig(g) || venueById.get(g.venueId)?.city !== city) continue
+        const interest =
+          state.gigslists.filter((l) => l.items.some((i) => i.gigId === g.id)).length * 3 +
+          state.gigLikes.filter((l) => l.gigId === g.id).length * 2 +
+          state.attendances.filter((a) => a.gigId === g.id).length +
+          1
+        for (const id of g.artistIds) score.set(id, (score.get(id) ?? 0) + interest)
+      }
+      return [...score.entries()]
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 5)
+        .flatMap(([id, searches]) => {
+          const artist = artists.find((a) => a.id === id)
+          return artist ? [{ artist, searches: searches * 7 }] : []
+        })
+    }),
+
   searchArtists: (query) =>
     call(() => {
       const q = norm(query.trim())

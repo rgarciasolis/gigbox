@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router-dom'
+import { EmptyNote, Page } from '@/components/pogo'
 import { Async, GigList, GigRow, MutationError } from '@/components/ui'
 import { useCurrentUser, useList, useRemoveFromList } from '@/queries'
 
@@ -12,17 +13,23 @@ export function ListaDetalle() {
       {({ list, entries, owner }) => {
         const mine = me.data?.id === list.userId
         return (
-          <div>
-            <p>
-              <Link to="/perfil/listas">Volver a Listas</Link>
-            </p>
-            <h1>{list.title}</h1>
-            <p className="muted">
-              Lista de <Link to={`/u/${owner.id}`}>{owner.displayName}</Link>
-            </p>
-            {list.description && <p>{list.description}</p>}
+          <Page
+            title={list.title}
+            back={{ to: mine ? '/perfil/listas' : '/lists', label: mine ? 'Lists' : 'Back' }}
+            meta={
+              <>
+                <div>
+                  Lista de{' '}
+                  <Link to={`/u/${owner.id}`} className="font-semibold underline">
+                    {owner.displayName}
+                  </Link>
+                </div>
+                {list.description && <div>{list.description}</div>}
+              </>
+            }
+          >
             {entries.length === 0 ? (
-              <p className="muted">Esta lista está vacía. Añade conciertos desde su ficha.</p>
+              <EmptyNote>Esta lista está vacía. Añade conciertos desde su ficha.</EmptyNote>
             ) : (
               <GigList>
                 {entries.map((e) => (
@@ -44,7 +51,7 @@ export function ListaDetalle() {
               </GigList>
             )}
             <MutationError error={remove.error} />
-          </div>
+          </Page>
         )
       }}
     </Async>

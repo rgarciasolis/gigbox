@@ -1,5 +1,13 @@
 # Changelog
 
+## Pogo fase 3: ficha, contacto, resto de pantallas, listas y buscador (2026-12-03)
+
+- **Perfil en escritorio:** los favoritos pasan a una sola columna a ancho completo, como Recent gigs.
+- **Ficha de concierto y perfil de contacto:** estilo Pogo. El contacto reutiliza el cuerpo del perfil propio (`ProfileBody`), con botón de seguir en lugar de enlaces de edición.
+- **Estilo antiguo:** todas las pantallas cuelgan del marco `Page` (zona clara con título y panel oscuro). Las pantallas heredadas (Reseñas, Tags, Estadísticas, Personas, Artistas, Ajustes, Suscripción, Actividad) reciben el estilo oscuro con el ámbito `.pogo-dark` en `index.css`. Se eliminan `home.tsx` y `Conciertos.tsx`; `/conciertos` y `/wishlist` redirigen.
+- **Pestaña Lists:** las 4 últimas listas de amigos y las 4 últimas creadas en tu ciudad, con filas como las de conciertos. `Gigslist.createdAt` es opcional; las listas semilla usan una fecha derivada.
+- **Buscador de gigs:** recuerda las últimas 5 búsquedas (localStorage, con "Borrar historial") y muestra "Most searched in {ciudad}". En el mock la popularidad se estima con wishlists, likes y asistencias; el adaptador real necesitará un registro de búsquedas por ciudad (`getPopularSearches`).
+
 ## Pogo: escritorio, hover, VOY marcado, logo y menú (2026-12-03)
 
 Segunda fase del rediseño, ya con los diseños de escritorio (1440 px) del Figma.
