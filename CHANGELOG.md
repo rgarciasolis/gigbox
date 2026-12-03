@@ -1,5 +1,11 @@
 # Changelog
 
+## Activity pasa al final de Profile (2026-12-03)
+
+- Activity deja de ser pestaña: Perfil queda con Profile, Diary, Want to go y Lists (4 pestañas, más aire para cada una).
+- Al final de Profile, bloque **Activity** con las últimas 10 acciones (Fui a, Voy a ir a, Reseñé), con la flecha de "ver todo" en el título como el resto de bloques; abre `/perfil/actividad`. En el perfil de un contacto se ve el bloque sin enlace.
+- El perfil devuelve ahora 10 acciones recientes en lugar de 8.
+
 ## Pestañas sin margen gris lateral (2026-12-03)
 
 - Se quita el margen gris a los lados de la pista: la pestaña activa (negra) llega al borde. Los 16 px son el aire del negro alrededor del texto cuando hay espacio (Home: más de 30 px); si no, el ancho se reparte a partes iguales (Perfil con 5 pestañas deja unos 9 px en "Profile" a 393 px).

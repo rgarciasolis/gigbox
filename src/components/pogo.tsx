@@ -572,3 +572,24 @@ export function SelectField({
     </div>
   )
 }
+
+/** Fila de actividad: "Fui a / Voy a ir a / Reseñé" + cartel, con la fecha a la derecha. */
+export function ActivityRow({ to, verb, title, date }: { to: string; verb: string; title: string; date: string }) {
+  return (
+    <li className="m-0 list-none border-t border-pogo-700 last:border-b">
+      <Link
+        to={to}
+        className="group flex min-h-[56px] items-center justify-between gap-3 px-1 py-2 text-pogo-100 no-underline transition-colors hover:no-underline md:min-h-[64px] md:rounded-lg md:px-3 md:hover:bg-pogo-900"
+      >
+        <span className="flex min-w-0 flex-col gap-1">
+          <span className="text-[12px] leading-3 text-pogo-400">{verb}</span>
+          <span className="truncate text-[16px] leading-6 md:text-[20px]">{title}</span>
+        </span>
+        <span className="flex shrink-0 items-center gap-2">
+          <span className="text-[10px] text-pogo-400 md:text-[12px]">{date}</span>
+          <ChevronRight className="text-pogo-400 transition-colors group-hover:text-pogo-100" />
+        </span>
+      </Link>
+    </li>
+  )
+}

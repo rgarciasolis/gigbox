@@ -34,7 +34,7 @@ export const profileRepository: ProfileRepository = {
       const recentActivity = state.activities
         .filter((a) => a.userId === userId)
         .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
-        .slice(0, 8)
+        .slice(0, 10)
         .map((activity) => ({
           activity,
           user,
