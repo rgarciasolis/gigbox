@@ -1,5 +1,15 @@
 # Changelog
 
+## Agenda de newsletters en el conjunto reales (2026-12-03)
+
+Incorpora el Excel "Agenda conciertos (email).xlsx" de Drive (conciertos extraídos de las newsletters de sellos y grupos).
+
+- **Origen:** `data/source/agenda-email-raw.json`, 246 filas del 30/11/2026 al 28/11/2027, de 148 ciudades y 20 países (solo 15 de España). Importación con `node scripts/import-agenda-email.mjs`.
+- **Resultado:** 244 conciertos nuevos (2 ya estaban en la base), 17 artistas nuevos (12 ya existían) y 215 salas nuevas (8 ya existían). Filas de la misma fecha y sala se unen; los carteles con comas ("Mudhoney, The Damned") se separan.
+- **Salas del extranjero:** llevan su país (el filtro de país ya lo lista) y las coordenadas de su ciudad (`data/source/agenda-cities.json`, aproximadas porque el Excel no trae dirección).
+- **Seed:** el conjunto reales pasa a 11.034 conciertos, 9.369 artistas y 1.023 salas. El conjunto dummy no cambia. Como cambia la secuencia aleatoria, las asistencias, reseñas y listas ficticias de reales se regeneran.
+- **Pendiente:** el Excel guarda enlace de origen por fila; aún no se muestra en la ficha.
+
 ## Pogo fase 3: ficha, contacto, resto de pantallas, listas y buscador (2026-12-03)
 
 - **Perfil en escritorio:** los favoritos pasan a una sola columna a ancho completo, como Recent gigs.

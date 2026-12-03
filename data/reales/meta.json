@@ -4,14 +4,14 @@
  "note": "Fechas relativas a hoy: dayOffset en dias, *MinOffset en minutos respecto a \"ahora\".",
  "counts": {
   "users": 30,
-  "artists": 9352,
-  "venues": 808,
-  "gigs": 10790,
+  "artists": 9369,
+  "venues": 1023,
+  "gigs": 11034,
   "attendances": 500,
-  "gigslists": 70,
-  "tags": 141,
-  "follows": 197,
-  "artistFollows": 198,
-  "notifications": 43
+  "gigslists": 62,
+  "tags": 133,
+  "follows": 193,
+  "artistFollows": 202,
+  "notifications": 60
  }
 }

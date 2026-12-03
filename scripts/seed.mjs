@@ -214,6 +214,10 @@ const SK = DATASET === 'reales' && ['venues', 'artists', 'events'].every((n) => 
 const XL = SK && ['venues', 'artists', 'events'].every((n) => existsSync(join(SRC, `excel-${n}.json`)))
   ? Object.fromEntries(['venues', 'artists', 'events'].map((n) => [n, JSON.parse(readFileSync(join(SRC, `excel-${n}.json`), 'utf8'))]))
   : null
+// Agenda de newsletters de sellos y grupos (`node scripts/import-agenda-email.mjs`): opcional, conciertos de todo el mundo
+const AG = SK && ['venues', 'artists', 'events'].every((n) => existsSync(join(SRC, `agenda-${n}.json`)))
+  ? Object.fromEntries(['venues', 'artists', 'events'].map((n) => [n, JSON.parse(readFileSync(join(SRC, `agenda-${n}.json`), 'utf8'))]))
+  : null
 // Fecha en la que se capturaron los datos reales: los dayOffset se calculan respecto a ella
 const SK_ANCHOR = Date.UTC(2026, 10, 20)
 
@@ -251,7 +255,7 @@ if (SK) {
     artists.push(art)
     skArtistsUnique.push(a)
   }
-  for (const a of XL?.artists ?? []) {
+  for (const a of [...(XL?.artists ?? []), ...(AG?.artists ?? [])]) {
     const id = uuid()
     skArtistId.set(a.id, id)
     artists.push({ id, name: a.name, genre: a.genre })
@@ -292,6 +296,11 @@ if (SK) {
     const id = uuid()
     skVenueId.set(v.id, id)
     venues.push({ id, name: v.name, address: v.address, city: v.city, country: 'España', lat: v.lat, lng: v.lng })
+  }
+  for (const v of AG?.venues ?? []) {
+    const id = uuid()
+    skVenueId.set(v.id, id)
+    venues.push({ id, name: v.name, address: v.address, city: v.city, country: v.country, lat: v.lat, lng: v.lng })
   }
 } else {
   {
@@ -354,11 +363,25 @@ if (SK) {
       createdMinOffset: -(chance(dayOffset < 0 ? 0.15 : 0.6) ? int(10, 60 * 24 * 40) : int(60 * 24 * 40, 60 * 24 * 400)),
     })
   }
+  // Eventos de la agenda de newsletters (futuros, de todo el mundo)
+  for (const e of AG?.events ?? []) {
+    const [y, m, d] = e.date.split('-').map(Number)
+    const dayOffset = Math.round((Date.UTC(y, m - 1, d) - SK_ANCHOR) / 86400000)
+    gigs.push({
+      id: uuid(),
+      artistIds: [...new Set(e.artists.map((id) => skArtistId.get(id)))].slice(0, 10),
+      venueId: skVenueId.get(e.venue),
+      dayOffset,
+      hour: int(20, 22),
+      imageUrl: null,
+      createdMinOffset: -(chance(dayOffset < 0 ? 0.15 : 0.6) ? int(10, 60 * 24 * 40) : int(60 * 24 * 40, 60 * 24 * 400)),
+    })
+  }
   // Sinteticos: historial pasado con artistas y salas reales (Songkick solo trae agenda futura)
   const evCount = new Map()
-  for (const e of [...SK.events, ...(XL?.events ?? [])]) evCount.set(e.venue, (evCount.get(e.venue) ?? 0) + 1)
+  for (const e of [...SK.events, ...(XL?.events ?? []), ...(AG?.events ?? [])]) evCount.set(e.venue, (evCount.get(e.venue) ?? 0) + 1)
   const weightById = new Map()
-  for (const k of [...SK.venues.map((v) => v.sk), ...(XL?.venues ?? []).map((v) => v.id)]) {
+  for (const k of [...SK.venues.map((v) => v.sk), ...(XL?.venues ?? []).map((v) => v.id), ...(AG?.venues ?? []).map((v) => v.id)]) {
     const id = skVenueId.get(k)
     weightById.set(id, (weightById.get(id) ?? 0) + (evCount.get(k) ?? 1))
   }
