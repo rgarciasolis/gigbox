@@ -1,5 +1,12 @@
 # Changelog
 
+## Venues: buscador por país y ciudad (2026-12-03)
+
+- Nueva pantalla `/venues` (destino Venues del menú y de la cabecera): selectores de país y ciudad arriba y, debajo, el listado de salas (nombre, ciudad y país) con enlace a la ficha de sala y "Mostrar más" de 30 en 30.
+- Se precarga la ciudad del usuario y el país de sus salas; se pueden vaciar para ver todas. Cambiar el país vacía la ciudad. La ciudad solo ofrece las del país elegido.
+- La lupa de la cabecera sigue abriendo `/buscar` (usuarios, grupos y salas por nombre); la ficha de sala vuelve a `/venues`.
+- Aviso sobre los datos reales: el Excel de Madrid trae municipios como si fueran salas (por ejemplo "Bilbao"), y salen en el listado. Pendiente de limpiar en la importación.
+
 ## Corrección: Want to go salía vacía y no se veía lo guardado con Voy (2026-12-03)
 
 - **Causa:** al mover la Wishlist a `/perfil/wishlist` (fase 3) las dos rutas quedaron cruzadas: `/perfil/wishlist` redirigía a sí misma y la pantalla colgaba de `/wishlist`. La pestaña Want to go se veía vacía aunque Voy sí se guardaba (en localStorage).

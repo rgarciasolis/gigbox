@@ -4,6 +4,7 @@ import { HomeConcerts, HomeLayout, HomeLists, HomeReviews } from '@/screens/pogo
 import { Page } from '@/components/pogo'
 import { Menu } from '@/screens/pogo/Menu'
 import { Buscar } from '@/screens/pogo/Buscar'
+import { BuscarVenues } from '@/screens/pogo/BuscarVenues'
 import { BuscarGigs } from '@/screens/pogo/BuscarGigs'
 import { Actividad } from '@/screens/perfil/Actividad'
 import { Ficha } from '@/screens/Ficha'
@@ -48,6 +49,7 @@ export function App() {
           <Route path="lists" element={<HomeLists />} />
         </Route>
         <Route path="buscar" element={<Buscar />} />
+        <Route path="venues" element={<BuscarVenues />} />
         <Route path="buscar/gigs" element={<BuscarGigs />} />
         <Route path="perfil" element={<PerfilLayout />}>
           <Route index element={<PerfilResumen />} />

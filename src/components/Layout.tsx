@@ -11,7 +11,7 @@ const DatasetSwitch = lazy(() => import('@/data/mock/DatasetSwitch'))
 export const MENU_ITEMS = [
   { to: '/perfil', label: 'Profile', count: null },
   { to: '/buscar/gigs', label: 'Gigs', count: 'gigs' },
-  { to: '/buscar', label: 'Venues', count: 'venues' },
+  { to: '/venues', label: 'Venues', count: 'venues' },
   { to: '/avisos', label: 'Activity', count: null },
   { to: '/perfil/ajustes', label: 'Settings', count: null },
 ] as const
