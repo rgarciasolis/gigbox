@@ -75,7 +75,7 @@ export const gigslistRepository: GigslistRepository = {
       if (!title) throw new Error('La lista necesita un titulo')
       const list: Gigslist = {
         id: newId(), userId: ME_ID, kind: 'custom', title,
-        description: input.description?.trim() || null, items: [],
+        description: input.description?.trim() || null, items: [], createdAt: nowIso(),
       }
       state.gigslists.push(list)
       persist()

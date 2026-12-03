@@ -15,7 +15,6 @@ export function Listas() {
 
   return (
     <div>
-      <h1>Listas</h1>
       <form
         className="box"
         onSubmit={(e) => {
@@ -47,7 +46,7 @@ export function Listas() {
           {(lists) => (
             <ul className="m-0 list-none p-0">
               {lists.map((l) => (
-                <li key={l.id} className="border-b border-gray-300 py-3">
+                <li key={l.id} className="border-b border-pogo-700 py-3">
                   {editing === l.id ? (
                     <div className="row">
                       <input value={editTitle} onChange={(e) => setEditTitle(e.target.value)} />

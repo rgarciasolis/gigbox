@@ -10,6 +10,7 @@ import {
   ReviewCard,
   UserLink,
 } from '@/components/ui'
+import { Page } from '@/components/pogo'
 import { RATING_STEPS, formatDateTime, formatRating, lineup } from '@/domain/format'
 import type { GigDetail, TicketStatus } from '@/domain/types'
 import {
@@ -31,40 +32,37 @@ export function Ficha() {
   return (
     <Async query={q}>
       {(d) => (
-        <div>
-          <p className="mb-6">
-            <Link to="/conciertos">Volver a Conciertos</Link>
-          </p>
-          <h1>{lineup(d.artists)}</h1>
-          <p>
-            {formatDateTime(d.gig.startsAt)}
-            <br />
-            <Link to={`/salas/${d.venue.id}`}>{d.venue.name}</Link>, {d.venue.address ? `${d.venue.address}, ` : ''}{d.venue.city} (
-            {d.venue.country})
-          </p>
-          <div
-            aria-label="Sin imagen"
-            className="box muted flex items-center justify-center"
-            style={{ height: 120 }}
-          >
-            Sin imagen
-          </div>
-          <p className="mt-3">
-            {d.isPast ? (
-              <>
-                Nota media: <strong>{formatRating(d.avgRating)}</strong> · {d.attendeeCount} asistentes
-              </>
-            ) : (
-              'Concierto futuro'
-            )}
-          </p>
-
+        <Page
+          title={lineup(d.artists)}
+          back={{ to: '/buscar/gigs', label: 'Gigs' }}
+          meta={
+            <>
+              <div>{formatDateTime(d.gig.startsAt)}</div>
+              <div>
+                <Link to={`/salas/${d.venue.id}`} className="font-semibold underline">
+                  {d.venue.name}
+                </Link>
+                , {d.venue.address ? `${d.venue.address}, ` : ''}
+                {d.venue.city} ({d.venue.country})
+              </div>
+              <div className="text-pogo-500">
+                {d.isPast ? (
+                  <>
+                    Nota media <b className="font-semibold text-pogo-900">{formatRating(d.avgRating)}</b> · {d.attendeeCount} asistentes
+                  </>
+                ) : (
+                  'Concierto futuro'
+                )}
+              </div>
+            </>
+          }
+        >
           <h2>Cartel</h2>
           <ul className="m-0 list-none p-0">
             {d.artists.map((a) => (
-              <li key={a.id} className="row border-b border-gray-300 py-2">
-                <span className="grow">
-                  {a.name} {a.genre && <span className="muted">· {a.genre}</span>}
+              <li key={a.id} className="flex items-center justify-between gap-4 border-b border-pogo-700 py-3 first:border-t">
+                <span className="text-[20px] leading-6 text-pogo-100">
+                  {a.name} {a.genre && <span className="text-[14px] text-pogo-400">· {a.genre}</span>}
                 </span>
                 <FollowArtistButton artistId={a.id} />
               </li>
@@ -72,9 +70,9 @@ export function Ficha() {
           </ul>
 
           <h2>Tus acciones</h2>
-          <div className="row">
-            <LikeButton gig={d} />
+          <div className="flex flex-wrap items-center gap-2">
             <GoingButton gig={d} />
+            <LikeButton gig={d} />
           </div>
           {d.isPast ? <PastActions d={d} /> : <FutureActions d={d} />}
           <ListsPicker d={d} />
@@ -83,7 +81,7 @@ export function Ficha() {
           {d.contacts.length === 0 ? (
             <Empty>Ninguno de tus contactos {d.isPast ? 'fue' : 'lo tiene en su Wishlist'}.</Empty>
           ) : (
-            <ul>
+            <ul className="m-0 flex list-none flex-col gap-2 p-0 text-[16px]">
               {d.contacts.map((c) => (
                 <li key={c.user.id}>
                   <UserLink user={c.user} />
@@ -96,13 +94,13 @@ export function Ficha() {
           {d.reviews.length === 0 ? (
             <Empty>Todavía no hay reseñas.</Empty>
           ) : (
-            <ul className="m-0 list-none p-0">
+            <ul className="m-0 flex list-none flex-col gap-8 p-0">
               {d.reviews.map((r) => (
                 <ReviewCard key={r.attendance.id} r={r} hideGig />
               ))}
             </ul>
           )}
-        </div>
+        </Page>
       )}
     </Async>
   )
@@ -112,7 +110,7 @@ function FutureActions({ d }: { d: GigDetail }) {
   const setStatus = useSetTicketStatus()
   if (!d.inMyWishlist) return <p className="muted">Pulsa Voy a ir para guardarlo en tu Wishlist.</p>
   return (
-    <div className="mt-2">
+    <div className="mt-4">
       <label htmlFor="ticket">Estado de entrada</label>
       <select
         id="ticket"
@@ -133,7 +131,7 @@ function PastActions({ d }: { d: GigDetail }) {
   const unmark = useUnmarkAttended()
   const att = d.myAttendance
   return (
-    <div className="mt-3">
+    <div className="mt-4">
       {att ? (
         <>
           <p>
@@ -267,7 +265,7 @@ function ListsPicker({ d }: { d: GigDetail }) {
   const remove = useRemoveFromList()
   const [listId, setListId] = useState('')
   return (
-    <div className="mt-3">
+    <div className="mt-4">
       <label htmlFor="list">Añadir a una lista</label>
       <Async query={lists} isEmpty={(l) => l.length === 0} empty={<>No tienes listas. <Link to="/perfil/listas">Crear una lista</Link></>}>
         {(all) => {

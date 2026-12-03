@@ -110,12 +110,3 @@ export function Layout() {
     </div>
   )
 }
-
-/** Marco de las pantallas que aun no tienen diseno Pogo: columna centrada con margenes. */
-export function Legacy() {
-  return (
-    <div className="mx-auto w-full max-w-[1120px] px-4 pt-6 pb-16">
-      <Outlet />
-    </div>
-  )
-}

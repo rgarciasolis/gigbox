@@ -67,6 +67,8 @@ export interface Gigslist {
   title: string
   description: string | null
   items: GigslistItem[]
+  /** Alta de la lista (las de los datos de ejemplo la derivan de su primer concierto). */
+  createdAt?: string
 }
 
 export interface Tag {
@@ -291,6 +293,20 @@ export interface FriendsGig {
   addedAt: ISODate
 }
 
+/** Lista con su autora o autor, para los bloques de la pestana Lists. */
+export interface ListSummary {
+  list: Gigslist
+  owner: User
+  /** Fecha de alta (la de la lista o, si no la tiene, la de su primer concierto). */
+  createdAt: string
+}
+
+/** Busqueda frecuente en una ciudad: artista y numero de busquedas. */
+export interface PopularSearch {
+  artist: Artist
+  searches: number
+}
+
 export interface HomeFeed {
   city: string
   /** El usuario sigue a alguien (si no, los bloques de contactos salen vacios con un aviso). */
@@ -299,6 +315,10 @@ export interface HomeFeed {
   friendsGigs: FriendsGig[]
   moreFriendsGigs: boolean
   latestInCity: GigSummary[]
+  /** Ultimas HOME_BLOCK_SIZE listas creadas por los contactos. */
+  friendsLists: ListSummary[]
+  /** Ultimas HOME_BLOCK_SIZE listas creadas en la ciudad del usuario (de cualquiera menos suyas). */
+  cityLists: ListSummary[]
   friendsReviews: ReviewView[]
   moreFriendsReviews: boolean
   popularReviews: ReviewView[]

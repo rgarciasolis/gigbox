@@ -10,7 +10,6 @@ export function Historico() {
   const tags = useTags()
   return (
     <div>
-      <h1>Histórico</h1>
       <label htmlFor="tag">Filtrar por tag</label>
       <select
         id="tag"
@@ -33,7 +32,7 @@ export function Historico() {
               'Ningún concierto tiene este tag.'
             ) : (
               <>
-                Todavía no has marcado ningún concierto. <Link to="/conciertos?scope=past">Buscar conciertos pasados</Link>
+                Todavía no has marcado ningún concierto. <Link to="/buscar/gigs">Buscar conciertos pasados</Link>
               </>
             )
           }

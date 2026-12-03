@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
+import { Page } from '@/components/pogo'
 import { Async, GoingButton, Loading, MutationError, Tabs } from '@/components/ui'
 import { formatDate, lineup, relativeTime } from '@/domain/format'
 import type { NotificationTab, NotificationView } from '@/domain/types'
@@ -14,8 +15,7 @@ export function Avisos() {
   const tab: NotificationTab = picked ?? (flag.enabled ? 'artists' : 'interactions')
 
   return (
-    <div>
-      <h1>Avisos</h1>
+    <Page title="Activity">
       <Tabs
         value={tab}
         onChange={setPicked}
@@ -24,10 +24,10 @@ export function Avisos() {
           { value: 'interactions', label: 'Interacciones' },
         ]}
       />
-      <div className="mt-3">
+      <div className="mt-8">
         {tab === 'artists' && !flag.enabled ? <Locked /> : <Inbox key={tab} tab={tab} />}
       </div>
-    </div>
+    </Page>
   )
 }
 
@@ -114,7 +114,7 @@ function Item({ v }: { v: NotificationView }) {
   if (!d) return null
   const n = v.notification
   return (
-    <li className="border-b border-gray-300 py-3">
+    <li className="border-b border-pogo-700 py-3">
       <Link
         to={d.to}
         className={n.read ? '' : 'font-bold'}

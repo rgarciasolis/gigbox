@@ -36,7 +36,7 @@ export function Tags() {
           {(tags) => (
             <ul className="m-0 list-none p-0">
               {tags.map((t) => (
-                <li key={t.id} className="row border-b border-gray-300 py-2">
+                <li key={t.id} className="row border-b border-pogo-700 py-2">
                   {editing === t.id ? (
                     <>
                       <input value={editName} onChange={(e) => setEditName(e.target.value)} />

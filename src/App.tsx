@@ -1,11 +1,11 @@
-import { Link, Route, Routes } from 'react-router-dom'
-import { Layout, Legacy } from '@/components/Layout'
+import { Link, Navigate, Route, Routes } from 'react-router-dom'
+import { Layout } from '@/components/Layout'
 import { HomeConcerts, HomeLayout, HomeLists, HomeReviews } from '@/screens/pogo/Home'
+import { Page } from '@/components/pogo'
 import { Menu } from '@/screens/pogo/Menu'
 import { Buscar } from '@/screens/pogo/Buscar'
 import { BuscarGigs } from '@/screens/pogo/BuscarGigs'
 import { Actividad } from '@/screens/perfil/Actividad'
-import { Conciertos } from '@/screens/Conciertos'
 import { Ficha } from '@/screens/Ficha'
 import { Sala } from '@/screens/Sala'
 import { Wishlist } from '@/screens/Wishlist'
@@ -29,10 +29,9 @@ import { BuscarPersonas } from '@/screens/BuscarPersonas'
 
 function NotFound() {
   return (
-    <div>
-      <h1>Página no encontrada</h1>
+    <Page title="Página no encontrada" back={{ to: '/', label: 'Home' }}>
       <Link to="/">Volver al Home</Link>
-    </div>
+    </Page>
   )
 }
 
@@ -53,7 +52,7 @@ export function App() {
         <Route path="perfil" element={<PerfilLayout />}>
           <Route index element={<PerfilResumen />} />
           <Route path="historico" element={<Historico />} />
-          <Route path="wishlist" element={<Wishlist />} />
+          <Route path="wishlist" element={<Navigate to="/perfil/wishlist" replace />} />
           <Route path="actividad" element={<Actividad />} />
           <Route path="listas" element={<Listas />} />
           <Route path="resenas" element={<Resenas />} />
@@ -65,9 +64,9 @@ export function App() {
           <Route path="ajustes" element={<Ajustes />} />
           <Route path="ajustes/suscripcion" element={<Suscripcion />} />
         </Route>
-        {/* Pantallas todavia sin diseno Pogo: mismo contenido, dentro del marco nuevo */}
-        <Route element={<Legacy />}>
-          <Route path="conciertos" element={<Conciertos />} />
+        {/* Resto de pantallas: marco Pogo (zona clara + panel oscuro) con el componente Page */}
+        <Route>
+          <Route path="conciertos" element={<Navigate to="/buscar/gigs" replace />} />
           <Route path="conciertos/:id" element={<Ficha />} />
           <Route path="salas/:id" element={<Sala />} />
           <Route path="wishlist" element={<Wishlist />} />

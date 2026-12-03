@@ -14,7 +14,7 @@ export function Artistas() {
         {(list) => (
           <ul className="m-0 list-none p-0">
             {list.map((a) => (
-              <li key={a.id} className="row border-b border-gray-300 py-3">
+              <li key={a.id} className="row border-b border-pogo-700 py-3">
                 <div className="grow">
                   <div className="font-bold">{a.name}</div>
                   <div className="muted">{a.genre}</div>

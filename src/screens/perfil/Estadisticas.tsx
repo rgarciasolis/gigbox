@@ -43,7 +43,7 @@ function Table({ head, rows }: { head: string[]; rows: string[][] }) {
       <thead>
         <tr>
           {head.map((h) => (
-            <th key={h} className="border-b border-black py-1">
+            <th key={h} className="border-b border-pogo-700 py-1">
               {h}
             </th>
           ))}
@@ -53,7 +53,7 @@ function Table({ head, rows }: { head: string[]; rows: string[][] }) {
         {rows.map((r, i) => (
           <tr key={i}>
             {r.map((c, j) => (
-              <td key={j} className="border-b border-gray-300 py-1">
+              <td key={j} className="border-b border-pogo-700 py-1">
                 {c}
               </td>
             ))}
