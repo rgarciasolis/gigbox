@@ -177,49 +177,32 @@ export interface TabItem {
 
 /**
  * Pestanas del Figma: pista gris (zinc-200, 40 px, radio 8) y pieza activa negra (zinc-950).
- * `wide` (Home): la pieza mide 121 px y los textos se reparten con 29 px de margen.
- * `tight` (Perfil): la pieza es el texto mas 16 px a cada lado.
+ * Movil: 16 px de margen lateral y el resto se reparte a partes iguales entre las pestanas
+ * (la activa incluida); la pieza activa ocupa su parte. Escritorio: sin margen, mismo reparto. Si un texto no cabe en su parte, esa columna crece lo justo.
+ * `variant` se conserva por compatibilidad: Home y Perfil usan ahora el mismo reparto.
  */
-export function PogoTabs({ items, variant }: { items: TabItem[]; variant: 'wide' | 'tight' }) {
-  const wide = variant === 'wide'
+export function PogoTabs({ items }: { items: TabItem[]; variant?: 'wide' | 'tight' }) {
   return (
     <nav
       aria-label="Secciones"
-      className={`relative flex h-10 items-center justify-between rounded-lg bg-pogo-200 md:grid md:h-[43px] md:auto-cols-fr md:grid-flow-col md:px-0 ${wide ? 'px-[29px]' : 'px-4'}`}
+      style={{ gridTemplateColumns: `repeat(${items.length}, minmax(max-content, 1fr))` }}
+      className="grid h-10 items-stretch rounded-lg bg-pogo-200 px-4 md:h-[43px] md:px-0"
     >
-      {items.map((t, i) => {
-        const first = i === 0
-        const last = i === items.length - 1
-        const pill = wide
-          ? first
-            ? 'left-[-29px] w-[121px]'
-            : last
-              ? 'right-[-29px] w-[121px]'
-              : 'left-1/2 w-[121px] -translate-x-1/2'
-          : '-inset-x-4'
-        return (
-          <NavLink
-            key={t.to}
-            to={t.to}
-            end={t.end}
-            replace
-            className={({ isActive }) =>
-              `relative isolate flex h-full items-center text-[12px] leading-3 font-semibold uppercase no-underline hover:no-underline md:justify-center md:rounded-lg md:text-[14px] md:leading-[14px] md:tracking-[0.3px] ${
-                isActive ? 'text-pogo-200' : 'text-pogo-900 md:transition-colors md:hover:bg-pogo-300'
-              }`
-            }
-          >
-            {({ isActive }) => (
-              <>
-                {isActive && (
-                  <span aria-hidden className={`absolute inset-y-0 -z-10 rounded-lg bg-pogo-950 md:!inset-0 md:!w-auto md:!translate-x-0 ${pill}`} />
-                )}
-                {t.label}
-              </>
-            )}
-          </NavLink>
-        )
-      })}
+      {items.map((t) => (
+        <NavLink
+          key={t.to}
+          to={t.to}
+          end={t.end}
+          replace
+          className={({ isActive }) =>
+            `relative isolate flex h-full items-center justify-center rounded-lg px-1 text-[12px] whitespace-nowrap md:px-2 leading-3 font-semibold uppercase no-underline hover:no-underline md:text-[14px] md:leading-[14px] md:tracking-[0.3px] ${
+              isActive ? 'bg-pogo-950 text-pogo-200' : 'text-pogo-900 md:transition-colors md:hover:bg-pogo-300'
+            }`
+          }
+        >
+          {t.label}
+        </NavLink>
+      ))}
     </nav>
   )
 }

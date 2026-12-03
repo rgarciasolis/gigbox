@@ -1,5 +1,10 @@
 # Changelog
 
+## Pestañas de Home y Perfil: reparto del espacio (2026-12-03)
+
+- Margen lateral de 16 px en la pista y el resto repartido a partes iguales entre las pestañas, la activa incluida (antes la pieza activa y los textos quedaban mal repartidos). Home y Perfil usan el mismo reparto.
+- Si un texto no cabe en su parte ("Want to go" en Perfil con 5 pestañas), esa columna crece lo justo en lugar de partir el texto. Comprobado a 360, 393 y 1440 px.
+
 ## Agenda de newsletters en el conjunto reales (2026-12-03)
 
 Incorpora el Excel "Agenda conciertos (email).xlsx" de Drive (conciertos extraídos de las newsletters de sellos y grupos).
