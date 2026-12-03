@@ -70,12 +70,14 @@ export function Ficha() {
           </ul>
 
           <h2>Tus acciones</h2>
-          <div className="flex flex-wrap items-center gap-2">
-            <GoingButton gig={d} />
-            <LikeButton gig={d} />
+          <div className="flex flex-col md:flex-row md:flex-wrap md:items-end md:gap-4">
+            <div className="flex flex-wrap items-center gap-2 md:gap-4">
+              <GoingButton gig={d} />
+              <LikeButton gig={d} />
+            </div>
+            {d.isPast ? <PastActions d={d} /> : <FutureActions d={d} />}
+            <ListsPicker d={d} />
           </div>
-          {d.isPast ? <PastActions d={d} /> : <FutureActions d={d} />}
-          <ListsPicker d={d} />
 
           <h2>{d.isPast ? 'Amigos que fueron' : 'Amigos que van'}</h2>
           {d.contacts.length === 0 ? (
@@ -94,7 +96,7 @@ export function Ficha() {
           {d.reviews.length === 0 ? (
             <Empty>Todavía no hay reseñas.</Empty>
           ) : (
-            <ul className="m-0 flex list-none flex-col gap-8 p-0">
+            <ul className="m-0 flex list-none flex-col gap-10 p-0 md:gap-8">
               {d.reviews.map((r) => (
                 <ReviewCard key={r.attendance.id} r={r} hideGig />
               ))}
@@ -110,7 +112,7 @@ function FutureActions({ d }: { d: GigDetail }) {
   const setStatus = useSetTicketStatus()
   if (!d.inMyWishlist) return <p className="muted">Pulsa Voy a ir para guardarlo en tu Wishlist.</p>
   return (
-    <div className="mt-4">
+    <div className="mt-4 md:mt-0">
       <label htmlFor="ticket">Estado de entrada</label>
       <select
         id="ticket"
@@ -131,7 +133,7 @@ function PastActions({ d }: { d: GigDetail }) {
   const unmark = useUnmarkAttended()
   const att = d.myAttendance
   return (
-    <div className="mt-4">
+    <div className={`mt-4 md:mt-0 ${att ? 'md:basis-full' : ''}`}>
       {att ? (
         <>
           <p>
@@ -265,7 +267,7 @@ function ListsPicker({ d }: { d: GigDetail }) {
   const remove = useRemoveFromList()
   const [listId, setListId] = useState('')
   return (
-    <div className="mt-4">
+    <div className="mt-4 md:mt-0">
       <label htmlFor="list">Añadir a una lista</label>
       <Async query={lists} isEmpty={(l) => l.length === 0} empty={<>No tienes listas. <Link to="/perfil/listas">Crear una lista</Link></>}>
         {(all) => {

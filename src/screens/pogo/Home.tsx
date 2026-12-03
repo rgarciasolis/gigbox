@@ -137,7 +137,7 @@ export function HomeReviews() {
         ) : f.friendsReviews.length === 0 ? (
           <EmptyNote>Tus contactos no han escrito reseñas recientemente.</EmptyNote>
         ) : (
-          <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-12">
+          <ul className="m-0 flex list-none flex-col gap-10 p-0 md:gap-12">
             {f.friendsReviews.map((r) => (
               <ReviewItem key={r.attendance.id} r={r} />
             ))}
@@ -149,7 +149,7 @@ export function HomeReviews() {
         {f.popularReviews.length === 0 ? (
           <EmptyNote>Aún no hay reseñas.</EmptyNote>
         ) : (
-          <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-12">
+          <ul className="m-0 flex list-none flex-col gap-10 p-0 md:gap-12">
             {f.popularReviews.map((r) => (
               <ReviewItem key={r.attendance.id} r={r} />
             ))}

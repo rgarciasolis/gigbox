@@ -10,20 +10,27 @@ export function Historico() {
   const tags = useTags()
   return (
     <div>
-      <label htmlFor="tag">Filtrar por tag</label>
-      <select
-        id="tag"
-        value={tagId ?? ''}
-        onChange={(e) => setParams(e.target.value ? { tag: e.target.value } : {})}
-      >
-        <option value="">Todos</option>
-        {tags.data?.map((t) => (
-          <option key={t.id} value={t.id}>
-            {t.name}
-          </option>
-        ))}
-      </select>
-      <div className="mt-3">
+      <div role="group" aria-label="Filtrar por tag" className="flex flex-wrap gap-2">
+        {[{ id: '', name: 'Todos' }, ...(tags.data ?? [])].map((t) => {
+          const on = (tagId ?? '') === t.id
+          return (
+            <button
+              key={t.id || 'all'}
+              type="button"
+              aria-pressed={on}
+              onClick={() => setParams(t.id ? { tag: t.id } : {})}
+              className={`!rounded-full !border !px-4 !py-2 !text-[12px] !leading-3 ${
+                on
+                  ? '!border-pogo-100 !bg-pogo-100 !text-pogo-900'
+                  : '!border-pogo-700 !bg-transparent !text-pogo-100 hover:!bg-pogo-900'
+              }`}
+            >
+              {t.name}
+            </button>
+          )
+        })}
+      </div>
+      <div className="mt-6">
         <Async
           query={q}
           isEmpty={(d) => d.length === 0}

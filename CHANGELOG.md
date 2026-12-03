@@ -1,5 +1,13 @@
 # Changelog
 
+## Correcciones de escritorio y móvil (2026-12-03)
+
+- Resultados de búsqueda de conciertos: una sola columna a ancho completo en escritorio.
+- Ficha de concierto, "Tus acciones": en escritorio, Voy, Like, estado de entrada y "Añadir a una lista" van en una línea con 16 px entre ellos (la reseña propia sigue debajo a ancho completo).
+- Móvil: 40 px entre reseñas (Home, actividad de amigos y ficha). Escritorio sin cambios.
+- Ajustes: formularios sin caja; las secciones se separan con filete.
+- Diario: el filtro por tag pasa de select a chips (Todos + un chip por tag).
+
 ## Home › Reviews: más aire en el filete (2026-12-03)
 
 - El filete entre "Latest reviews added by your friends" y "Popular reviews" pasa de 24 a 32 px por arriba y por abajo en móvil, como en el Figma. Los filetes de Gigs se quedan en 24 px (así los pide el Figma). Escritorio sin cambios.

@@ -614,6 +614,14 @@ td {
   background: var(--zinc-900);
 }
 
+/* Ajustes: formularios sin caja; las secciones se separan con filete */
+.pogo-dark .settings-flat .box {
+  max-width: 640px;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
 .pogo-dark .box button {
   background: var(--zinc-700);
 }
