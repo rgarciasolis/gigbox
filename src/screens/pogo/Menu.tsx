@@ -18,7 +18,7 @@ export function Menu() {
     venues: facets.data ? compact(facets.data.venues.length) : null,
   }
   const title =
-    'font-[family-name:var(--font-display)] text-[48px] leading-[48px] font-black tracking-[1px] text-pogo-200 capitalize no-underline hover:no-underline'
+    'font-[family-name:var(--font-menu)] text-[48px] leading-[48px] font-black tracking-[1px] text-pogo-200 capitalize no-underline hover:no-underline'
   return (
     <div className="relative flex min-h-dvh flex-col items-center bg-pogo-950 text-pogo-200">
       <div className="relative flex h-[96px] w-full max-w-[393px] items-start justify-center pt-[52px]">

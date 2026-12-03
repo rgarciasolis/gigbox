@@ -1,5 +1,16 @@
 # Changelog
 
+## Pogo: escritorio, hover, VOY marcado, logo y menú (2026-12-03)
+
+Segunda fase del rediseño, ya con los diseños de escritorio (1440 px) del Figma.
+
+- **Logo:** el logotipo trazado del artboard Home móvil, como SVG en línea (`Logo` en `Layout.tsx`), en el color del texto; también en el menú.
+- **Menú móvil:** titulares con ES Klarheit Plakat (`--font-menu`). En el Figma es una versión TRIAL: hasta que se añada el archivo con licencia en `public/fonts/ES-Klarheit-Plakat.woff2` se ve la del sistema en negrita.
+- **VOY marcado:** móvil, casilla lima antes de la flecha; escritorio, casilla y "Voy a ir" siempre visibles (pulsar lo quita). El botón VOY pasa a lima sólido con radio 8; ya guardado, queda con borde lima.
+- **Hover de escritorio** (Desktop 01_Home): la fila se pinta zinc-900 con radio 8 y aparece VOY; se aplica a conciertos, reseñas, favoritos, recientes, listas, cabeceras de sección y pestañas. Los hovers de pestañas, cabecera y enlaces no están en el Figma: son una extrapolación.
+- **Escritorio:** columna de 808 px, cabecera de 96 px con lupa, avatar y usuario, y Gigs, Venues, Activity y Settings. Home con título de 48 px sobre las pestañas (a ancho completo), filas de 71 px con fecha de 80 px, secciones apiladas en una columna y reseñas con corazón y recuento. Perfil con avatar de 80 px y favoritos a dos columnas.
+- **Texto:** el título de la Home pasa de "Counter" a "{ciudad} Gigs", como en el Figma.
+
 ## Rediseño Pogo: Home, perfil, menú y buscadores (2026-12-03)
 
 Primera fase del rediseño del Figma "Pogo" (pantallas móviles de 393 px, con una versión de escritorio recreada sin diseño). Marca nueva: **Pogo**.

@@ -38,7 +38,21 @@
   --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --lh-2xl: 24px;
+  --font-menu: 'ES Klarheit Plakat', -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   font-family: var(--font-sans);
+}
+
+/* ES Klarheit Plakat (titulos del menu movil). En el Figma es una version TRIAL: la licencia y el archivo
+   los aporta Rodrigo en public/fonts/ES-Klarheit-Plakat.woff2. Mientras no exista, el menu usa la del sistema en negrita. */
+@font-face {
+  font-family: 'ES Klarheit Plakat';
+  src:
+    local('ES Klarheit Plakat'),
+    local('ESKlarheitPlakat-Poster'),
+    url('/fonts/ES-Klarheit-Plakat.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
 }
 
 /* Las reglas por elemento van en la capa base para que las utilidades de Tailwind las puedan sobrescribir. */
