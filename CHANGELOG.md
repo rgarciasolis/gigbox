@@ -1,5 +1,9 @@
 # Changelog
 
+## Pestañas sin margen gris lateral (2026-12-03)
+
+- Se quita el margen gris a los lados de la pista: la pestaña activa (negra) llega al borde. Los 16 px son el aire del negro alrededor del texto cuando hay espacio (Home: más de 30 px); si no, el ancho se reparte a partes iguales (Perfil con 5 pestañas deja unos 9 px en "Profile" a 393 px).
+
 ## Pestañas de Home y Perfil: reparto del espacio (2026-12-03)
 
 - Margen lateral de 16 px en la pista y el resto repartido a partes iguales entre las pestañas, la activa incluida (antes la pieza activa y los textos quedaban mal repartidos). Home y Perfil usan el mismo reparto.

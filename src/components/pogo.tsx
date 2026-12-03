@@ -177,8 +177,8 @@ export interface TabItem {
 
 /**
  * Pestanas del Figma: pista gris (zinc-200, 40 px, radio 8) y pieza activa negra (zinc-950).
- * Movil: 16 px de margen lateral y el resto se reparte a partes iguales entre las pestanas
- * (la activa incluida); la pieza activa ocupa su parte. Escritorio: sin margen, mismo reparto. Si un texto no cabe en su parte, esa columna crece lo justo.
+ * Sin margen gris en los lados: el ancho se reparte a partes iguales entre las pestanas (la activa incluida)
+ * y la pieza negra ocupa su parte, que deja mas de 16 px a cada lado del texto cuando hay espacio. Si un texto no cabe en su parte, esa columna crece lo justo.
  * `variant` se conserva por compatibilidad: Home y Perfil usan ahora el mismo reparto.
  */
 export function PogoTabs({ items }: { items: TabItem[]; variant?: 'wide' | 'tight' }) {
@@ -186,7 +186,7 @@ export function PogoTabs({ items }: { items: TabItem[]; variant?: 'wide' | 'tigh
     <nav
       aria-label="Secciones"
       style={{ gridTemplateColumns: `repeat(${items.length}, minmax(max-content, 1fr))` }}
-      className="grid h-10 items-stretch rounded-lg bg-pogo-200 px-4 md:h-[43px] md:px-0"
+      className="grid h-10 items-stretch rounded-lg bg-pogo-200 md:h-[43px]"
     >
       {items.map((t) => (
         <NavLink
