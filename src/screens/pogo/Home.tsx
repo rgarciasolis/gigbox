@@ -144,7 +144,7 @@ export function HomeReviews() {
           </ul>
         )}
       </Section>
-      <PanelRule />
+      <PanelRule roomy />
       <Section title="Popular reviews" to="/actividad/resenas">
         {f.popularReviews.length === 0 ? (
           <EmptyNote>Aún no hay reseñas.</EmptyNote>

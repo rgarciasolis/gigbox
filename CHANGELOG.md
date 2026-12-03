@@ -1,5 +1,9 @@
 # Changelog
 
+## Home › Reviews: más aire en el filete (2026-12-03)
+
+- El filete entre "Latest reviews added by your friends" y "Popular reviews" pasa de 24 a 32 px por arriba y por abajo en móvil, como en el Figma. Los filetes de Gigs se quedan en 24 px (así los pide el Figma). Escritorio sin cambios.
+
 ## Barra de vuelta en las pantallas sin pestañas (2026-12-03)
 
 - Nuevo `BackBar`: **Back** vuelve a la pantalla de la que se viene (Home, un perfil, una búsqueda...) y, cuando hay sección padre, un acceso a ella a la derecha (Gigs en la ficha de concierto, Venues en la sala, Lists en una lista, Reviews o Home en las actividades de amigos).
