@@ -7,14 +7,11 @@ import { BellIcon, Dot, MenuIcon, SearchIcon } from '@/components/pogo'
 // Selector de datos (reales/dummy) del adaptador mock; se carga aparte y solo existe en modo mock.
 const DatasetSwitch = lazy(() => import('@/data/mock/DatasetSwitch'))
 
-/** Destinos del menu (pantalla Menu del Figma). En escritorio van en la cabecera. */
+/** Destinos del menu (pantalla Menu del Figma). En escritorio van en la cabecera; perfil, Activity y Settings tienen su propio acceso. */
 export const MENU_ITEMS = [
-  { to: '/perfil', label: 'Profile', count: null },
   { to: '/buscar/gigs', label: 'Gigs', count: 'gigs' },
   { to: '/venues', label: 'Venues', count: 'venues' },
   { to: '/community', label: 'Community', count: null },
-  { to: '/avisos', label: 'Activity', count: null },
-  { to: '/perfil/ajustes', label: 'Settings', count: null },
 ] as const
 
 /** Destinos de la cabecera de escritorio: Activity (campana) y Settings (perfil) tienen su propio icono. */
@@ -62,7 +59,7 @@ export function Layout() {
             <NavLink
               to="/avisos"
               aria-label={hasUnread ? 'Activity, something new' : 'Activity'}
-              className="relative hidden text-pogo-900 transition-opacity hover:opacity-60 md:block"
+              className="relative text-pogo-900 transition-opacity hover:opacity-60"
             >
               <BellIcon />
               {hasUnread && <Dot className="absolute top-0 right-0" />}
@@ -95,13 +92,8 @@ export function Layout() {
                 </NavLink>
               ))}
             </div>
-            <Link
-              to="/menu"
-              aria-label={hasUnread ? 'Menu, something new' : 'Menu'}
-              className="relative text-pogo-900 md:hidden"
-            >
+            <Link to="/menu" aria-label="Menu" className="text-pogo-900 md:hidden">
               <MenuIcon />
-              {hasUnread && <Dot className="absolute top-0 right-0" />}
             </Link>
           </nav>
         </div>
