@@ -1,5 +1,9 @@
 # Changelog
 
+## Tipografía de la fila de concierto en escritorio (2026-12-04)
+
+- Mes 14/14, día 24/24, año 14/12; artista 24/24, sala y ciudad 16/16, quién lo añadió 14/12 (tamaño/alto de línea). El móvil no cambia.
+
 ## Fila de concierto, reseñas, detalle y buscador en escritorio (2026-12-04)
 
 - Fila de concierto con las medidas del Figma "Latest gigs": 16 px de padding, 24 px entre la línea y el texto, 8 entre líneas y entre filas, hover con radio 12. Título 24, sala 18 y amigos 16. Marcado muestra "Wishlist" con casilla lima; al pasar el ratón aparece "Add to wishlist" (píldora lima). Aplica a Home, Buscar, Perfil, Wishlist, Sala, Listas e Histórico (solo escritorio).
