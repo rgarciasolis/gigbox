@@ -1,5 +1,9 @@
 # Changelog
 
+## Entrada de los bloques en la Home (2026-12-04)
+
+- Conciertos, reseñas y listas de la Home aparecen con un fundido y 4 px de desplazamiento, en cascada (360 ms, 40 ms entre filas, 200 ms como máximo). Los títulos no se animan. Se desactiva con "reducir movimiento".
+
 ## Following y Followers (2026-12-04)
 
 - Las filas de personas usan el padding de 16 px, radio y separación de las filas de concierto; el botón sigue visible con la fila en hover.

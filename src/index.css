@@ -78,6 +78,26 @@
   opacity: 0;
 }
 
+/* Entrada de los bloques de una vista: fundido y 4 px hacia arriba, en cascada. Solo anima opacidad y
+   desplazamiento (no recalcula el layout) y `backwards` no deja estilos puestos al terminar. */
+@keyframes row-in {
+  from {
+    opacity: 0;
+    translate: 0 4px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .enter-rows > * {
+    animation: row-in 360ms ease-out backwards;
+  }
+  .enter-rows > :nth-child(2) { animation-delay: 40ms; }
+  .enter-rows > :nth-child(3) { animation-delay: 80ms; }
+  .enter-rows > :nth-child(4) { animation-delay: 120ms; }
+  .enter-rows > :nth-child(5) { animation-delay: 160ms; }
+  .enter-rows > :nth-child(n + 6) { animation-delay: 200ms; }
+}
+
 /* Las reglas por elemento van en la capa base para que las utilidades de Tailwind las puedan sobrescribir. */
 @layer base {
 body {
