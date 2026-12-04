@@ -79,7 +79,7 @@ function whoAdded(users: { displayName: string }[]) {
   return (
     <>
       {names}
-      {rest > 0 ? ` y ${rest} más lo añadieron` : shown.length > 1 ? ' lo añadieron' : ' lo añadió'}
+      {rest > 0 ? ` and ${rest} more added it` : shown.length > 1 ? ' added it' : ' added it'}
     </>
   )
 }
@@ -95,10 +95,10 @@ export function HomeConcerts() {
       <Section title="Latest gigs added by your friends" to="/actividad/wishlists">
         {!f.hasContacts ? (
           <EmptyNote>
-            Todavía no sigues a nadie. <Link to="/buscar">Buscar personas</Link>
+            You're not following anyone yet. <Link to="/buscar">Find people</Link>
           </EmptyNote>
         ) : f.friendsGigs.length === 0 ? (
-          <EmptyNote>Tus contactos no han añadido conciertos recientemente.</EmptyNote>
+          <EmptyNote>Your friends haven't added any gigs lately.</EmptyNote>
         ) : (
           <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
             {f.friendsGigs.map((g) => (
@@ -111,7 +111,7 @@ export function HomeConcerts() {
       <div className="md:pt-0">
         <Section title="Latest gigs in your city" to={`/buscar/gigs?city=${encodeURIComponent(f.city)}`}>
           {f.latestInCity.length === 0 ? (
-            <EmptyNote>No hay conciertos nuevos en tu ciudad.</EmptyNote>
+            <EmptyNote>No new gigs in your city.</EmptyNote>
           ) : (
             <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
               {f.latestInCity.map((g) => (
@@ -132,10 +132,10 @@ export function HomeReviews() {
       <Section title="Latest reviews added by your friends" to="/actividad/resenas">
         {!f.hasContacts ? (
           <EmptyNote>
-            Todavía no sigues a nadie. <Link to="/buscar">Buscar personas</Link>
+            You're not following anyone yet. <Link to="/buscar">Find people</Link>
           </EmptyNote>
         ) : f.friendsReviews.length === 0 ? (
-          <EmptyNote>Tus contactos no han escrito reseñas recientemente.</EmptyNote>
+          <EmptyNote>Your friends haven't written any reviews lately.</EmptyNote>
         ) : (
           <ul className="m-0 flex list-none flex-col gap-10 p-0 md:gap-2">
             {f.friendsReviews.map((r) => (
@@ -147,7 +147,7 @@ export function HomeReviews() {
       <PanelRule roomy />
       <Section title="Popular reviews" to="/actividad/resenas">
         {f.popularReviews.length === 0 ? (
-          <EmptyNote>Aún no hay reseñas.</EmptyNote>
+          <EmptyNote>No reviews yet.</EmptyNote>
         ) : (
           <ul className="m-0 flex list-none flex-col gap-10 p-0 md:gap-2">
             {f.popularReviews.map((r) => (
@@ -167,10 +167,10 @@ export function HomeLists() {
       <Section title="Latest lists by your friends" arrow={false} gap="gap-0">
         {!f.hasContacts ? (
           <EmptyNote>
-            Todavía no sigues a nadie. <Link to="/buscar">Buscar personas</Link>
+            You're not following anyone yet. <Link to="/buscar">Find people</Link>
           </EmptyNote>
         ) : f.friendsLists.length === 0 ? (
-          <EmptyNote>Tus contactos no han creado listas recientemente.</EmptyNote>
+          <EmptyNote>Your friends haven't made any lists lately.</EmptyNote>
         ) : (
           <ul className="m-0 list-none p-0">
             {f.friendsLists.map((l) => (
@@ -182,7 +182,7 @@ export function HomeLists() {
       <PanelRule />
       <Section title="Latest lists in your city" arrow={false} gap="gap-0">
         {f.cityLists.length === 0 ? (
-          <EmptyNote>No hay listas nuevas en tu ciudad.</EmptyNote>
+          <EmptyNote>No new lists in your city.</EmptyNote>
         ) : (
           <ul className="m-0 list-none p-0">
             {f.cityLists.map((l) => (

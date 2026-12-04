@@ -180,24 +180,24 @@ export function BuscarGigs() {
   if (dateFrom)
     chips.push({
       key: 'from',
-      label: `Desde ${showDate(dateFrom)}`,
+      label: `From ${showDate(dateFrom)}`,
       clear: () => (setFrom(''), set({ from: '' })),
     })
   if (dateTo)
     chips.push({
       key: 'to',
-      label: `Hasta ${showDate(dateTo)}`,
+      label: `To ${showDate(dateTo)}`,
       clear: () => (setTo(''), set({ to: '' })),
     })
   const chipsEl = (
-    <ul aria-label="Filtros aplicados" className="m-0 mt-4 mb-6 flex list-none flex-wrap gap-2 p-0">
+    <ul aria-label="Applied filters" className="m-0 mt-4 mb-6 flex list-none flex-wrap gap-2 p-0">
       {chips.map((c) => (
         <li key={c.key} className="m-0 list-none">
           <span className="inline-flex h-8 items-center gap-2 rounded-full border border-pogo-700 pr-2 pl-[14px] text-[14px] leading-4 text-pogo-100">
             {c.label}
             <button
               type="button"
-              aria-label={`Quitar ${c.label}`}
+              aria-label={`Remove ${c.label}`}
               onClick={() => {
                 c.clear()
               }}
@@ -296,7 +296,7 @@ export function BuscarGigs() {
             type="submit"
             className="h-[59px] !rounded-lg !border-0 !bg-pogo-900 !px-8 !text-[16px] !leading-4 !font-semibold !text-pogo-100 uppercase hover:!bg-lime hover:!text-pogo-900 md:col-span-2 md:justify-self-start"
           >
-            Buscar
+            Search
           </button>
         </form>
       </Light>
@@ -307,7 +307,7 @@ export function BuscarGigs() {
             isEmpty={(d) => d.length === 0}
             empty={
               <>
-                <EmptyNote>Ningún concierto coincide con los filtros.</EmptyNote>
+                <EmptyNote>No gigs match those filters.</EmptyNote>
                 {chipsEl}
               </>
             }
@@ -329,7 +329,7 @@ export function BuscarGigs() {
                     onClick={() => setVisible(visible + PAGE)}
                     className="mt-8 !rounded-none !border !border-pogo-700 !bg-transparent !px-4 !py-2 text-[14px] text-pogo-100"
                   >
-                    Mostrar más
+                    Show more
                   </button>
                 )}
               </>
@@ -340,7 +340,7 @@ export function BuscarGigs() {
         <DarkPanel>
           <Section title={`Your last ${RECENT_MAX} searches`} arrow={false} gap="gap-0">
             {recent.length === 0 ? (
-              <EmptyNote>Todavía no has buscado nada.</EmptyNote>
+              <EmptyNote>You haven't searched for anything yet.</EmptyNote>
             ) : (
               <>
                 <ul className="m-0 list-none p-0">
@@ -358,7 +358,7 @@ export function BuscarGigs() {
                   onClick={() => setRecent(clearRecent())}
                   className="mt-4 self-start !border-0 !bg-transparent !p-0 !text-[12px] !leading-3 !font-semibold !normal-case !text-pogo-400 underline hover:!bg-transparent hover:!text-pogo-100"
                 >
-                  Borrar historial
+                  Clear history
                 </button>
               </>
             )}
@@ -370,7 +370,7 @@ export function BuscarGigs() {
             gap="gap-0"
           >
             {!popular.data || popular.data.length === 0 ? (
-              <EmptyNote>Aún no hay búsquedas destacadas en tu ciudad.</EmptyNote>
+              <EmptyNote>No popular searches in your city yet.</EmptyNote>
             ) : (
               <ol className="m-0 list-none p-0">
                 {popular.data.map((p, i) => (
@@ -388,7 +388,7 @@ export function BuscarGigs() {
                         <span className="truncate">{p.artist.name}</span>
                       </span>
                       <span className="flex shrink-0 items-center gap-2 text-[12px] leading-3 text-pogo-400">
-                        {p.searches} búsquedas
+                        {p.searches} searches
                         <ChevronRight className="group-hover:text-pogo-100" />
                       </span>
                     </button>

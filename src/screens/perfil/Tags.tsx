@@ -15,7 +15,7 @@ export function Tags() {
   return (
     <div>
       <h1>Tags</h1>
-      <p className="muted">Etiquetas propias para organizar tu histórico.</p>
+      <p className="muted">Your own labels to organize your history.</p>
       <form
         className="row"
         onSubmit={(e) => {
@@ -24,15 +24,15 @@ export function Tags() {
           create.mutate(name.trim(), { onSuccess: () => setName('') })
         }}
       >
-        <input aria-label="Nuevo tag" value={name} onChange={(e) => setName(e.target.value)} placeholder="Nuevo tag" />
+        <input aria-label="New tag" value={name} onChange={(e) => setName(e.target.value)} placeholder="New tag" />
         <button  disabled={!name.trim() || create.isPending}>
-          Crear
+          Create
         </button>
       </form>
       <MutationError error={create.error} />
 
       <div className="mt-3">
-        <Async query={q} isEmpty={(d) => d.length === 0} empty="Todavía no tienes tags.">
+        <Async query={q} isEmpty={(d) => d.length === 0} empty="You don't have any tags yet.">
           {(tags) => (
             <ul className="m-0 list-none p-0">
               {tags.map((t) => (
@@ -47,9 +47,9 @@ export function Tags() {
                           rename.mutate({ id: t.id, name: editName.trim() }, { onSuccess: () => setEditing(null) })
                         }
                       >
-                        Guardar
+                        Save
                       </button>
-                      <button onClick={() => setEditing(null)}>Cancelar</button>
+                      <button onClick={() => setEditing(null)}>Cancel</button>
                     </>
                   ) : (
                     <>
@@ -62,10 +62,10 @@ export function Tags() {
                           setEditName(t.name)
                         }}
                       >
-                        Renombrar
+                        Rename
                       </button>
                       <button disabled={remove.isPending} onClick={() => remove.mutate(t.id)}>
-                        Eliminar
+                        Delete
                       </button>
                     </>
                   )}

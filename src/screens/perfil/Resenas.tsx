@@ -9,13 +9,13 @@ export function Resenas() {
   const del = useDeleteReview()
   return (
     <div>
-      <h1>Reseñas</h1>
+      <h1>Reviews</h1>
       <Tabs
         value={scope}
         onChange={setScope}
         options={[
-          { value: 'mine', label: 'Mis reseñas' },
-          { value: 'friends', label: 'De mis contactos' },
+          { value: 'mine', label: 'My reviews' },
+          { value: 'friends', label: 'From my friends' },
         ]}
       />
       <div className="mt-3">
@@ -24,8 +24,8 @@ export function Resenas() {
           isEmpty={(d) => d.length === 0}
           empty={
             scope === 'mine'
-              ? 'Todavía no has escrito reseñas. Puedes hacerlo desde la ficha de un concierto al que fuiste.'
-              : 'Tus contactos no han escrito reseñas.'
+              ? 'You haven’t written any reviews yet. You can do it from the page of a gig you went to.'
+              : 'Your friends haven’t written any reviews.'
           }
         >
           {(list) => (
@@ -37,9 +37,9 @@ export function Resenas() {
                   footer={
                     scope === 'mine' && (
                       <>
-                        <Link to={`/conciertos/${r.gig.gig.id}`}>Editar</Link>{' '}
+                        <Link to={`/conciertos/${r.gig.gig.id}`}>Edit</Link>{' '}
                         <button className="link" disabled={del.isPending} onClick={() => del.mutate(r.gig.gig.id)}>
-                          Eliminar
+                          Delete
                         </button>
                       </>
                     )

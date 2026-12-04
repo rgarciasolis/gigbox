@@ -60,12 +60,38 @@ export const ArrowBar = () => (
 )
 
 /** Casilla lima de "Voy a ir" (Figma: caja de 16 px con trazo de 1 px dentro del icono de 24). */
-export const CheckBoxIcon = ({ className }: { className?: string }) => (
+export const CheckBoxIcon = ({ className, checked = true }: { className?: string; checked?: boolean }) => (
   <svg {...base} strokeWidth={1} className={className}>
     <rect x="4" y="4" width="16" height="16" rx="2" />
-    <path d="m9 12 2 2 4-4" />
+    {checked && <path d="m9 12 2 2 4-4" />}
   </svg>
 )
+
+/** Check "Got a ticket" de un concierto de la Wishlist: casilla lima marcada o vacia, mismo estilo que "Wishlist". */
+export function TicketCheck({
+  on,
+  disabled,
+  onChange,
+}: {
+  on: boolean
+  disabled?: boolean
+  onChange: (on: boolean) => void
+}) {
+  return (
+    <button
+      type="button"
+      aria-pressed={on}
+      disabled={disabled}
+      onClick={() => onChange(!on)}
+      className={`flex items-center gap-1 !border-0 !bg-transparent !p-0 !text-[14px] !leading-3 !font-semibold !normal-case ${
+        on ? '!text-pogo-100' : '!text-pogo-400'
+      }`}
+    >
+      <CheckBoxIcon className="text-lime" checked={on} />
+      Got a ticket
+    </button>
+  )
+}
 
 /** Corazon de los "me gusta" de las resenas. */
 export const HeartIcon = ({ filled }: { filled?: boolean }) => (
@@ -223,7 +249,7 @@ export interface TabItem {
 export function PogoTabs({ items }: { items: TabItem[]; variant?: 'wide' | 'tight' }) {
   return (
     <nav
-      aria-label="Secciones"
+      aria-label="Sections"
       style={{
         gridTemplateColumns: `repeat(${items.length}, minmax(max-content, 1fr))`,
       }}
@@ -315,7 +341,7 @@ export const ROW_HOVER =
 export const CONCERT_ROW =
   'group md:rounded-xl md:p-4 md:transition-colors md:hover:bg-pogo-900 md:focus-within:bg-pogo-900'
 
-const MONTHS = ['ENE', 'FEB', 'MAR', 'ABR', 'MAY', 'JUN', 'JUL', 'AGO', 'SEP', 'OCT', 'NOV', 'DIC']
+const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC']
 
 /** "Elena Ruiz" -> "Elena R." */
 export function shortName(user: Pick<User, 'displayName'>) {
@@ -331,7 +357,7 @@ function DateColumn({ iso }: { iso: string }) {
     <>
       <div
         className="flex h-[54px] shrink-0 flex-col items-center justify-between text-center whitespace-nowrap md:h-[71px] md:w-[68px]"
-        aria-label={d.toLocaleDateString('es-ES')}
+        aria-label={d.toLocaleDateString('en-GB')}
       >
         <span className="text-[12px] leading-3 text-pogo-400 md:text-[14px] md:leading-[14px]">
           {MONTHS[d.getMonth()]}
@@ -434,7 +460,7 @@ export function VoyButton({
         on ? '!border !border-solid !border-lime !bg-transparent !text-lime' : '!border-0 !bg-lime !text-pogo-900'
       }`}
     >
-      Voy
+      Going
     </button>
   )
 }
@@ -519,7 +545,7 @@ export function ReviewItem({ r, footer, hideGig }: { r: ReviewView; footer?: Rea
     <button
       type="button"
       aria-pressed={r.likedByMe}
-      aria-label={r.likedByMe ? 'Quitar me gusta' : 'Me gusta'}
+      aria-label={r.likedByMe ? 'Unlike' : 'Like'}
       disabled={like.isPending}
       onClick={() => like.mutate({ attendanceId: r.attendance.id, liked: !r.likedByMe })}
       className={`items-center gap-2 !border-0 !bg-transparent !p-0 !text-[12px] !leading-3 !font-semibold !normal-case !text-pogo-100 ${cls}`}
@@ -601,7 +627,7 @@ export function ListRow({ to, title, count, by }: { to: string; title: string; c
         </span>
         <span className="flex items-center gap-2">
           <span className="text-[10px] text-pogo-400 md:text-[12px]">
-            {count} {count === 1 ? 'concierto' : 'conciertos'}
+            {count} {count === 1 ? 'gig' : 'gigs'}
           </span>
           <ChevronRight className="text-pogo-400 transition-colors group-hover:text-pogo-100" />
         </span>

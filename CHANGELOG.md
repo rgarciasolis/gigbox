@@ -1,5 +1,11 @@
 # Changelog
 
+## Interfaz en inglés y check de entrada (2026-12-04)
+
+- Toda la interfaz pasa a inglés, con tono corto y directo: Fui → Went, Quitar → Remove, Voy → Going, Seguir → Follow, Buscar → Search, avisos, ajustes, estadísticas, calendario, mensajes vacíos y de error, textos de accesibilidad y panel de desarrollo. Los contenidos (nombres, reseñas, tags, listas) siguen como están.
+- Fechas en formato inglés (JAN, "Fri, 8 Jan 2027"), tiempos relativos ("3 d ago") y notas con punto decimal (4.5).
+- El selector "Tengo entrada / No tengo entrada" pasa a un check "Got a ticket" con el mismo estilo que el de Wishlist, en la Wishlist y en la ficha del concierto.
+
 ## Wishlist sin redundancias y botón Buscar (2026-12-04)
 
 - En "Próximos" de la Wishlist desaparecen el texto "En tu Wishlist" y el botón "Quitar": cada concierto muestra el check "Wishlist" del listado de la Home, que al pulsarlo lo quita.

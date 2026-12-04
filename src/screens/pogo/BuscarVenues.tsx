@@ -77,7 +77,7 @@ export function BuscarVenues() {
         </form>
       </Light>
       <DarkPanel>
-        <Async query={facets} isEmpty={() => list.length === 0} empty={<EmptyNote>Ninguna sala coincide con el país y la ciudad.</EmptyNote>}>
+        <Async query={facets} isEmpty={() => list.length === 0} empty={<EmptyNote>No venues match that country and city.</EmptyNote>}>
           {() => (
             <>
               <p className="m-0 mb-4 text-[12px] leading-3 font-semibold tracking-[0.1px] text-pogo-400 uppercase">
@@ -108,7 +108,7 @@ export function BuscarVenues() {
                   onClick={() => setVisible(visible + PAGE)}
                   className="mt-8 !rounded-none !border !border-pogo-700 !bg-transparent !px-4 !py-2 text-[14px] text-pogo-100"
                 >
-                  Mostrar más
+                  Show more
                 </button>
               )}
             </>

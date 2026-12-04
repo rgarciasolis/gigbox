@@ -24,12 +24,12 @@ import {
 
 // ---------------------------------------------------------------- Estados de carga
 
-export function Loading({ label = 'Cargando...' }: { label?: string }) {
+export function Loading({ label = 'Loading...' }: { label?: string }) {
   return <p className="muted">{label}</p>
 }
 
 export function ErrorBox({ error, onRetry }: { error: unknown; onRetry?: () => void }) {
-  const msg = error instanceof Error ? error.message : 'Ha ocurrido un error.'
+  const msg = error instanceof Error ? error.message : 'Something went wrong.'
   return (
     <div className="box" role="alert">
       <p>Error: {msg}</p>
@@ -56,7 +56,7 @@ export function Async<T>({
 }) {
   if (query.isPending) return <Loading />
   if (query.isError) return <ErrorBox error={query.error} onRetry={() => query.refetch()} />
-  if (isEmpty?.(query.data)) return <Empty>{empty ?? 'No hay nada que mostrar.'}</Empty>
+  if (isEmpty?.(query.data)) return <Empty>{empty ?? 'Nothing to show yet.'}</Empty>
   return <>{children(query.data)}</>
 }
 
@@ -64,7 +64,7 @@ export function MutationError({ error }: { error: unknown }) {
   if (!error) return null
   return (
     <p role="alert">
-      Error: {error instanceof Error ? error.message : 'No se pudo completar la accion.'}
+      Error: {error instanceof Error ? error.message : 'That didn’t work. Try again.'}
     </p>
   )
 }
@@ -129,7 +129,7 @@ export function LikeButton({ gig }: { gig: GigSummary }) {
     <button
       type="button"
       aria-pressed={gig.likedByMe}
-      aria-label={gig.likedByMe ? 'Quitar like' : 'Like'}
+      aria-label={gig.likedByMe ? 'Unlike' : 'Like'}
       className="grid !h-[43px] !w-[43px] place-items-center !rounded-lg !border-0 !bg-transparent !p-0 text-lime hover:!bg-pogo-900 hover:!text-lime"
       disabled={like.isPending}
       onClick={() => like.mutate({ gigId: gig.gig.id, liked: !gig.likedByMe })}
@@ -151,11 +151,11 @@ export function FollowButton({ userId, isFollowing }: { userId: string; isFollow
   const busy = follow.isPending || unfollow.isPending
   return isFollowing ? (
     <button disabled={busy} onClick={() => unfollow.mutate(userId)}>
-      Dejar de seguir
+      Unfollow
     </button>
   ) : (
     <button disabled={busy} onClick={() => follow.mutate(userId)}>
-      Seguir
+      Follow
     </button>
   )
 }
@@ -168,11 +168,11 @@ export function FollowArtistButton({ artistId }: { artistId: string }) {
   const busy = follow.isPending || unfollow.isPending
   return ids.data.includes(artistId) ? (
     <button disabled={busy} onClick={() => unfollow.mutate(artistId)}>
-      Dejar de seguir
+      Unfollow
     </button>
   ) : (
     <button disabled={busy} onClick={() => follow.mutate(artistId)}>
-      Seguir
+      Follow
     </button>
   )
 }
@@ -202,9 +202,9 @@ export function GigRow({
   hideWishlistStatus?: boolean
 }) {
   const status = [
-    s.isPast ? `Nota media ${formatRating(s.avgRating)} · ${s.attendeeCount} asistentes` : null,
-    s.attendedByMe ? 'Fui' : null,
-    s.inMyWishlist && !hideWishlistStatus ? 'En tu Wishlist' : null,
+    s.isPast ? `Avg rating ${formatRating(s.avgRating)} · ${s.attendeeCount} ${s.attendeeCount === 1 ? 'person' : 'people'} went` : null,
+    s.attendedByMe ? 'Went' : null,
+    s.inMyWishlist && !hideWishlistStatus ? 'In your wishlist' : null,
     s.likedByMe ? 'Like' : null,
   ].filter(Boolean)
   const line = [note, status.length > 0 ? status.join(' · ') : null].filter(Boolean)
@@ -259,7 +259,7 @@ export function UserRow({ s }: { s: UserSummary }) {
         <div className="min-w-0">
           <div className="truncate text-[20px] leading-6 text-pogo-100">{s.user.displayName}</div>
           <div className="truncate text-[12px] leading-4 text-pogo-400">
-            @{s.user.username} · {s.user.city} · {s.concertsTotal} conciertos
+            @{s.user.username} · {s.user.city} · {s.concertsTotal} gigs
           </div>
         </div>
       </Link>

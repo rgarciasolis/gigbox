@@ -23,18 +23,18 @@ export function Sala() {
             </div>
           }
         >
-          <h2>Próximos conciertos</h2>
+          <h2>Upcoming gigs</h2>
           <Tabs
             value={view}
             onChange={setView}
             options={[
-              { value: 'list', label: 'Lista' },
-              { value: 'calendar', label: 'Calendario' },
+              { value: 'list', label: 'List' },
+              { value: 'calendar', label: 'Calendar' },
             ]}
           />
           <div className="mt-6">
             {upcoming.length === 0 ? (
-              <Empty>No hay conciertos próximos en esta sala.</Empty>
+              <Empty>No upcoming gigs at this venue.</Empty>
             ) : view === 'list' ? (
               <GigList>
                 {upcoming.map((s) => (
@@ -53,9 +53,9 @@ export function Sala() {
             )}
           </div>
 
-          <h2>Últimos conciertos</h2>
+          <h2>Latest gigs</h2>
           {past.length === 0 ? (
-            <Empty>Todavía no hay conciertos pasados en esta sala.</Empty>
+            <Empty>No past gigs at this venue yet.</Empty>
           ) : (
             <GigList>
               {past.map((s) => (

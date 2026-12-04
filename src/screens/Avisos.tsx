@@ -20,8 +20,8 @@ export function Avisos() {
         value={tab}
         onChange={setPicked}
         options={[
-          { value: 'artists', label: 'Artistas (Plus)' },
-          { value: 'interactions', label: 'Interacciones' },
+          { value: 'artists', label: 'Artists (Plus)' },
+          { value: 'interactions', label: 'Interactions' },
         ]}
       />
       <div className="mt-8">
@@ -35,11 +35,11 @@ function Locked() {
   return (
     <div className="box">
       <p>
-        Te avisamos cuando un artista que sigues anuncia un concierto cerca de ti. Es una función de Plus.
+        We'll tell you when an artist you follow announces a gig near you. It's a Plus feature.
       </p>
       <p>
-        <Link to="/perfil/ajustes/suscripcion">Ver suscripción</Link> ·{' '}
-        <Link to="/perfil/artistas">Artistas que sigues</Link>
+        <Link to="/perfil/ajustes/suscripcion">See subscription</Link> ·{' '}
+        <Link to="/perfil/artistas">Artists you follow</Link>
       </p>
     </div>
   )
@@ -53,7 +53,7 @@ function Inbox({ tab }: { tab: NotificationTab }) {
     <>
       <div className="row mb-2 text-[14px]">
         <button disabled={!hasUnread || markAll.isPending} onClick={() => markAll.mutate(tab)}>
-          Marcar todo como leído
+          Mark all as read
         </button>
       </div>
       <MutationError error={markAll.error} />
@@ -62,8 +62,8 @@ function Inbox({ tab }: { tab: NotificationTab }) {
         isEmpty={(d) => d.length === 0}
         empty={
           tab === 'artists'
-            ? 'No hay avisos de artistas dentro de tu radio. Sigue artistas desde la ficha de un concierto o amplía el radio en Perfil > Ajustes.'
-            : 'Todavía no tienes interacciones.'
+            ? 'No artist alerts inside your radius. Follow artists from a gig page or widen the radius in Profile > Settings.'
+            : 'No interactions yet.'
         }
       >
         {(list) => (
@@ -86,7 +86,7 @@ function describe(v: NotificationView): { text: ReactNode; to: string } | null {
       return {
         text: (
           <>
-            {artist.name} ha anunciado un concierto en {gig.venue.name}, {gig.venue.city} ·{' '}
+            {artist.name} announced a gig at {gig.venue.name}, {gig.venue.city} ·{' '}
             {formatDate(gig.gig.startsAt)}
           </>
         ),
@@ -97,14 +97,14 @@ function describe(v: NotificationView): { text: ReactNode; to: string } | null {
       return {
         text: (
           <>
-            {actor.displayName} ha dado like a tu reseña de {lineup(gig.artists)}
+            {actor.displayName} liked your review of {lineup(gig.artists)}
           </>
         ),
         to: `/conciertos/${gig.gig.id}`,
       }
     case 'new_follower':
       if (!actor) return null
-      return { text: <>{actor.displayName} te ha empezado a seguir</>, to: `/u/${actor.id}` }
+      return { text: <>{actor.displayName} started following you</>, to: `/u/${actor.id}` }
   }
 }
 
@@ -124,7 +124,7 @@ function Item({ v }: { v: NotificationView }) {
             if (!n.read) markRead.mutate(n.id)
           }}
         >
-          {!n.read && <span aria-label="Sin leer">● </span>}
+          {!n.read && <span aria-label="Unread">● </span>}
           {d.text}
         </Link>
         <div className="muted text-[14px] leading-5">{relativeTime(n.createdAt)}</div>

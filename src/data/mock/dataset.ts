@@ -6,8 +6,8 @@
 export type DatasetName = 'reales' | 'dummy'
 
 export const DATASETS: { value: DatasetName; label: string; hint: string }[] = [
-  { value: 'reales', label: 'Reales', hint: 'Conciertos, salas y artistas reales (Songkick y Excel)' },
-  { value: 'dummy', label: 'Dummy', hint: 'Datos inventados, un conjunto pequeño' },
+  { value: 'reales', label: 'Real', hint: 'Real gigs, venues and artists (Songkick and Excel)' },
+  { value: 'dummy', label: 'Dummy', hint: 'Made-up data, a small set' },
 ]
 
 const KEY = 'concis.dataset'

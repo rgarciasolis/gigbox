@@ -19,29 +19,29 @@ export function Ajustes() {
   const sub = useSubscription()
   return (
     <div className="settings-flat">
-      <h1>Ajustes</h1>
+      <h1>Settings</h1>
 
-      <h2>Editar perfil</h2>
+      <h2>Edit profile</h2>
       <Async query={me}>{(u) => <ProfileForm user={u} />}</Async>
 
       <PanelRule />
 
-      <h2>Avisos</h2>
+      <h2>Alerts</h2>
       <RadiusSetting />
 
       <PanelRule />
 
-      <h2>Suscripción</h2>
+      <h2>Subscription</h2>
       <p>
-        Plan actual: <strong>{sub.data ? (sub.data.plus ? 'Plus' : 'Gratuito') : '...'}</strong>.{' '}
-        <Link to="/perfil/ajustes/suscripcion">Gestionar suscripción</Link>
+        Current plan: <strong>{sub.data ? (sub.data.plus ? 'Plus' : 'Free') : '...'}</strong>.{' '}
+        <Link to="/perfil/ajustes/suscripcion">Manage subscription</Link>
       </p>
 
       {DATA_ADAPTER === 'mock' && (
         <>
           <PanelRule />
-          <h2>Herramientas de desarrollo</h2>
-          <Suspense fallback={<p className="muted">Cargando...</p>}>
+          <h2>Developer tools</h2>
+          <Suspense fallback={<p className="muted">Loading...</p>}>
             <MockDevPanel />
           </Suspense>
         </>
@@ -57,7 +57,7 @@ function RadiusSetting() {
     <Async query={q}>
       {(s) => (
         <div className="box">
-          <label htmlFor="radius">Radio de los avisos de artistas</label>
+          <label htmlFor="radius">Artist alert radius</label>
           <select
             id="radius"
             value={s.radiusKm}
@@ -71,7 +71,7 @@ function RadiusSetting() {
             ))}
           </select>
           <p className="muted">
-            Solo se te avisa de conciertos de artistas que sigues dentro de este radio desde tu ciudad.
+            You only get alerts for gigs by artists you follow inside this radius from your city.
           </p>
           <MutationError error={set.error} />
         </div>
@@ -95,16 +95,16 @@ function ProfileForm({ user }: { user: User }) {
         update.mutate({ displayName: displayName.trim(), bio, city: city.trim() }, { onSuccess: () => setSaved(true) })
       }}
     >
-      <label htmlFor="name">Nombre</label>
+      <label htmlFor="name">Name</label>
       <input id="name" value={displayName} onChange={(e) => setDisplayName(e.target.value)} />
-      <label htmlFor="city">Ciudad</label>
+      <label htmlFor="city">City</label>
       <input id="city" value={city} onChange={(e) => setCity(e.target.value)} />
       <label htmlFor="bio">Bio</label>
       <textarea id="bio" value={bio} onChange={(e) => setBio(e.target.value)} />
       <button className="mt-2" disabled={!displayName.trim() || !city.trim() || update.isPending}>
-        Guardar
+        Save
       </button>
-      {saved && <span role="status"> Guardado.</span>}
+      {saved && <span role="status"> Saved.</span>}
       <MutationError error={update.error} />
     </form>
   )
