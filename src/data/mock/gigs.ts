@@ -87,6 +87,10 @@ export const gigRepository: GigRepository = {
       cities: [...new Set(venues.map((v) => v.city))].sort((a, b) => a.localeCompare(b, 'es')),
       genres: [...new Set(artists.map((a) => a.genre).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es')),
       venues: [...venues].sort((a, b) => a.name.localeCompare(b.name, 'es')),
+      venueGigCounts: gigs.reduce<Record<string, number>>((acc, g) => {
+        acc[g.venueId] = (acc[g.venueId] ?? 0) + 1
+        return acc
+      }, {}),
     })),
 
   getPopularSearches: (city) =>

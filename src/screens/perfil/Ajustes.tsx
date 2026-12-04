@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { PanelRule } from '@/components/pogo'
 import { Async, MutationError } from '@/components/ui'
 import { DATA_ADAPTER } from '@/data'
-import { NOTIFICATION_RADIUS_OPTIONS, type User } from '@/domain/types'
+import { NOTIFICATION_RADIUS_OPTIONS, RADIUS_NO_LIMIT, type User } from '@/domain/types'
 import {
   useCurrentUser,
   useNotificationSettings,
@@ -57,21 +57,32 @@ function RadiusSetting() {
     <Async query={q}>
       {(s) => (
         <div className="box">
-          <label htmlFor="radius">Artist alert radius</label>
-          <select
-            id="radius"
-            value={s.radiusKm}
-            disabled={set.isPending}
-            onChange={(e) => set.mutate(Number(e.target.value))}
-          >
-            {NOTIFICATION_RADIUS_OPTIONS.map((r) => (
-              <option key={r} value={r}>
-                {r} km
-              </option>
-            ))}
-          </select>
+          <h3 id="radius-label" className="m-0 mb-3 text-[12px] leading-3 font-semibold tracking-[0.1px] text-pogo-400 uppercase">
+            Artist alert radius
+          </h3>
+          <div role="group" aria-labelledby="radius-label" className="mb-3 flex flex-wrap gap-2">
+            {NOTIFICATION_RADIUS_OPTIONS.map((r) => {
+              const on = s.radiusKm === r
+              return (
+                <button
+                  key={r}
+                  type="button"
+                  aria-pressed={on}
+                  disabled={set.isPending}
+                  onClick={() => set.mutate(r)}
+                  className={`!rounded-full !border !px-4 !py-2 !text-[12px] !leading-3 ${
+                    on
+                      ? '!border-pogo-100 !bg-pogo-100 !text-pogo-900'
+                      : '!border-pogo-700 !bg-transparent !text-pogo-100 hover:!bg-pogo-900'
+                  }`}
+                >
+                  {r === RADIUS_NO_LIMIT ? 'No limit' : `${r} km`}
+                </button>
+              )
+            })}
+          </div>
           <p className="muted">
-            You only get alerts for gigs by artists you follow inside this radius from your city.
+            You only get alerts for gigs by artists you follow inside this radius from your city. No limit means anywhere.
           </p>
           <MutationError error={set.error} />
         </div>

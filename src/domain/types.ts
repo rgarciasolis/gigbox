@@ -249,7 +249,9 @@ export interface NotificationSettings {
 }
 
 /** Radios disponibles para los avisos de artistas (km) y valor por defecto. */
-export const NOTIFICATION_RADIUS_OPTIONS = [25, 50, 100, 200, 500] as const
+/** 0 = sin limite de distancia. */
+export const RADIUS_NO_LIMIT = 0
+export const NOTIFICATION_RADIUS_OPTIONS = [25, 50, 100, 200, 500, RADIUS_NO_LIMIT] as const
 export const DEFAULT_NOTIFICATION_RADIUS_KM = 50
 
 // ---------------------------------------------------------------------------
@@ -275,6 +277,8 @@ export interface GigFacets {
   cities: string[]
   genres: string[]
   venues: Venue[]
+  /** Conciertos de cada sala (id de sala -> numero). */
+  venueGigCounts: Record<ID, number>
   /** Total de conciertos del catalogo (para el contador del menu). */
   gigCount: number
 }

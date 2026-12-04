@@ -4,6 +4,7 @@
 import type { NotificationRepository } from '@/domain/repositories'
 import {
   NOTIFICATION_RADIUS_OPTIONS,
+  RADIUS_NO_LIMIT,
   type ID,
   type Notification,
   type NotificationTab,
@@ -27,7 +28,7 @@ function visible(n: Notification): boolean {
   const venue = venueById.get(gig.venueId)
   if (!venue) return false
   const o = cityOrigin(me().city)
-  return distanceKm(o.lat, o.lng, venue.lat, venue.lng) <= state.radiusKm
+  return state.radiusKm === RADIUS_NO_LIMIT || distanceKm(o.lat, o.lng, venue.lat, venue.lng) <= state.radiusKm
 }
 
 const mine = (tab: NotificationTab) =>
@@ -88,7 +89,7 @@ export function generateTestNotification(): ID | null {
   const o = cityOrigin(me().city)
   const inRadius = (g: (typeof gigs)[number]) => {
     const v = venueById.get(g.venueId)!
-    return distanceKm(o.lat, o.lng, v.lat, v.lng) <= state.radiusKm
+    return state.radiusKm === RADIUS_NO_LIMIT || distanceKm(o.lat, o.lng, v.lat, v.lng) <= state.radiusKm
   }
   const pool = (cands: typeof future) => {
     const near = cands.filter(inRadius)
