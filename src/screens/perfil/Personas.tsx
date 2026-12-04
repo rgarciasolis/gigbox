@@ -22,9 +22,9 @@ export function Siguiendo() {
   const me = useCurrentUser()
   return (
     <div>
-      <h1>Siguiendo</h1>
+      <h1>Following</h1>
       <p>
-        <Link to="/personas">Buscar personas</Link>
+        <Link to="/personas">Find people</Link>
       </p>
       <Async query={me}>
         {(u) => <SiguiendoList id={u.id} />}
@@ -35,14 +35,14 @@ export function Siguiendo() {
 
 function SiguiendoList({ id }: { id: string }) {
   const q = useFollowing(id)
-  return <List query={q} empty="No sigues a nadie todavía." />
+  return <List query={q} empty="You're not following anyone yet." />
 }
 
 export function Seguidores() {
   const me = useCurrentUser()
   return (
     <div>
-      <h1>Le siguen</h1>
+      <h1>Followers</h1>
       <Async query={me}>
         {(u) => <SeguidoresList id={u.id} />}
       </Async>
@@ -52,5 +52,5 @@ export function Seguidores() {
 
 function SeguidoresList({ id }: { id: string }) {
   const q = useFollowers(id)
-  return <List query={q} empty="Nadie te sigue todavía." />
+  return <List query={q} empty="Nobody follows you yet." />
 }

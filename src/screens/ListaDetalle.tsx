@@ -29,7 +29,7 @@ export function ListaDetalle() {
             }
           >
             {entries.length === 0 ? (
-              <EmptyNote>Esta lista está vacía. Añade conciertos desde su ficha.</EmptyNote>
+              <EmptyNote>This list is empty. Add gigs from their page.</EmptyNote>
             ) : (
               <GigList>
                 {entries.map((e) => (
@@ -42,7 +42,7 @@ export function ListaDetalle() {
                           disabled={remove.isPending}
                           onClick={() => remove.mutate({ listId: list.id, gigId: e.gig.gig.id })}
                         >
-                          Quitar de la lista
+                          Remove from list
                         </button>
                       )
                     }

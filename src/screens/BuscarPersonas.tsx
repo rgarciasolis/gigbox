@@ -10,13 +10,13 @@ export function BuscarPersonas() {
   return (
     <Page title="People">
       <TextField
-        aria-label="Nombre o usuario"
+        aria-label="Name or username"
         value={text}
-        placeholder="Nombre o usuario"
+        placeholder="Name or username"
         onChange={(e) => setText(e.target.value)}
       />
       <div className="mt-8">
-        <Async query={q} isEmpty={(d) => d.length === 0} empty="No se ha encontrado a nadie.">
+        <Async query={q} isEmpty={(d) => d.length === 0} empty="Nobody found.">
           {(list) => (
             <GigList>
               {list.map((s) => (

@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { MonthCalendar } from '@/components/MonthCalendar'
 import { Async, Empty, GigList, GigRow, MutationError, Tabs } from '@/components/ui'
-import { VoyButton } from '@/components/pogo'
+import { TicketCheck, VoyButton } from '@/components/pogo'
 import { lineup } from '@/domain/format'
 import type { TicketStatus } from '@/domain/types'
 import {
@@ -22,14 +22,14 @@ export function Wishlist() {
   return (
     <div>
       <p className="muted m-0 mb-8">
-        Tus próximos conciertos. <Link to="/buscar/gigs">Buscar conciertos</Link>
+        Your upcoming gigs. <Link to="/buscar/gigs">Find gigs</Link>
       </p>
       <Async
         query={q}
         isEmpty={(d) => d.length === 0}
         empty={
           <>
-            Tu Wishlist está vacía. Pulsa <strong>Voy a ir</strong> en un concierto futuro para guardarlo.
+            Your wishlist is empty. Tap <strong>Going</strong> on an upcoming gig to save it.
           </>
         }
       >
@@ -40,8 +40,8 @@ export function Wishlist() {
             <>
               {pending.length > 0 && (
                 <>
-                  <h2>Pendientes de confirmar</h2>
-                  <p className="muted">Estos conciertos ya han pasado. ¿Fuiste?</p>
+                  <h2>To confirm</h2>
+                  <p className="muted">These gigs already happened. Did you go?</p>
                   <GigList>
                     {pending.map((e) => (
                       <GigRow
@@ -54,10 +54,10 @@ export function Wishlist() {
                               disabled={attend.isPending}
                               onClick={() => attend.mutate(e.gig.gig.id)}
                             >
-                              Fui
+                              Went
                             </button>
                             <button disabled={remove.isPending} onClick={() => remove.mutate(e.gig.gig.id)}>
-                              Quitar
+                              Remove
                             </button>
                           </>
                         }
@@ -67,18 +67,18 @@ export function Wishlist() {
                 </>
               )}
 
-              <h2>Próximos</h2>
+              <h2>Upcoming</h2>
               <Tabs
                 value={view}
                 onChange={setView}
                 options={[
-                  { value: 'list', label: 'Lista' },
-                  { value: 'calendar', label: 'Calendario' },
+                  { value: 'list', label: 'List' },
+                  { value: 'calendar', label: 'Calendar' },
                 ]}
               />
               <div className="mt-6">
                 {upcoming.length === 0 ? (
-                  <Empty>No tienes conciertos futuros guardados.</Empty>
+                  <Empty>No upcoming gigs saved.</Empty>
                 ) : view === 'list' ? (
                   <GigList>
                     {upcoming.map((e) => (
@@ -87,20 +87,16 @@ export function Wishlist() {
                         s={e.gig}
                         actions={
                           <>
-                            <select
-                              aria-label="Estado de entrada"
-                              value={e.item.ticketStatus}
+                            <TicketCheck
+                              on={e.item.ticketStatus === 'has_ticket'}
                               disabled={setStatus.isPending}
-                              onChange={(ev) =>
+                              onChange={(on) =>
                                 setStatus.mutate({
                                   gigId: e.gig.gig.id,
-                                  status: ev.target.value as TicketStatus,
+                                  status: (on ? 'has_ticket' : 'no_ticket') as TicketStatus,
                                 })
                               }
-                            >
-                              <option value="no_ticket">No tengo entrada</option>
-                              <option value="has_ticket">Tengo entrada</option>
-                            </select>
+                            />
                             <VoyButton gig={e.gig} variant="badge" />
                           </>
                         }

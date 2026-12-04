@@ -22,19 +22,19 @@ export function Menu() {
   return (
     <div className="relative flex min-h-dvh flex-col items-center bg-pogo-950 text-pogo-200">
       <div className="relative flex h-[96px] w-full max-w-[393px] items-start justify-center pt-[52px]">
-        <Link to="/" aria-label="Pogo, inicio" className="text-pogo-200 no-underline hover:no-underline">
+        <Link to="/" aria-label="Pogo, home" className="text-pogo-200 no-underline hover:no-underline">
           <Logo />
         </Link>
         <button
           type="button"
-          aria-label="Cerrar menú"
+          aria-label="Close menu"
           onClick={() => (window.history.length > 1 ? navigate(-1) : navigate('/'))}
           className="absolute top-12 right-4 !border-0 !bg-transparent !p-0 text-pogo-200"
         >
           <CloseIcon />
         </button>
       </div>
-      <nav aria-label="Menú" className="flex flex-1 flex-col items-center justify-center gap-[46px] pb-5">
+      <nav aria-label="Menu" className="flex flex-1 flex-col items-center justify-center gap-[46px] pb-5">
         {MENU_ITEMS.map((m) => (
           <div key={m.to} className="relative flex flex-col items-center gap-1">
             <Link to={m.to} className={title}>

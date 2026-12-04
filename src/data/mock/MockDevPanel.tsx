@@ -16,19 +16,19 @@ export default function MockDevPanel() {
 
   return (
     <div className="box">
-      <p className="muted">Datos de ejemplo guardados en este navegador. Estos ajustes no existen con el adaptador real.</p>
+      <p className="muted">Sample data saved in this browser. These settings don't exist with the real adapter.</p>
       <label style={{ fontWeight: 400 }}>
-        <input type="checkbox" checked={cfg.latency} onChange={(e) => change({ latency: e.target.checked })} /> Latencia
-        simulada (300-600 ms)
+        <input type="checkbox" checked={cfg.latency} onChange={(e) => change({ latency: e.target.checked })} /> Simulated latency
+        (300-600 ms)
       </label>
       <label style={{ fontWeight: 400 }}>
-        <input type="checkbox" checked={cfg.empty} onChange={(e) => change({ empty: e.target.checked })} /> Listas vacías
+        <input type="checkbox" checked={cfg.empty} onChange={(e) => change({ empty: e.target.checked })} /> Empty lists
       </label>
       <label style={{ fontWeight: 400 }}>
-        <input type="checkbox" checked={cfg.noContacts} onChange={(e) => change({ noContacts: e.target.checked })} /> Sin
-        contactos (Home en modo ciudad)
+        <input type="checkbox" checked={cfg.noContacts} onChange={(e) => change({ noContacts: e.target.checked })} /> No friends
+        (Home in city mode)
       </label>
-      <label htmlFor="err">Probabilidad de error: {Math.round(cfg.errorRate * 100)}%</label>
+      <label htmlFor="err">Error chance: {Math.round(cfg.errorRate * 100)}%</label>
       <input
         id="err"
         type="range"
@@ -41,18 +41,18 @@ export default function MockDevPanel() {
       <div className="mt-2">
         <button
           onClick={() => {
-            if (generateTestNotification() === null) window.alert('No quedan conciertos futuros sin aviso.')
+            if (generateTestNotification() === null) window.alert('No upcoming gigs left without an alert.')
             qc.invalidateQueries()
           }}
         >
-          Generar aviso de prueba
+          Make a test alert
         </button>{' '}
         <button
           onClick={() => {
-            if (window.confirm('Se borrarán tus cambios y volverás a los datos iniciales. ¿Continuar?')) resetMockState()
+            if (window.confirm('Your changes will be erased and you’ll go back to the starting data. Continue?')) resetMockState()
           }}
         >
-          Restablecer datos de ejemplo
+          Reset sample data
         </button>
       </div>
     </div>

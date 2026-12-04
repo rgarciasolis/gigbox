@@ -5,11 +5,11 @@ export function Artistas() {
   const q = useFollowedArtists()
   return (
     <div>
-      <h1>Artistas que sigues</h1>
+      <h1>Artists you follow</h1>
       <Async
         query={q}
         isEmpty={(d) => d.length === 0}
-        empty="No sigues a ningún artista todavía. Puedes seguirlos desde la ficha de un concierto."
+        empty="You're not following any artists yet. You can follow them from a gig page."
       >
         {(list) => (
           <ul className="m-0 list-none p-0">

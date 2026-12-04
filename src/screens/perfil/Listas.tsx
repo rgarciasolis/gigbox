@@ -31,18 +31,18 @@ export function Listas() {
           )
         }}
       >
-        <label htmlFor="title">Nueva lista</label>
-        <input id="title" value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Título" />
-        <label htmlFor="desc">Descripción (opcional)</label>
+        <label htmlFor="title">New list</label>
+        <input id="title" value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Title" />
+        <label htmlFor="desc">Description (optional)</label>
         <input id="desc" value={description} onChange={(e) => setDescription(e.target.value)} />
         <button className="mt-2" disabled={!title.trim() || create.isPending}>
-          Crear lista
+          Make list
         </button>
         <MutationError error={create.error} />
       </form>
 
       <div className="mt-3">
-        <Async query={q} isEmpty={(d) => d.length === 0} empty="Todavía no tienes listas.">
+        <Async query={q} isEmpty={(d) => d.length === 0} empty="You don't have any lists yet.">
           {(lists) => (
             <ul className="m-0 list-none p-0">
               {lists.map((l) => (
@@ -57,16 +57,16 @@ export function Listas() {
                           update.mutate({ id: l.id, title: editTitle.trim() }, { onSuccess: () => setEditing(null) })
                         }
                       >
-                        Guardar
+                        Save
                       </button>
-                      <button onClick={() => setEditing(null)}>Cancelar</button>
+                      <button onClick={() => setEditing(null)}>Cancel</button>
                     </div>
                   ) : (
                     <>
                       <Link to={`/listas/${l.id}`} className="font-bold">
                         {l.title}
                       </Link>{' '}
-                      <span className="muted">({l.items.length} conciertos)</span>
+                      <span className="muted">({l.items.length} gigs)</span>
                       {l.description && <div className="muted">{l.description}</div>}
                       <div className="row mt-2">
                         <button
@@ -75,15 +75,15 @@ export function Listas() {
                             setEditTitle(l.title)
                           }}
                         >
-                          Renombrar
+                          Rename
                         </button>
                         <button
                           disabled={del.isPending}
                           onClick={() => {
-                            if (window.confirm(`¿Eliminar la lista "${l.title}"?`)) del.mutate(l.id)
+                            if (window.confirm(`Delete the list "${l.title}"?`)) del.mutate(l.id)
                           }}
                         >
-                          Eliminar
+                          Delete
                         </button>
                       </div>
                     </>

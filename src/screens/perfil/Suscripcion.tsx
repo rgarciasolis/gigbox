@@ -8,20 +8,20 @@ export function Suscripcion() {
   return (
     <div>
       <p>
-        <Link to="/perfil/ajustes">Volver a Ajustes</Link>
+        <Link to="/perfil/ajustes">Back to Settings</Link>
       </p>
-      <h1>Suscripción</h1>
+      <h1>Subscription</h1>
       <Async query={q}>
         {(s) => (
           <div className="box">
             <p>
-              Plan actual: <strong>{s.plus ? 'Plus' : 'Gratuito'}</strong>
+              Current plan: <strong>{s.plus ? 'Plus' : 'Free'}</strong>
             </p>
-            <p className="muted">Plus incluye los avisos de conciertos nuevos de los artistas que sigues.</p>
+            <p className="muted">Plus includes alerts for new gigs by the artists you follow.</p>
             <button  disabled={set.isPending} onClick={() => set.mutate(!s.plus)}>
-              {s.plus ? 'Volver al plan gratuito' : 'Activar Plus (simulado)'}
+              {s.plus ? 'Back to the free plan' : 'Turn on Plus (simulated)'}
             </button>
-            <p className="muted">En el MVP no hay pagos: el botón solo simula el cambio de plan.</p>
+            <p className="muted">There are no payments in the MVP: the button only simulates the plan change.</p>
             <MutationError error={set.error} />
           </div>
         )}

@@ -104,7 +104,7 @@ export interface ReviewLike {
   attendanceId: ID
 }
 
-/** Un usuario sigue a un artista (gratis). Alimenta los avisos de la pestana Artistas (Plus). */
+/** Un usuario sigue a un artista (gratis). Alimenta los avisos de la pestana Artists (Plus). */
 export interface ArtistFollow {
   userId: ID
   artistId: ID
@@ -286,7 +286,7 @@ export interface ContactWishlistAdd {
   addedAt: ISODate
 }
 
-/** Concierto futuro que han guardado varios contactos (se agrupa por concierto). */
+/** Upcoming gig que han guardado varios contactos (se agrupa por concierto). */
 export interface FriendsGig {
   gig: GigSummary
   users: User[]

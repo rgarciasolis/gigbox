@@ -1,5 +1,5 @@
 // Configuracion de la simulacion del adaptador mock. Se guarda en localStorage y se edita
-// desde Perfil > Ajustes > Herramientas de desarrollo (solo visible con VITE_DATA_ADAPTER=mock).
+// desde Perfil > Ajustes > Developer tools (solo visible con VITE_DATA_ADAPTER=mock).
 
 export interface MockConfig {
   /** Latencia simulada de 300 a 600 ms en cada llamada. */

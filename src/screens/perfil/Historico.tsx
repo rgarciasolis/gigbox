@@ -10,8 +10,8 @@ export function Historico() {
   const tags = useTags()
   return (
     <div>
-      <div role="group" aria-label="Filtrar por tag" className="flex flex-wrap gap-2">
-        {[{ id: '', name: 'Todos' }, ...(tags.data ?? [])].map((t) => {
+      <div role="group" aria-label="Filter by tag" className="flex flex-wrap gap-2">
+        {[{ id: '', name: 'All' }, ...(tags.data ?? [])].map((t) => {
           const on = (tagId ?? '') === t.id
           return (
             <button
@@ -36,10 +36,10 @@ export function Historico() {
           isEmpty={(d) => d.length === 0}
           empty={
             tagId ? (
-              'Ningún concierto tiene este tag.'
+              'No gigs with this tag.'
             ) : (
               <>
-                Todavía no has marcado ningún concierto. <Link to="/buscar/gigs">Buscar conciertos pasados</Link>
+                You haven't marked any gigs yet. <Link to="/buscar/gigs">Find past gigs</Link>
               </>
             )
           }
@@ -52,7 +52,7 @@ export function Historico() {
                   s={a.gig}
                   note={
                     <>
-                      Tu nota: {formatRating(a.attendance.rating)}
+                      Your rating: {formatRating(a.attendance.rating)}
                       {a.tags.length > 0 && <> · {a.tags.map((t) => t.name).join(', ')}</>}
                     </>
                   }

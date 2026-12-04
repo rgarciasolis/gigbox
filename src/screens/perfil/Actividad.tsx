@@ -15,12 +15,12 @@ function Lista({ userId }: { userId: string }) {
     <Async query={q}>
       {(p) =>
         p.recentActivity.length === 0 ? (
-          <Empty>Sin actividad.</Empty>
+          <Empty>No activity yet.</Empty>
         ) : (
           <ul className="m-0 flex list-none flex-col gap-4 p-0">
             {p.recentActivity.map((a) => (
               <li key={a.activity.id} className="text-[16px]">
-                {a.activity.type === 'wishlist_add' ? 'Voy a ir a' : a.activity.type === 'review' ? 'Reseñé' : 'Fui a'}{' '}
+                {a.activity.type === 'wishlist_add' ? 'Going to' : a.activity.type === 'review' ? 'Reviewed' : 'Went to'}{' '}
                 <Link to={`/conciertos/${a.gig.gig.id}`}>{a.gig.artists.map((x) => x.name).join(', ')}</Link>{' '}
                 <span className="text-pogo-500">({formatDate(a.activity.createdAt)})</span>
               </li>

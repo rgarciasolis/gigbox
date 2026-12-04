@@ -6,30 +6,30 @@ export function Estadisticas() {
   const q = useStats()
   return (
     <div>
-      <h1>Estadísticas</h1>
+      <h1>Stats</h1>
       <Async
         query={q}
         isEmpty={(d) => d.byYear.length === 0}
-        empty="Aún no hay datos. Marca conciertos como Fui para ver tus estadísticas."
+        empty="No data yet. Mark gigs as Went to see your stats."
       >
         {(s) => (
           <>
-            <p>Nota media que das: {formatRating(s.avgRating)}</p>
+            <p>Your average rating: {formatRating(s.avgRating)}</p>
 
-            <h2>Conciertos por año</h2>
-            <Table head={['Año', 'Conciertos']} rows={s.byYear.map((y) => [String(y.year), String(y.count)])} />
+            <h2>Gigs per year</h2>
+            <Table head={['Year', 'Gigs']} rows={s.byYear.map((y) => [String(y.year), String(y.count)])} />
 
-            <h2>Artistas más vistos</h2>
-            <Table head={['Artista', 'Veces']} rows={s.topArtists.map((a) => [a.artist.name, String(a.count)])} />
+            <h2>Most seen artists</h2>
+            <Table head={['Artist', 'Times']} rows={s.topArtists.map((a) => [a.artist.name, String(a.count)])} />
 
-            <h2>Salas más visitadas</h2>
-            <Table head={['Sala', 'Veces']} rows={s.topVenues.map((v) => [v.venue.name, String(v.count)])} />
+            <h2>Most visited venues</h2>
+            <Table head={['Venue', 'Times']} rows={s.topVenues.map((v) => [v.venue.name, String(v.count)])} />
 
-            <h2>Ciudades</h2>
-            <Table head={['Ciudad', 'Conciertos']} rows={s.topCities.map((c) => [c.city, String(c.count)])} />
+            <h2>Cities</h2>
+            <Table head={['City', 'Gigs']} rows={s.topCities.map((c) => [c.city, String(c.count)])} />
 
-            <h2>Géneros</h2>
-            <Table head={['Género', 'Conciertos']} rows={s.topGenres.map((g) => [g.genre, String(g.count)])} />
+            <h2>Genres</h2>
+            <Table head={['Genre', 'Gigs']} rows={s.topGenres.map((g) => [g.genre, String(g.count)])} />
           </>
         )}
       </Async>

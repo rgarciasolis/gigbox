@@ -7,14 +7,14 @@ export function ActividadWishlists() {
   const q = useContactWishlistAdds()
   return (
     <Page title="Latest gigs added by your friends" parent={{ to: '/', label: 'Home' }}>
-      <Async query={q} isEmpty={(d) => d.length === 0} empty="Tus contactos no han añadido conciertos recientemente.">
+      <Async query={q} isEmpty={(d) => d.length === 0} empty="Your friends haven't added any gigs lately.">
         {(list) => (
           <GigList>
             {list.map((w) => (
               <GigRow
                 key={w.user.id + w.gig.gig.id}
                 s={w.gig}
-                note={`${w.user.displayName} lo añadió ${relativeTime(w.addedAt)}`}
+                note={`${w.user.displayName} added it ${relativeTime(w.addedAt)}`}
                 actions={<GoingButton gig={w.gig} />}
               />
             ))}

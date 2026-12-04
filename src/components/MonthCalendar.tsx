@@ -46,7 +46,7 @@ export function MonthCalendar({ items }: { items: CalendarItem[] }) {
   ]
   while (cells.length % 7) cells.push(null)
   const weeks = Array.from({ length: cells.length / 7 }, (_, i) => cells.slice(i * 7, i * 7 + 7))
-  const monthName = new Intl.DateTimeFormat('es-ES', { month: 'long' }).format(cursor)
+  const monthName = new Intl.DateTimeFormat('en-GB', { month: 'long' }).format(cursor)
   const today = new Date()
   const todayKey = key(today.getFullYear(), today.getMonth(), today.getDate())
   const go = (delta: number) => {
@@ -64,10 +64,10 @@ export function MonthCalendar({ items }: { items: CalendarItem[] }) {
           {monthName} <span className="text-pogo-400">{year}</span>
         </p>
         <div className="flex items-center gap-1">
-          <button type="button" aria-label="Mes anterior" className={arrow} onClick={() => go(-1)}>
+          <button type="button" aria-label="Previous month" className={arrow} onClick={() => go(-1)}>
             <ChevronRight className="rotate-180" />
           </button>
-          <button type="button" aria-label="Mes siguiente" className={arrow} onClick={() => go(1)}>
+          <button type="button" aria-label="Next month" className={arrow} onClick={() => go(1)}>
             <ChevronRight />
           </button>
         </div>
@@ -95,7 +95,7 @@ export function MonthCalendar({ items }: { items: CalendarItem[] }) {
                   key={j}
                   role="button"
                   tabIndex={0}
-                  aria-label={`${day} de ${monthName}${list.length ? `, ${list.length} concierto${list.length === 1 ? '' : 's'}` : ''}`}
+                  aria-label={`${monthName} ${day}${list.length ? `, ${list.length} gig${list.length === 1 ? '' : 's'}` : ''}`}
                   aria-pressed={on}
                   onClick={() => setSelected(on ? null : k)}
                   onKeyDown={(e) => {
@@ -145,12 +145,12 @@ export function MonthCalendar({ items }: { items: CalendarItem[] }) {
       {selected && (
         <div className="mt-6">
           <p className="m-0 mb-3 text-[12px] leading-3 font-semibold tracking-[0.1px] text-pogo-400 uppercase">
-            {new Intl.DateTimeFormat('es-ES', { weekday: 'long', day: 'numeric', month: 'long' }).format(
+            {new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }).format(
               new Date(`${selected}T12:00:00`),
             )}
           </p>
           {selectedList.length === 0 ? (
-            <p className="m-0 text-[14px] leading-[19px] text-pogo-400">Sin conciertos este día.</p>
+            <p className="m-0 text-[14px] leading-[19px] text-pogo-400">No gigs this day.</p>
           ) : (
             <ul className="m-0 flex list-none flex-col gap-3 p-0">
               {selectedList.map((it) => (

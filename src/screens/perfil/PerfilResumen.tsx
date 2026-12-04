@@ -108,7 +108,7 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
                   {editing ? (
                     <FavoritesEditor onDone={() => setEditing(false)} />
                   ) : p.favorites.length === 0 ? (
-                    <EmptyNote>Todavía no has elegido favoritos.</EmptyNote>
+                    <EmptyNote>You haven't picked any favorites yet.</EmptyNote>
                   ) : (
                     <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
                       {p.favorites.map((s) => (
@@ -123,7 +123,7 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
                     onClick={() => setEditing(true)}
                     className="mt-4 !border-0 !bg-transparent !p-0 text-[12px] font-semibold text-pogo-400 underline"
                   >
-                    Editar favoritos
+                    Edit favorites
                   </button>
                 )}
                 <PanelRule />
@@ -131,7 +131,7 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
               <div>
                 <Section title="Recent gigs" to={mine ? '/perfil/historico' : undefined} arrow={mine} listTop="mt-4 md:mt-6">
                   {p.latest.length === 0 ? (
-                    <EmptyNote>Todavía no has registrado conciertos.</EmptyNote>
+                    <EmptyNote>You haven't logged any gigs yet.</EmptyNote>
                   ) : (
                     <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
                       {p.latest.map((s) => (
@@ -141,9 +141,9 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
                   )}
                 </Section>
                 {mine && <PanelRule />}
-                {mine && <Section title="Listas" to="/perfil/listas" gap="gap-0" listTop="mt-[10px]">
+                {mine && <Section title="Lists" to="/perfil/listas" gap="gap-0" listTop="mt-[10px]">
                   {!lists.data || lists.data.length === 0 ? (
-                    <EmptyNote>Todavía no tienes listas.</EmptyNote>
+                    <EmptyNote>You don't have any lists yet.</EmptyNote>
                   ) : (
                     <ul className="m-0 list-none p-0">
                       {lists.data.map((l) => (
@@ -155,14 +155,14 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
                 <div className="h-8 md:h-12" />
                 <Section title="Activity" to={mine ? '/perfil/actividad' : undefined} arrow={mine} gap="gap-0" listTop="mt-[10px]">
                   {p.recentActivity.length === 0 ? (
-                    <EmptyNote>Sin actividad.</EmptyNote>
+                    <EmptyNote>No activity yet.</EmptyNote>
                   ) : (
                     <ul className="m-0 list-none p-0">
                       {p.recentActivity.slice(0, 10).map((a) => (
                         <ActivityRow
                           key={a.activity.id}
                           to={`/conciertos/${a.gig.gig.id}`}
-                          verb={a.activity.type === 'wishlist_add' ? 'Voy a ir a' : a.activity.type === 'review' ? 'Reseñé' : 'Fui a'}
+                          verb={a.activity.type === 'wishlist_add' ? 'Going to' : a.activity.type === 'review' ? 'Reviewed' : 'Went to'}
                           title={a.gig.artists.map((x) => x.name).join(' + ')}
                           date={formatDate(a.activity.createdAt)}
                         />
@@ -190,8 +190,8 @@ function FavoritesEditor({ onDone }: { onDone: () => void }) {
 
   return (
     <div className="text-[14px] text-pogo-100">
-      <p className="m-0 text-pogo-400">Elige hasta {MAX_FAVORITES} conciertos de tu histórico.</p>
-      <Async query={att} isEmpty={(d) => d.length === 0} empty="Aún no tienes conciertos en tu histórico.">
+      <p className="m-0 text-pogo-400">Pick up to {MAX_FAVORITES} gigs from your history.</p>
+      <Async query={att} isEmpty={(d) => d.length === 0} empty="No gigs in your history yet.">
         {(list) => (
           <ul className="m-0 mt-3 flex list-none flex-col gap-3 p-0">
             {list.map((a) => {
@@ -225,10 +225,10 @@ function FavoritesEditor({ onDone }: { onDone: () => void }) {
           disabled={save.isPending || selected === null}
           onClick={() => save.mutate(current, { onSuccess: onDone })}
         >
-          Guardar
+          Save
         </button>
         <button type="button" onClick={onDone}>
-          Cancelar
+          Cancel
         </button>
       </div>
       <MutationError error={save.error} />

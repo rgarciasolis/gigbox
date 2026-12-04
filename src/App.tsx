@@ -30,8 +30,8 @@ import { BuscarPersonas } from '@/screens/BuscarPersonas'
 
 function NotFound() {
   return (
-    <Page title="Página no encontrada" parent={{ to: '/', label: 'Home' }}>
-      <Link to="/">Volver al Home</Link>
+    <Page title="Page not found" parent={{ to: '/', label: 'Home' }}>
+      <Link to="/">Back to Home</Link>
     </Page>
   )
 }

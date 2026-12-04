@@ -4,7 +4,7 @@ import { DATASET, DATASETS, setDataset } from './dataset'
 export default function DatasetSwitch() {
   return (
     <div className="flex flex-wrap items-center gap-2 text-sm text-[var(--zinc-500)]">
-      <span>Datos</span>
+      <span>Data</span>
       {DATASETS.map((d) => (
         <button
           key={d.value}

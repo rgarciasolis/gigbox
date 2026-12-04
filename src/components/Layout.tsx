@@ -48,11 +48,11 @@ export function Layout() {
     <div className="flex min-h-dvh flex-col">
       <header className="sticky top-0 z-20 bg-pogo-50">
         <div className="mx-auto flex h-14 max-w-[1120px] items-center justify-between px-4 md:h-24 md:max-w-[1256px]">
-          <Link to="/" aria-label="Pogo, inicio" className="text-pogo-900 no-underline hover:no-underline">
+          <Link to="/" aria-label="Pogo, home" className="text-pogo-900 no-underline hover:no-underline">
             <Logo />
           </Link>
-          <nav aria-label="Principal" className="flex items-center gap-4 text-pogo-900 md:gap-4">
-            <Link to="/buscar" aria-label="Buscar" className="text-pogo-900 transition-opacity hover:opacity-60">
+          <nav aria-label="Main" className="flex items-center gap-4 text-pogo-900 md:gap-4">
+            <Link to="/buscar" aria-label="Search" className="text-pogo-900 transition-opacity hover:opacity-60">
               <SearchIcon />
             </Link>
             <div className="hidden items-center gap-4 md:flex">
@@ -86,7 +86,7 @@ export function Layout() {
             </div>
             <Link
               to="/menu"
-              aria-label={hasUnread ? 'Menú, hay novedades' : 'Menú'}
+              aria-label={hasUnread ? 'Menu, something new' : 'Menu'}
               className="relative text-pogo-900 md:hidden"
             >
               <MenuIcon />
