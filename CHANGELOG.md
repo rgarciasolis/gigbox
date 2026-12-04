@@ -1,5 +1,9 @@
 # Changelog
 
+## Following y Followers (2026-12-04)
+
+- Las filas de personas usan el padding de 16 px, radio y separación de las filas de concierto; el botón sigue visible con la fila en hover.
+
 ## Filas sin filetes y hover de bloque (2026-12-04)
 
 - Reseñas: el hover cubre el bloque entero (concierto, autor y texto) con 16 px de padding.

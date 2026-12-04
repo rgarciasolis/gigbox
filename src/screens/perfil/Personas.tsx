@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { ROW_LIST } from '@/components/pogo'
 import { Async, UserRow } from '@/components/ui'
 import { useCurrentUser, useFollowers, useFollowing } from '@/queries'
 import type { UserSummary } from '@/domain/types'
@@ -8,7 +9,7 @@ function List({ query, empty }: { query: UseQueryResult<UserSummary[]>; empty: R
   return (
     <Async query={query} isEmpty={(d) => d.length === 0} empty={empty}>
       {(list) => (
-        <ul className="m-0 list-none p-0">
+        <ul className={`${ROW_LIST} !mt-4`}>
           {list.map((s) => (
             <UserRow key={s.user.id} s={s} />
           ))}

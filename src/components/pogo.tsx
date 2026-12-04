@@ -362,10 +362,6 @@ export function EmptyNote({ children }: { children: ReactNode }) {
 
 // ---------------------------------------------------------------- Filas de concierto y resena
 
-/** Fila con hover de escritorio (Figma "CONCERT HOVER"): fondo zinc-900, radio 8 y 8 px de aire arriba y abajo. */
-export const ROW_HOVER =
-  'group md:rounded-lg md:py-2 md:transition-colors md:hover:bg-pogo-900 md:focus-within:bg-pogo-900'
-
 /** Fila de concierto (Figma "Latest gigs"): 16 px de padding, radio 12 y fondo zinc-900 al pasar el raton. */
 export const CONCERT_ROW =
   'group md:rounded-xl md:p-4 md:transition-colors md:hover:bg-pogo-900 md:focus-within:bg-pogo-900'
