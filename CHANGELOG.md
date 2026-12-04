@@ -1,5 +1,12 @@
 # Changelog
 
+## Fila de concierto, reseñas, detalle y buscador en escritorio (2026-12-04)
+
+- Fila de concierto con las medidas del Figma "Latest gigs": 16 px de padding, 24 px entre la línea y el texto, 8 entre líneas y entre filas, hover con radio 12. Título 24, sala 18 y amigos 16. Marcado muestra "Wishlist" con casilla lima; al pasar el ratón aparece "Add to wishlist" (píldora lima). Aplica a Home, Buscar, Perfil, Wishlist, Sala, Listas e Histórico (solo escritorio).
+- Reseñas con el mismo margen: el autor y el texto se alinean con el título del concierto.
+- Detalle de concierto: Tus acciones, Añadir a una lista, Amigos y Reseñas separados por una línea con 32 px arriba y abajo.
+- Buscador de gigs: botón Buscar tras los campos (los filtros se aplican al pulsarlo), campos de fecha con calendario y chips bajo el número de resultados. Cada chip se quita con su X y refiltra al momento sin pulsar Buscar.
+
 ## Calendario mensual sin scroll (2026-12-03)
 
 - El calendario (Wishlist y ficha de sala) encaja en el ancho sin scroll horizontal, como Google Calendar y Calendario de Apple: 7 columnas iguales, mes y año arriba con flechas, día de hoy en lima.

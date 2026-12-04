@@ -3,7 +3,14 @@ import { Link } from 'react-router-dom'
 import type { UseQueryResult } from '@tanstack/react-query'
 import type { GigSummary, ReviewView, User, UserSummary } from '@/domain/types'
 import { formatRating } from '@/domain/format'
-import { ChevronRight, GigHead, ReviewItem, ROW_HOVER, VoyButton } from '@/components/pogo'
+import {
+  CONCERT_ROW,
+  ChevronRight,
+  GigHead,
+  ReviewItem,
+  ROW_HOVER,
+  VoyButton,
+} from '@/components/pogo'
 
 import {
   useFollow,
@@ -197,21 +204,30 @@ export function GigRow({
   ].filter(Boolean)
   const line = [note, status.length > 0 ? status.join(' · ') : null].filter(Boolean)
   return (
-    <li className={`${ROW_HOVER} m-0 list-none`}>
+    <li className={`${CONCERT_ROW} m-0 list-none`}>
       <div className="flex flex-col gap-3 md:flex-row md:items-center md:gap-4">
         <GigHead
           s={s}
-          note={line.length > 0 ? line.map((l, i) => <span key={i}>{i > 0 && ' · '}{l}</span>) : undefined}
+          note={
+            line.length > 0
+              ? line.map((l, i) => (
+                  <span key={i}>
+                    {i > 0 && ' · '}
+                    {l}
+                  </span>
+                ))
+              : undefined
+          }
         />
         {actions && <div className="flex flex-wrap items-center gap-2">{actions}</div>}
-        <ChevronRight className="hidden shrink-0 text-pogo-400 transition-colors group-hover:text-pogo-100 md:block" />
+        <ChevronRight className="hidden shrink-0 text-pogo-400 transition-colors group-hover:text-pogo-100 md:ml-0 md:block" />
       </div>
     </li>
   )
 }
 
 export function GigList({ children }: { children: ReactNode }) {
-  return <ul className="m-0 flex list-none flex-col gap-6 p-0">{children}</ul>
+  return <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-2">{children}</ul>
 }
 
 /** Resena con el diseno Pogo. Con `hideGig` solo muestra autor y texto (p. ej. dentro de la ficha del concierto). */
@@ -230,7 +246,10 @@ export function ReviewCard({
 export function UserRow({ s }: { s: UserSummary }) {
   return (
     <li className={`${ROW_HOVER} m-0 flex list-none items-center gap-4`}>
-      <Link to={`/u/${s.user.id}`} className="flex min-w-0 flex-1 items-center gap-4 no-underline hover:no-underline">
+      <Link
+        to={`/u/${s.user.id}`}
+        className="flex min-w-0 flex-1 items-center gap-4 no-underline hover:no-underline"
+      >
         <Avatar user={s.user} size={48} />
         <div className="min-w-0">
           <div className="truncate text-[20px] leading-6 text-pogo-100">{s.user.displayName}</div>

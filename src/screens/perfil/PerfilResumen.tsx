@@ -104,13 +104,13 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
           <DarkPanel pt="pt-[38px]">
             <div>
               <div>
-                <Section title="Favorites" arrow={false} gap="gap-6" listTop="mt-4 md:mt-8">
+                <Section title="Favorites" arrow={false} gap="gap-6" listTop="mt-4 md:mt-6">
                   {editing ? (
                     <FavoritesEditor onDone={() => setEditing(false)} />
                   ) : p.favorites.length === 0 ? (
                     <EmptyNote>Todavía no has elegido favoritos.</EmptyNote>
                   ) : (
-                    <ul className="m-0 flex list-none flex-col gap-6 p-0">
+                    <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
                       {p.favorites.map((s) => (
                         <TextGigRow key={s.gig.id} s={s} />
                       ))}
@@ -129,11 +129,11 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
                 <PanelRule />
               </div>
               <div>
-                <Section title="Recent gigs" to={mine ? '/perfil/historico' : undefined} arrow={mine} listTop="mt-4 md:mt-8">
+                <Section title="Recent gigs" to={mine ? '/perfil/historico' : undefined} arrow={mine} listTop="mt-4 md:mt-6">
                   {p.latest.length === 0 ? (
                     <EmptyNote>Todavía no has registrado conciertos.</EmptyNote>
                   ) : (
-                    <ul className="m-0 flex list-none flex-col gap-6 p-0">
+                    <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
                       {p.latest.map((s) => (
                         <TextGigRow key={s.gig.id} s={s} chevron />
                       ))}
