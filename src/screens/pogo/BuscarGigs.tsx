@@ -294,7 +294,7 @@ export function BuscarGigs() {
           />
           <button
             type="submit"
-            className="h-[59px] !rounded-lg !border-0 !bg-pogo-900 !px-8 !text-[16px] !leading-4 !font-semibold !text-lime uppercase md:col-span-2 md:justify-self-start"
+            className="h-[59px] !rounded-lg !border-0 !bg-pogo-900 !px-8 !text-[16px] !leading-4 !font-semibold !text-pogo-100 uppercase hover:!bg-lime hover:!text-pogo-900 md:col-span-2 md:justify-self-start"
           >
             Buscar
           </button>
