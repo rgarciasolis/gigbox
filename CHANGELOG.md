@@ -4,6 +4,11 @@
 
 - Las filas de personas usan el padding de 16 px, radio y separación de las filas de concierto; el botón sigue visible con la fila en hover.
 
+## Animación del menú móvil (2026-12-04)
+
+- El icono de menú y la X ocupan el mismo sitio: no se mueve, solo se transforma.
+- El panel a pantalla completa entra desde la derecha (como en acuteacute.com) y los elementos le siguen en cascada; al cerrar sale por el mismo lado.
+
 ## Filas sin filetes y hover de bloque (2026-12-04)
 
 - Reseñas: el hover cubre el bloque entero (concierto, autor y texto) con 16 px de padding.
