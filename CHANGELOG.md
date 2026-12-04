@@ -1,5 +1,10 @@
 # Changelog
 
+## Entrada de los bloques en todas las vistas (2026-12-04)
+
+- Listas, filas, calendario, formularios y tablas aparecen con un fundido y 4 px de desplazamiento; las listas, en cascada (500 ms ease-in-out, 70 ms entre filas, 350 ms como máximo). Lo que queda fuera de pantalla entra al hacer scroll, una sola vez, con 20 px como en seven.co.nz.
+- Scroll suave ligero (Lenis) con rueda o trackpad; en táctil se mantiene el nativo. Los títulos no se animan. Se desactiva con "reducir movimiento".
+
 ## Following y Followers (2026-12-04)
 
 - Las filas de personas usan el padding de 16 px, radio y separación de las filas de concierto; el botón sigue visible con la fila en hover.

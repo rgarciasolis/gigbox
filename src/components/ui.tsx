@@ -231,7 +231,7 @@ export function GigRow({
 }
 
 export function GigList({ children }: { children: ReactNode }) {
-  return <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-2">{children}</ul>
+  return <ul className="enter-rows m-0 flex list-none flex-col gap-6 p-0 md:gap-2">{children}</ul>
 }
 
 /** Resena con el diseno Pogo. Con `hideGig` solo muestra autor y texto (p. ej. dentro de la ficha del concierto). */

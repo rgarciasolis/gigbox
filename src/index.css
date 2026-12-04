@@ -78,6 +78,39 @@
   opacity: 0;
 }
 
+/* Entrada de los bloques de una vista: fundido y 4 px hacia arriba cuando llegan a la pantalla (ver useReveal,
+   que pone `data-reveal` y `data-in`). `enter-rows` marca los hijos de una lista y `enter` un bloque suelto.
+   Los titulos no se animan. */
+@keyframes row-in {
+  from {
+    opacity: 0;
+    translate: 0 4px;
+  }
+}
+
+:root[data-reveal] .enter:not([data-in]),
+:root[data-reveal] .enter-rows > :not([data-in]) {
+  opacity: 0;
+}
+
+:root[data-reveal] .enter[data-in],
+:root[data-reveal] .enter-rows > [data-in] {
+  animation: row-in 500ms ease-in-out backwards;
+}
+
+/* Lo que entra al hacer scroll copia el fade de seven.co.nz: 20 px y los mismos 500 ms. */
+@keyframes row-in-scroll {
+  from {
+    opacity: 0;
+    translate: 0 20px;
+  }
+}
+
+:root[data-reveal] .enter[data-in='scroll'],
+:root[data-reveal] .enter-rows > [data-in='scroll'] {
+  animation-name: row-in-scroll;
+}
+
 /* Las reglas por elemento van en la capa base para que las utilidades de Tailwind las puedan sobrescribir. */
 @layer base {
 body {

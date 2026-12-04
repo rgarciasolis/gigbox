@@ -100,7 +100,7 @@ export function HomeConcerts() {
         ) : f.friendsGigs.length === 0 ? (
           <EmptyNote>Your friends haven't added any gigs lately.</EmptyNote>
         ) : (
-          <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
+          <ul className="enter-rows m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
             {f.friendsGigs.map((g) => (
               <GigItem key={g.gig.gig.id} s={g.gig} note={whoAdded(g.users)} />
             ))}
@@ -113,7 +113,7 @@ export function HomeConcerts() {
           {f.latestInCity.length === 0 ? (
             <EmptyNote>No new gigs in your city.</EmptyNote>
           ) : (
-            <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
+            <ul className="enter-rows m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
               {f.latestInCity.map((g) => (
                 <GigItem key={g.gig.id} s={g} />
               ))}
@@ -137,7 +137,7 @@ export function HomeReviews() {
         ) : f.friendsReviews.length === 0 ? (
           <EmptyNote>Your friends haven't written any reviews lately.</EmptyNote>
         ) : (
-          <ul className="m-0 flex list-none flex-col gap-10 p-0 md:gap-2">
+          <ul className="enter-rows m-0 flex list-none flex-col gap-10 p-0 md:gap-2">
             {f.friendsReviews.map((r) => (
               <ReviewItem key={r.attendance.id} r={r} />
             ))}
@@ -149,7 +149,7 @@ export function HomeReviews() {
         {f.popularReviews.length === 0 ? (
           <EmptyNote>No reviews yet.</EmptyNote>
         ) : (
-          <ul className="m-0 flex list-none flex-col gap-10 p-0 md:gap-2">
+          <ul className="enter-rows m-0 flex list-none flex-col gap-10 p-0 md:gap-2">
             {f.popularReviews.map((r) => (
               <ReviewItem key={r.attendance.id} r={r} />
             ))}

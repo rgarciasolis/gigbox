@@ -367,7 +367,7 @@ export const CONCERT_ROW =
   'group md:rounded-xl md:p-4 md:transition-colors md:hover:bg-pogo-900 md:focus-within:bg-pogo-900'
 
 /** Lista de filas sin filetes: 24 px entre filas en movil y 8 en escritorio, como las de concierto. */
-export const ROW_LIST = 'm-0 flex list-none flex-col gap-6 p-0 md:gap-2'
+export const ROW_LIST = 'enter-rows m-0 flex list-none flex-col gap-6 p-0 md:gap-2'
 
 const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC']
 

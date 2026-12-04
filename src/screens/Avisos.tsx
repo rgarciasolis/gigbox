@@ -33,7 +33,7 @@ export function Avisos() {
 
 function Locked() {
   return (
-    <div className="box">
+    <div className="box enter">
       <p>
         We'll tell you when an artist you follow announces a gig near you. It's a Plus feature.
       </p>
@@ -67,7 +67,7 @@ function Inbox({ tab }: { tab: NotificationTab }) {
         }
       >
         {(list) => (
-          <ul className="m-0 list-none p-0">
+          <ul className="enter-rows m-0 list-none p-0">
             {list.map((v) => (
               <Item key={v.notification.id} v={v} />
             ))}

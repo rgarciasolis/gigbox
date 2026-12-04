@@ -80,7 +80,7 @@ export function MonthCalendar({ items }: { items: CalendarItem[] }) {
           </span>
         ))}
       </div>
-      <div className="border-t border-pogo-700">
+      <div className="enter border-t border-pogo-700">
         {weeks.map((w, i) => (
           <div key={i} className="grid grid-cols-7 border-b border-pogo-700">
             {w.map((day, j) => {
@@ -152,7 +152,7 @@ export function MonthCalendar({ items }: { items: CalendarItem[] }) {
           {selectedList.length === 0 ? (
             <p className="m-0 text-[14px] leading-[19px] text-pogo-400">No gigs this day.</p>
           ) : (
-            <ul className="m-0 flex list-none flex-col gap-3 p-0">
+            <ul className="enter-rows m-0 flex list-none flex-col gap-3 p-0">
               {selectedList.map((it) => (
                 <li key={it.id} className="m-0 list-none">
                   <Link to={it.to} className="text-[16px] leading-6 text-pogo-100 no-underline hover:no-underline">

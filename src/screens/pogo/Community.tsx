@@ -62,7 +62,7 @@ export function CommunityReviews() {
           empty={scope === 'friends' ? 'Your friends haven’t written any reviews lately.' : 'No reviews yet.'}
         >
           {(list) => (
-            <ul className="m-0 flex list-none flex-col gap-10 p-0 md:gap-2">
+            <ul className="enter-rows m-0 flex list-none flex-col gap-10 p-0 md:gap-2">
               {list.map((r) => (
                 <ReviewItem key={r.attendance.id} r={r} />
               ))}

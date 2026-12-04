@@ -4,6 +4,8 @@ import { Avatar } from '@/components/ui'
 import { useCurrentUser, useUnreadCount } from '@/queries'
 import { BellIcon, Dot, MenuIcon, SearchIcon } from '@/components/pogo'
 import { Menu } from '@/screens/pogo/Menu'
+import { useReveal } from '@/components/useReveal'
+import { useSmoothScroll } from '@/components/useSmoothScroll'
 
 // Selector de datos (reales/dummy) del adaptador mock; se carga aparte y solo existe en modo mock.
 const DatasetSwitch = lazy(() => import('@/data/mock/DatasetSwitch'))
@@ -44,6 +46,8 @@ export function Logo({ className = '' }: { className?: string }) {
 
 /** Cabecera: marca a la izquierda; lupa y menu (con punto lima si hay novedades) a la derecha. */
 export function Layout() {
+  useReveal()
+  useSmoothScroll()
   const hasUnread = useHasUnread()
   const me = useCurrentUser().data
   const [menuOpen, setMenuOpen] = useState(false)
