@@ -4,6 +4,7 @@ import { Async, useDebounced } from '@/components/ui'
 import {
   ChevronRight,
   DarkPanel,
+  DateField,
   EmptyNote,
   GigItem,
   Light,
@@ -276,20 +277,16 @@ export function BuscarGigs() {
               </option>
             ))}
           </SelectField>
-          <TextField
-            type="date"
+          <DateField
+            label="From"
             value={from}
             max={to || undefined}
-            aria-label="From"
-            title="From"
             onChange={(e) => setFrom(e.target.value)}
           />
-          <TextField
-            type="date"
+          <DateField
+            label="To"
             value={to}
             min={from || undefined}
-            aria-label="To"
-            title="To"
             onChange={(e) => setTo(e.target.value)}
           />
           <button
@@ -380,7 +377,7 @@ export function BuscarGigs() {
                       className={searchRow}
                       onClick={() => {
                         setArtistText(p.artist.name)
-                        set({ artistId: p.artist.id })
+                        set({ artistId: p.artist.id, artistName: p.artist.name, artistQuery: '' })
                       }}
                     >
                       <span className="flex min-w-0 items-baseline gap-4">

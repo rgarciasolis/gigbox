@@ -55,6 +55,29 @@
   font-display: swap;
 }
 
+/* Campo de fecha: mismo alto y alineacion que el resto (WebKit centra el valor y anade margenes) */
+.date-field::-webkit-date-and-time-value {
+  margin: 0;
+  text-align: left;
+}
+
+.date-field::-webkit-datetime-edit {
+  padding: 0;
+}
+
+.date-field.not-focus\:\!text-transparent:not(:focus)::-webkit-datetime-edit {
+  color: transparent;
+}
+
+/* El selector nativo de escritorio se abre pulsando sobre la flecha */
+.date-field::-webkit-calendar-picker-indicator {
+  position: absolute;
+  right: 16px;
+  width: 24px;
+  height: 24px;
+  opacity: 0;
+}
+
 /* Las reglas por elemento van en la capa base para que las utilidades de Tailwind las puedan sobrescribir. */
 @layer base {
 body {

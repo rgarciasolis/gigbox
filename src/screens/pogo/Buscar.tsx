@@ -68,7 +68,7 @@ export function Buscar() {
       {bands.length > 0 && (
         <Group title="Bands">
           {bands.map((a) => (
-            <Row key={a.id} to={`/buscar/gigs?artistId=${a.id}&artistQuery=${encodeURIComponent(a.name)}`} title={a.name} sub={a.genre || undefined} />
+            <Row key={a.id} to={`/buscar/gigs?artistId=${a.id}&artistName=${encodeURIComponent(a.name)}`} title={a.name} sub={a.genre || undefined} />
           ))}
         </Group>
       )}
