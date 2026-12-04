@@ -1,5 +1,10 @@
 # Changelog
 
+## Animación del menú móvil (2026-12-04)
+
+- El icono de menú y la X ocupan el mismo sitio: no se mueve, solo se transforma.
+- El panel a pantalla completa se despliega de arriba abajo y los elementos entran en cascada; al cerrar se recoge.
+
 ## Filas sin filetes y hover de bloque (2026-12-04)
 
 - Reseñas: el hover cubre el bloque entero (concierto, autor y texto) con 16 px de padding.

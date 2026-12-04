@@ -11,7 +11,7 @@ function compact(n: number) {
 }
 
 /** Duracion de la apertura y el cierre (la misma que las clases duration-300). */
-const MS = 300
+const MS = 500
 
 /** Pantalla Menu (movil): fondo zinc-950, destinos en titulos de 48 px y contadores de Gigs y Venues. */
 export function Menu({ onClose }: { onClose: () => void }) {
@@ -53,6 +53,9 @@ export function Menu({ onClose }: { onClose: () => void }) {
     }
   }, [])
   const shown = open && !closing
+  // Elementos interiores: entran en cascada subiendo; al cerrar salen todos a la vez
+  const item = `transition-[opacity,translate] ease-out motion-reduce:transition-none ${shown ? 'translate-y-0 opacity-100 duration-500' : 'translate-y-6 opacity-0 duration-200'}`
+  const wait = (ms: number) => ({ transitionDelay: shown ? `${ms}ms` : '0ms' })
   const facets = useFacets()
   const me = useCurrentUser().data
   const counts: Record<string, string | null> = {
@@ -62,43 +65,47 @@ export function Menu({ onClose }: { onClose: () => void }) {
   const title =
     'font-[family-name:var(--font-menu)] text-[48px] leading-[48px] font-black tracking-[1px] text-pogo-200 capitalize no-underline hover:no-underline'
   return (
+    <div role="dialog" aria-modal="true" aria-label="Menu" className="md:hidden">
+      {/* Mismo sitio que el icono de la cabecera: no se mueve, solo se transforma */}
+      <button
+        type="button"
+        aria-label="Close menu"
+        autoFocus
+        onClick={close}
+        className="fixed top-3 right-3 z-[60] !border-0 !bg-transparent !p-0 hover:!bg-transparent"
+      >
+        <span className={`block transition-colors duration-500 ${shown ? 'text-pogo-200' : 'text-pogo-900'}`}>
+          <MenuCloseIcon open={shown} />
+        </span>
+      </button>
     <div
-      role="dialog"
       aria-modal="true"
       aria-label="Menu"
-      className={`fixed inset-0 z-50 flex flex-col items-center overflow-y-auto bg-pogo-950 text-pogo-200 transition-opacity duration-300 motion-reduce:transition-none md:hidden ${shown ? 'opacity-100' : 'opacity-0'}`}
+      className={`fixed inset-0 z-50 flex flex-col items-center overflow-y-auto bg-pogo-950 text-pogo-200 transition-[clip-path] duration-500 ease-[cubic-bezier(0.76,0,0.24,1)] motion-reduce:transition-none md:hidden ${shown ? '[clip-path:inset(0_0_0_0)]' : '[clip-path:inset(0_0_100%_0)]'}`}
     >
-      <div className="relative flex h-[96px] shrink-0 w-full max-w-[393px] items-start justify-center pt-[52px]">
+      <div className="relative flex h-14 w-full shrink-0 items-center justify-center">
         <Link to="/" aria-label="Pogo, home" className="text-pogo-200 no-underline hover:no-underline">
           <Logo />
         </Link>
-        <button
-          type="button"
-          aria-label="Close menu"
-          autoFocus
-          onClick={close}
-          // Sale desde la posicion del icono de la cabecera y baja a la del Figma mientras se convierte en X
-          className={`absolute top-12 right-4 !border-0 !bg-transparent !p-0 !text-pogo-200 transition-transform duration-300 ease-out hover:!bg-transparent motion-reduce:transition-none ${shown ? '' : 'translate-x-1 -translate-y-9'}`}
-        >
-          <MenuCloseIcon open={shown} />
-        </button>
       </div>
       <nav aria-label="Menu" className="flex flex-1 flex-col items-center justify-center gap-[46px] pb-5">
-        {MENU_ITEMS.map((m) => (
-          <Link key={m.to} to={m.to} onClick={onClose} className={`${title} relative block`}>
+        {MENU_ITEMS.map((m, i) => (
+          <div key={m.to} className={item} style={wait(180 + i * 80)}>
+          <Link to={m.to} onClick={onClose} className={`${title} relative block`}>
             {m.label}
             {/* Contador en absoluto: no afecta a la alineacion ni a la altura del elemento */}
             {m.count && counts[m.count] && (
               <span
-                className={`absolute top-0 left-full ml-1 font-sans text-[16px] leading-4 font-semibold tracking-normal whitespace-nowrap text-pogo-300 transition-[opacity,translate] duration-500 ease-out motion-reduce:transition-none ${shown ? 'translate-y-0 opacity-100 delay-200' : 'translate-y-[10px] opacity-0'}`}
+                className={`absolute top-0 left-full ml-1 font-sans text-[16px] leading-4 font-semibold tracking-normal whitespace-nowrap text-pogo-300 transition-[opacity,translate] duration-500 ease-out motion-reduce:transition-none ${shown ? 'translate-y-0 opacity-100 delay-500' : 'translate-y-[10px] opacity-0'}`}
               >
                 {counts[m.count]}
               </span>
             )}
           </Link>
+          </div>
         ))}
       </nav>
-      <div className="flex w-full max-w-[393px] items-center justify-between px-4 pb-6">
+      <div className={`flex w-full max-w-[393px] items-center justify-between px-4 pb-6 ${item}`} style={wait(420)}>
         {me && (
           <Link
             to="/perfil"
@@ -120,6 +127,7 @@ export function Menu({ onClose }: { onClose: () => void }) {
           Settings
         </Link>
       </div>
+    </div>
     </div>
   )
 }
