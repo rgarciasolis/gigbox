@@ -1,5 +1,9 @@
 # Changelog
 
+## Fuente del menú móvil (2026-12-04)
+
+- Se añade ES Klarheit Plakat (versión TRIAL aportada) en `public/fonts` y el menú móvil la usa en los títulos. Antes de publicar hay que cambiarla por la licencia completa.
+
 ## Menú móvil según el Figma (2026-12-04)
 
 - Menú abierto con Gigs, Venues y Community; el contador de Gigs y Venues va en posición absoluta, así no altera la alineación ni la altura de cada elemento.

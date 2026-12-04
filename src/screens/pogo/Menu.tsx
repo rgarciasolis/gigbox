@@ -41,7 +41,7 @@ export function Menu() {
             {m.label}
             {/* Contador en absoluto: no afecta a la alineacion ni a la altura del elemento */}
             {m.count && counts[m.count] && (
-              <span className="absolute top-0 left-full ml-1 text-[16px] leading-4 font-semibold tracking-normal whitespace-nowrap text-pogo-300">
+              <span className="absolute top-0 left-full ml-1 font-sans text-[16px] leading-4 font-semibold tracking-normal whitespace-nowrap text-pogo-300">
                 {counts[m.count]}
               </span>
             )}

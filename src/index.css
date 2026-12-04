@@ -42,14 +42,14 @@
   font-family: var(--font-sans);
 }
 
-/* ES Klarheit Plakat (titulos del menu movil). En el Figma es una version TRIAL: la licencia y el archivo
-   los aporta Rodrigo en public/fonts/ES-Klarheit-Plakat.woff2. Mientras no exista, el menu usa la del sistema en negrita. */
+/* ES Klarheit Plakat (titulos del menu movil). Es la version TRIAL del Figma: antes de publicar hay que
+   sustituir public/fonts/ES-Klarheit-Plakat.ttf por la licencia completa. */
 @font-face {
   font-family: 'ES Klarheit Plakat';
   src:
     local('ES Klarheit Plakat'),
     local('ESKlarheitPlakat-Poster'),
-    url('/fonts/ES-Klarheit-Plakat.woff2') format('woff2');
+    url('/fonts/ES-Klarheit-Plakat.ttf') format('truetype');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
