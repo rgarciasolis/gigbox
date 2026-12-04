@@ -9,7 +9,7 @@ function Group({ title, children }: { title: string; children: React.ReactNode }
   return (
     <section className="mt-8">
       <h2 className="m-0 border-0 p-0 text-[12px] leading-3 font-semibold tracking-[0.1px] text-pogo-500 uppercase">{title}</h2>
-      <ul className="m-0 mt-3 flex list-none flex-col gap-2 p-0">{children}</ul>
+      <ul className="enter-rows m-0 mt-3 flex list-none flex-col gap-2 p-0">{children}</ul>
     </section>
   )
 }

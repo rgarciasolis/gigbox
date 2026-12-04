@@ -17,7 +17,7 @@ function Lista({ userId }: { userId: string }) {
         p.recentActivity.length === 0 ? (
           <Empty>No activity yet.</Empty>
         ) : (
-          <ul className="m-0 flex list-none flex-col gap-4 p-0">
+          <ul className="enter-rows m-0 flex list-none flex-col gap-4 p-0">
             {p.recentActivity.map((a) => (
               <li key={a.activity.id} className="text-[16px]">
                 {a.activity.type === 'wishlist_add' ? 'Going to' : a.activity.type === 'review' ? 'Reviewed' : 'Went to'}{' '}

@@ -315,7 +315,7 @@ export function BuscarGigs() {
                   {list.length} gigs
                 </p>
                 {chipsEl}
-                <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
+                <ul className="enter-rows m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
                   {list.slice(0, visible).map((s) => (
                     <GigItem key={s.gig.id} s={s} />
                   ))}
@@ -340,7 +340,7 @@ export function BuscarGigs() {
               <EmptyNote>You haven't searched for anything yet.</EmptyNote>
             ) : (
               <>
-                <ul className="m-0 list-none p-0">
+                <ul className="enter-rows m-0 list-none p-0">
                   {recent.map((r) => (
                     <li key={r.label} className="m-0 list-none">
                       <button type="button" className={searchRow} onClick={() => apply(r)}>
@@ -369,7 +369,7 @@ export function BuscarGigs() {
             {!popular.data || popular.data.length === 0 ? (
               <EmptyNote>No popular searches in your city yet.</EmptyNote>
             ) : (
-              <ol className="m-0 list-none p-0">
+              <ol className="enter-rows m-0 list-none p-0">
                 {popular.data.map((p, i) => (
                   <li key={p.artist.id} className="m-0 list-none">
                     <button

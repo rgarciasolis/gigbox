@@ -76,7 +76,7 @@ export function Ficha() {
           <PanelRule className="!my-8" />
           <div className="[&>h2]:!mt-0">
             <h2>Your actions</h2>
-            <div className="flex flex-wrap items-center gap-2 md:gap-4">
+            <div className="enter flex flex-wrap items-center gap-2 md:gap-4">
               <GoingButton gig={d} />
               <LikeButton gig={d} />
               {d.isPast && <AttendedToggle d={d} />}
@@ -91,7 +91,7 @@ export function Ficha() {
             {d.contacts.length === 0 ? (
               <Empty>None of your friends {d.isPast ? 'went' : 'have it in their wishlist'}.</Empty>
             ) : (
-              <ul className="m-0 flex list-none flex-col gap-2 p-0 text-[16px]">
+              <ul className="enter-rows m-0 flex list-none flex-col gap-2 p-0 text-[16px]">
                 {d.contacts.map((c) => (
                   <li key={c.user.id}>
                     <UserLink user={c.user} />
@@ -106,7 +106,7 @@ export function Ficha() {
           {d.reviews.length === 0 ? (
             <Empty>No reviews yet.</Empty>
           ) : (
-            <ul className="m-0 flex list-none flex-col gap-10 p-0 md:gap-8">
+            <ul className="enter-rows m-0 flex list-none flex-col gap-10 p-0 md:gap-8">
               {d.reviews.map((r) => (
                 <ReviewCard key={r.attendance.id} r={r} hideGig />
               ))}
@@ -180,7 +180,7 @@ function AttendanceForm({ d }: { d: GigDetail }) {
   const patch = (p: Parameters<typeof update.mutate>[0]['patch']) => update.mutate({ gigId: d.gig.id, patch: p })
 
   return (
-    <div className="box">
+    <div className="box enter">
       <label htmlFor="rating">Your rating</label>
       <select
         id="rating"
@@ -297,7 +297,7 @@ function ListsPicker({ d }: { d: GigDetail }) {
           const available = all.filter((l) => !d.myListIds.includes(l.id))
           return (
             <>
-              <div className="row">
+              <div className="row enter">
                 <select id="list" aria-label="Lista" value={listId} onChange={(e) => setListId(e.target.value)}>
                   <option value="">Pick a list</option>
                   {available.map((l) => (
@@ -317,7 +317,7 @@ function ListsPicker({ d }: { d: GigDetail }) {
                 </button>
               </div>
               {inLists.length > 0 && (
-                <ul>
+                <ul className="enter-rows">
                   {inLists.map((l) => (
                     <li key={l.id}>
                       In <Link to={`/listas/${l.id}`}>{l.title}</Link>{' '}

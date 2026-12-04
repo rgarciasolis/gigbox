@@ -56,7 +56,7 @@ function RadiusSetting() {
   return (
     <Async query={q}>
       {(s) => (
-        <div className="box">
+        <div className="box enter">
           <h3 id="radius-label" className="m-0 mb-3 text-[12px] leading-3 font-semibold tracking-[0.1px] text-pogo-400 uppercase">
             Artist alert radius
           </h3>
@@ -99,7 +99,7 @@ function ProfileForm({ user }: { user: User }) {
   const [saved, setSaved] = useState(false)
   return (
     <form
-      className="box"
+      className="box enter"
       onSubmit={(e) => {
         e.preventDefault()
         setSaved(false)

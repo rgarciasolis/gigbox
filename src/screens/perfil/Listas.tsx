@@ -18,7 +18,7 @@ export function Listas() {
   return (
     <div>
       <form
-        className="box"
+        className="box enter"
         onSubmit={(e) => {
           e.preventDefault()
           if (!title.trim()) return

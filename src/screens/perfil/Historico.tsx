@@ -70,7 +70,7 @@ export function Historico() {
         <>
           <PanelRule />
           <Section title="Your reviews" arrow={false}>
-            <ul className="m-0 flex list-none flex-col gap-10 p-0 md:gap-2">
+            <ul className="enter-rows m-0 flex list-none flex-col gap-10 p-0 md:gap-2">
               {reviews.data!.map((r) => (
                 <ReviewItem
                   key={r.attendance.id}

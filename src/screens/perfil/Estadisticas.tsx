@@ -14,7 +14,7 @@ export function Estadisticas() {
       >
         {(s) => (
           <>
-            <p>Your average rating: {formatRating(s.avgRating)}</p>
+            <p className="enter">Your average rating: {formatRating(s.avgRating)}</p>
 
             <h2>Gigs per year</h2>
             <Table head={['Year', 'Gigs']} rows={s.byYear.map((y) => [String(y.year), String(y.count)])} />
@@ -39,7 +39,7 @@ export function Estadisticas() {
 
 function Table({ head, rows }: { head: string[]; rows: string[][] }) {
   return (
-    <table className="w-full border-collapse text-left">
+    <table className="enter w-full border-collapse text-left">
       <thead>
         <tr>
           {head.map((h) => (

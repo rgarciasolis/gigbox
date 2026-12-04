@@ -1,8 +1,9 @@
 # Changelog
 
-## Entrada de los bloques en la Home (2026-12-04)
+## Entrada de los bloques en todas las vistas (2026-12-04)
 
-- Conciertos, reseñas y listas de la Home aparecen con un fundido y 4 px de desplazamiento, en cascada (360 ms, 40 ms entre filas, 200 ms como máximo). Los títulos no se animan. Se desactiva con "reducir movimiento".
+- Listas, filas, calendario, formularios y tablas aparecen con un fundido y 4 px de desplazamiento; las listas, en cascada (500 ms ease-in-out, 70 ms entre filas, 350 ms como máximo). Lo que queda fuera de pantalla entra al hacer scroll, una sola vez, con 20 px como en seven.co.nz.
+- Scroll suave ligero (Lenis) con rueda o trackpad; en táctil se mantiene el nativo. Los títulos no se animan. Se desactiva con "reducir movimiento".
 
 ## Following y Followers (2026-12-04)
 

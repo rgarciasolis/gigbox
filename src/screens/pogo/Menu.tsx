@@ -65,7 +65,7 @@ export function Menu({ onClose }: { onClose: () => void }) {
   const title =
     'font-[family-name:var(--font-menu)] text-[48px] leading-[48px] font-black tracking-[1px] text-pogo-200 capitalize no-underline hover:no-underline'
   return (
-    <div role="dialog" aria-modal="true" aria-label="Menu" className="md:hidden">
+    <div role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent className="md:hidden">
       {/* Mismo sitio que el icono de la cabecera: no se mueve, solo se transforma */}
       <button
         type="button"

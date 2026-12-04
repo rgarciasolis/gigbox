@@ -123,7 +123,7 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
                   ) : p.favorites.length === 0 ? (
                     <EmptyNote>You haven't picked any favorites yet.</EmptyNote>
                   ) : (
-                    <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
+                    <ul className="enter-rows m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
                       {p.favorites.map((s) => (
                         <TextGigRow key={s.gig.id} s={s} />
                       ))}
@@ -146,7 +146,7 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
                   {p.latest.length === 0 ? (
                     <EmptyNote>You haven't logged any gigs yet.</EmptyNote>
                   ) : (
-                    <ul className="m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
+                    <ul className="enter-rows m-0 flex list-none flex-col gap-6 p-0 md:gap-2">
                       {p.latest.map((s) => (
                         <TextGigRow key={s.gig.id} s={s} chevron />
                       ))}
@@ -170,7 +170,7 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
                   {p.recentActivity.length === 0 ? (
                     <EmptyNote>No activity yet.</EmptyNote>
                   ) : (
-                    <ul className="m-0 list-none p-0">
+                    <ul className="enter-rows m-0 list-none p-0">
                       {p.recentActivity.slice(0, 10).map((a) => (
                         <ActivityRow
                           key={a.activity.id}

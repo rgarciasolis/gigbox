@@ -13,7 +13,7 @@ export function Suscripcion() {
       <h1>Subscription</h1>
       <Async query={q}>
         {(s) => (
-          <div className="box">
+          <div className="box enter">
             <p>
               Current plan: <strong>{s.plus ? 'Plus' : 'Free'}</strong>
             </p>
