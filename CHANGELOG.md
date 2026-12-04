@@ -3,7 +3,7 @@
 ## Animación del menú móvil (2026-12-04)
 
 - El icono de menú y la X ocupan el mismo sitio: no se mueve, solo se transforma.
-- El panel a pantalla completa se despliega de arriba abajo y los elementos entran en cascada; al cerrar se recoge.
+- El panel a pantalla completa entra desde la derecha (como en acuteacute.com) y los elementos le siguen en cascada; al cerrar sale por el mismo lado.
 
 ## Filas sin filetes y hover de bloque (2026-12-04)
 

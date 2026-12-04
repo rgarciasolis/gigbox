@@ -11,7 +11,7 @@ function compact(n: number) {
 }
 
 /** Duracion de la apertura y el cierre (la misma que las clases duration-300). */
-const MS = 500
+const MS = 400
 
 /** Pantalla Menu (movil): fondo zinc-950, destinos en titulos de 48 px y contadores de Gigs y Venues. */
 export function Menu({ onClose }: { onClose: () => void }) {
@@ -53,8 +53,8 @@ export function Menu({ onClose }: { onClose: () => void }) {
     }
   }, [])
   const shown = open && !closing
-  // Elementos interiores: entran en cascada subiendo; al cerrar salen todos a la vez
-  const item = `transition-[opacity,translate] ease-out motion-reduce:transition-none ${shown ? 'translate-y-0 opacity-100 duration-500' : 'translate-y-6 opacity-0 duration-200'}`
+  // Elementos interiores: entran en cascada desde la derecha, detras del panel; al cerrar salen todos a la vez
+  const item = `transition-[opacity,translate] ease-out motion-reduce:transition-none ${shown ? 'translate-x-0 opacity-100 duration-500' : 'translate-x-10 opacity-0 duration-200'}`
   const wait = (ms: number) => ({ transitionDelay: shown ? `${ms}ms` : '0ms' })
   const facets = useFacets()
   const me = useCurrentUser().data
@@ -74,14 +74,14 @@ export function Menu({ onClose }: { onClose: () => void }) {
         onClick={close}
         className="fixed top-3 right-3 z-[60] !border-0 !bg-transparent !p-0 hover:!bg-transparent"
       >
-        <span className={`block transition-colors duration-500 ${shown ? 'text-pogo-200' : 'text-pogo-900'}`}>
+        <span className={`block transition-colors duration-300 ${shown ? 'text-pogo-200' : 'text-pogo-900'}`}>
           <MenuCloseIcon open={shown} />
         </span>
       </button>
     <div
       aria-modal="true"
       aria-label="Menu"
-      className={`fixed inset-0 z-50 flex flex-col items-center overflow-y-auto bg-pogo-950 text-pogo-200 transition-[clip-path] duration-500 ease-[cubic-bezier(0.76,0,0.24,1)] motion-reduce:transition-none md:hidden ${shown ? '[clip-path:inset(0_0_0_0)]' : '[clip-path:inset(0_0_100%_0)]'}`}
+      className={`fixed inset-0 z-50 flex flex-col items-center overflow-y-auto bg-pogo-950 text-pogo-200 transition-[translate] duration-[400ms] ease-in-out motion-reduce:transition-none md:hidden ${shown ? 'translate-x-0' : 'translate-x-full'}`}
     >
       <div className="relative flex h-14 w-full shrink-0 items-center justify-center">
         <Link to="/" aria-label="Pogo, home" className="text-pogo-200 no-underline hover:no-underline">
