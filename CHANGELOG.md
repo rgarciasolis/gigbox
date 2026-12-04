@@ -1,5 +1,9 @@
 # Changelog
 
+## Following y Followers (2026-12-04)
+
+- Las filas de personas usan el padding de 16 px, radio y separación de las filas de concierto; el botón sigue visible con la fila en hover.
+
 ## Animación del menú móvil (2026-12-04)
 
 - El icono de menú y la X ocupan el mismo sitio: no se mueve, solo se transforma.

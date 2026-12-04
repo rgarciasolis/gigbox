@@ -9,7 +9,6 @@ import {
   GigHead,
   HeartIcon,
   ReviewItem,
-  ROW_HOVER,
   VoyButton,
 } from '@/components/pogo'
 
@@ -250,7 +249,7 @@ export function ReviewCard({
 
 export function UserRow({ s }: { s: UserSummary }) {
   return (
-    <li className={`${ROW_HOVER} m-0 flex list-none items-center gap-4`}>
+    <li className={`${CONCERT_ROW} m-0 flex list-none items-center gap-4 md:[&:hover>button:not(:hover)]:!bg-pogo-700`}>
       <Link
         to={`/u/${s.user.id}`}
         className="flex min-w-0 flex-1 items-center gap-4 no-underline hover:no-underline"
