@@ -1,5 +1,12 @@
 # Changelog
 
+## Menú animado, búsqueda por artista y fechas en iOS (2026-12-04)
+
+- El menú móvil es una capa a pantalla completa: aparece con fundido, el icono se transforma en la X y los contadores entran de 0 a 100 de opacidad con 10 px de desplazamiento. Desaparece la ruta `/menu` y la franja clara superior.
+- El icono de Activity pasa de 2 px a 1,25 px, como el resto (la forma queda pendiente del Figma).
+- Al elegir un artista en la búsqueda rápida o en "Most searched", el buscador de Gigs rellena el campo y muestra el chip.
+- Campos de fecha: texto "From" / "To" visible en iOS, mismo alto que los demás y con flecha.
+
 ## Fuente del menú móvil (2026-12-04)
 
 - Se añade ES Klarheit Plakat (versión TRIAL aportada) en `public/fonts` y el menú móvil la usa en los títulos. Antes de publicar hay que cambiarla por la licencia completa.

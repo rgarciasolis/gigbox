@@ -1,8 +1,9 @@
-import { lazy, Suspense } from 'react'
-import { Link, NavLink, Outlet } from 'react-router-dom'
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react'
+import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { Avatar } from '@/components/ui'
 import { useCurrentUser, useUnreadCount } from '@/queries'
 import { BellIcon, Dot, MenuIcon, SearchIcon } from '@/components/pogo'
+import { Menu } from '@/screens/pogo/Menu'
 
 // Selector de datos (reales/dummy) del adaptador mock; se carga aparte y solo existe en modo mock.
 const DatasetSwitch = lazy(() => import('@/data/mock/DatasetSwitch'))
@@ -45,8 +46,12 @@ export function Logo({ className = '' }: { className?: string }) {
 export function Layout() {
   const hasUnread = useHasUnread()
   const me = useCurrentUser().data
+  const [menuOpen, setMenuOpen] = useState(false)
+  const closeMenu = useCallback(() => setMenuOpen(false), [])
+  const { key } = useLocation()
+  useEffect(closeMenu, [key, closeMenu])
   return (
-    <div className="flex min-h-dvh flex-col">
+    <div className="flex min-h-dvh flex-col bg-pogo-50">
       <header className="sticky top-0 z-20 bg-pogo-50">
         <div className="mx-auto flex h-14 max-w-[1120px] items-center justify-between px-4 md:h-24 md:max-w-[1256px]">
           <Link to="/" aria-label="Pogo, home" className="text-pogo-900 no-underline hover:no-underline">
@@ -92,12 +97,19 @@ export function Layout() {
                 </NavLink>
               ))}
             </div>
-            <Link to="/menu" aria-label="Menu" className="text-pogo-900 md:hidden">
+            <button
+              type="button"
+              aria-label="Menu"
+              aria-expanded={menuOpen}
+              onClick={() => setMenuOpen(true)}
+              className="!border-0 !bg-transparent !p-0 !text-pogo-900 md:hidden"
+            >
               <MenuIcon />
-            </Link>
+            </button>
           </nav>
         </div>
       </header>
+      {menuOpen && <Menu onClose={closeMenu} />}
       <main className="flex flex-1 flex-col">
         <Outlet />
       </main>

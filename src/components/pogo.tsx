@@ -35,7 +35,7 @@ export const MenuIcon = () => (
 )
 
 export const BellIcon = () => (
-  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+  <svg {...base}>
     <path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
     <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
   </svg>
@@ -115,6 +115,19 @@ export const HeartIcon = ({ filled }: { filled?: boolean }) => (
     <path d="M12 19.5s-7-4.2-7-9.4A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.1c0 5.2-7 9.4-7 9.4Z" />
   </svg>
 )
+
+/** Icono de menu que se transforma en la X de cierre (caja de 32 px). Cerrado calca MenuIcon. */
+export const MenuCloseIcon = ({ open }: { open: boolean }) => {
+  const bar = 'absolute right-2 h-[1.25px] rounded-full bg-current transition-all duration-300 ease-out motion-reduce:transition-none'
+  const cross = '!right-[6px] !top-[15.4px] !w-5'
+  return (
+    <span aria-hidden className="relative block size-8">
+      <span className={`${bar} top-[10.4px] w-[10px] ${open ? `${cross} rotate-45` : ''}`} />
+      <span className={`${bar} top-[15.4px] w-[14px] ${open ? 'opacity-0' : ''}`} />
+      <span className={`${bar} top-[20.4px] w-2 ${open ? `${cross} -rotate-45` : ''}`} />
+    </span>
+  )
+}
 
 export const CloseIcon = () => (
   <svg {...base} width={32} height={32} viewBox="0 0 32 32" strokeWidth={1}>
@@ -658,6 +671,29 @@ const field = 'h-[59px] w-full rounded-lg !border-0 bg-pogo-200 px-4 text-[16px]
 
 export function TextField(props: React.InputHTMLAttributes<HTMLInputElement>) {
   return <input {...props} className={`${field} placeholder:text-pogo-900 ${props.className ?? ''}`} />
+}
+
+/** Fecha: iOS no pinta nada en un campo vacio y lo hace mas alto, asi que el texto y la flecha son propios. */
+export function DateField({ label, ...props }: React.InputHTMLAttributes<HTMLInputElement> & { label: string }) {
+  const empty = !props.value
+  return (
+    <div className="relative min-w-0">
+      <input
+        {...props}
+        type="date"
+        aria-label={label}
+        className={`${field} peer date-field block min-w-0 appearance-none !py-0 !pr-12 ${empty ? 'not-focus:!text-transparent' : ''}`}
+      />
+      {empty && (
+        <span className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-[16px] leading-4 text-pogo-900 peer-focus:hidden">
+          {label}
+        </span>
+      )}
+      <span className="pointer-events-none absolute top-1/2 right-4 -translate-y-1/2 text-pogo-900">
+        <ChevronDown />
+      </span>
+    </div>
+  )
 }
 
 export function SelectField({

@@ -3,7 +3,6 @@ import { Layout } from '@/components/Layout'
 import { CommunityLayout, CommunityLists, CommunityReviews } from '@/screens/pogo/Community'
 import { HomeConcerts, HomeLayout, HomeLists, HomeReviews } from '@/screens/pogo/Home'
 import { Page } from '@/components/pogo'
-import { Menu } from '@/screens/pogo/Menu'
 import { Buscar } from '@/screens/pogo/Buscar'
 import { BuscarVenues } from '@/screens/pogo/BuscarVenues'
 import { BuscarGigs } from '@/screens/pogo/BuscarGigs'
@@ -38,8 +37,6 @@ function NotFound() {
 export function App() {
   return (
     <Routes>
-      {/* Menu a pantalla completa (movil), sin cabecera */}
-      <Route path="menu" element={<Menu />} />
       <Route element={<Layout />}>
         {/* Pantallas con diseno Pogo */}
         <Route element={<HomeLayout />}>
