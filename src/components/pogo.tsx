@@ -347,7 +347,7 @@ function DateColumn({ iso }: { iso: string }) {
 /** "@ The Fillmore (San Francisco)": sala en semibold. */
 function VenueLine({ gig }: { gig: GigSummary }) {
   return (
-    <p className="m-0 truncate text-[12px] text-pogo-400 md:text-[16px] md:leading-4">
+    <p className="m-0 truncate text-[12px] text-pogo-400 md:text-[16px] md:leading-4 md:-my-[2px] md:py-[2px]">
       @ <b className="font-semibold">{gig.venue.name}</b> ({gig.venue.city})
     </p>
   )
@@ -365,11 +365,11 @@ export function GigHead({ s, note, to }: { s: GigSummary; note?: ReactNode; to?:
     >
       <DateColumn iso={s.gig.startsAt} />
       <div className="flex h-[54px] min-w-0 flex-1 flex-col justify-center gap-[2px] md:h-auto md:min-h-[71px] md:gap-2">
-        <p className="m-0 truncate text-[20px] leading-6 text-pogo-100 md:text-[24px] md:leading-6">
+        <p className="m-0 truncate text-[20px] leading-6 text-pogo-100 md:text-[24px] md:leading-6 md:-my-[2px] md:py-[2px]">
           {lineup(s.artists)}
         </p>
         <VenueLine gig={s} />
-        {note && <p className="m-0 truncate text-[10px] leading-3 text-pogo-100 md:text-[14px] md:leading-3">{note}</p>}
+        {note && <p className="m-0 truncate text-[10px] leading-3 text-pogo-100 md:text-[14px] md:leading-3 md:-my-[2px] md:py-[2px]">{note}</p>}
       </div>
     </Link>
   )
