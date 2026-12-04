@@ -194,15 +194,17 @@ export function GigRow({
   s,
   actions,
   note,
+  hideWishlistStatus,
 }: {
   s: GigSummary
   actions?: ReactNode
   note?: ReactNode
+  hideWishlistStatus?: boolean
 }) {
   const status = [
     s.isPast ? `Nota media ${formatRating(s.avgRating)} · ${s.attendeeCount} asistentes` : null,
     s.attendedByMe ? 'Fui' : null,
-    s.inMyWishlist ? 'En tu Wishlist' : null,
+    s.inMyWishlist && !hideWishlistStatus ? 'En tu Wishlist' : null,
     s.likedByMe ? 'Like' : null,
   ].filter(Boolean)
   const line = [note, status.length > 0 ? status.join(' · ') : null].filter(Boolean)

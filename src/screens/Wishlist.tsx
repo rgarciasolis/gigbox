@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { MonthCalendar } from '@/components/MonthCalendar'
 import { Async, Empty, GigList, GigRow, MutationError, Tabs } from '@/components/ui'
+import { VoyButton } from '@/components/pogo'
 import { lineup } from '@/domain/format'
 import type { TicketStatus } from '@/domain/types'
 import {
@@ -100,11 +101,10 @@ export function Wishlist() {
                               <option value="no_ticket">No tengo entrada</option>
                               <option value="has_ticket">Tengo entrada</option>
                             </select>
-                            <button disabled={remove.isPending} onClick={() => remove.mutate(e.gig.gig.id)}>
-                              Quitar
-                            </button>
+                            <VoyButton gig={e.gig} variant="badge" />
                           </>
                         }
+                        hideWishlistStatus
                       />
                     ))}
                   </GigList>

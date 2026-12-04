@@ -1,5 +1,10 @@
 # Changelog
 
+## Wishlist sin redundancias y botón Buscar (2026-12-04)
+
+- En "Próximos" de la Wishlist desaparecen el texto "En tu Wishlist" y el botón "Quitar": cada concierto muestra el check "Wishlist" del listado de la Home, que al pulsarlo lo quita.
+- Botón Buscar del buscador de gigs: texto claro y, al pasar el ratón, fondo lima con texto oscuro.
+
 ## Textos sin cortar y Like con corazón (2026-12-04)
 
 - Artista, sala y "quién lo añadió" de la fila de concierto en escritorio ya no recortan las descendentes (g, q, y) ni las mayúsculas: 2 px de aire arriba y abajo dentro del `truncate`, sin cambiar la altura de la fila.
