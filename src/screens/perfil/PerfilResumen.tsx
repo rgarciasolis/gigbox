@@ -8,7 +8,7 @@ import {
   EmptyNote,
   GearIcon,
   Light,
-  ListRow,
+  ListRow, ROW_LIST,
   PanelRule,
   Section,
   Stat,
@@ -158,7 +158,7 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
                   {!lists.data || lists.data.length === 0 ? (
                     <EmptyNote>You don't have any lists yet.</EmptyNote>
                   ) : (
-                    <ul className="m-0 list-none p-0">
+                    <ul className={ROW_LIST}>
                       {lists.data.map((l) => (
                         <ListRow key={l.id} to={`/listas/${l.id}`} title={l.title} count={l.items.length} />
                       ))}

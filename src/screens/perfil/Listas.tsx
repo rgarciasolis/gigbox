@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { TicketCheck } from '@/components/pogo'
+import { CONCERT_ROW, ROW_LIST, TicketCheck } from '@/components/pogo'
 import { Async, MutationError } from '@/components/ui'
 import { useCreateList, useDeleteList, useLists, useUpdateList } from '@/queries'
 
@@ -51,9 +51,9 @@ export function Listas() {
       <div className="mt-3">
         <Async query={q} isEmpty={(d) => d.length === 0} empty="You don't have any lists yet.">
           {(lists) => (
-            <ul className="m-0 list-none p-0">
+            <ul className={ROW_LIST}>
               {lists.map((l) => (
-                <li key={l.id} className="border-b border-pogo-700 py-3">
+                <li key={l.id} className={`${CONCERT_ROW} m-0 list-none [&_.row_button:not(:hover)]:!bg-pogo-700`}>
                   {editing === l.id ? (
                     <div className="row">
                       <input value={editTitle} onChange={(e) => setEditTitle(e.target.value)} />

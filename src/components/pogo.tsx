@@ -370,6 +370,9 @@ export const ROW_HOVER =
 export const CONCERT_ROW =
   'group md:rounded-xl md:p-4 md:transition-colors md:hover:bg-pogo-900 md:focus-within:bg-pogo-900'
 
+/** Lista de filas sin filetes: 24 px entre filas en movil y 8 en escritorio, como las de concierto. */
+export const ROW_LIST = 'm-0 flex list-none flex-col gap-6 p-0 md:gap-2'
+
 const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC']
 
 /** "Elena Ruiz" -> "Elena R." */
@@ -586,15 +589,15 @@ export function ReviewItem({ r, footer, hideGig }: { r: ReviewView; footer?: Rea
     </button>
   )
   return (
-    <li className="m-0 flex list-none flex-col gap-4 md:gap-0">
+    <li className={`m-0 flex list-none flex-col gap-4 ${hideGig ? 'md:gap-0' : CONCERT_ROW}`}>
       {!hideGig && (
-        <div className={`${CONCERT_ROW} flex items-center justify-between md:gap-4`}>
+        <div className="flex items-center justify-between md:gap-4">
           <GigHead s={r.gig} />
           {heart('hidden md:flex')}
         </div>
       )}
       <div
-        className={`flex flex-col gap-2 text-[14px] leading-[19px] ${hideGig ? 'md:gap-4' : 'md:gap-2 md:pr-4 md:pb-4 md:pl-[109px]'}`}
+        className={`flex flex-col gap-2 text-[14px] leading-[19px] ${hideGig ? 'md:gap-4' : 'md:gap-2 md:pl-[93px]'}`}
       >
         <Link
           to={`/u/${r.user.id}`}
@@ -640,21 +643,19 @@ export function TextGigRow({ s, chevron }: { s: GigSummary; chevron?: boolean })
   )
 }
 
-/** Fila de lista con filetes arriba y abajo: titulo, "32 conciertos" y flecha. */
+/** Fila de lista: titulo, "32 gigs" y flecha. Sin filetes y con el hover de la fila de concierto. */
 export function ListRow({ to, title, count, by }: { to: string; title: string; count: number; by?: string }) {
   return (
-    <li className="m-0 list-none border-t border-pogo-700 last:border-b">
+    <li className="m-0 list-none">
       <Link
         to={to}
-        className={`group flex items-center justify-between px-1 text-pogo-100 no-underline transition-colors hover:no-underline md:rounded-lg md:px-3 md:hover:bg-pogo-900 ${
-          by ? 'min-h-[64px] py-2 md:min-h-[72px]' : 'h-[42px] md:h-[56px]'
-        }`}
+        className={`${CONCERT_ROW} flex items-center justify-between gap-3 text-pogo-100 no-underline hover:no-underline`}
       >
         <span className="flex min-w-0 flex-col gap-1">
           <span className="truncate text-[16px] leading-6 md:text-[20px]">{title}</span>
           {by && <span className="truncate text-[12px] leading-3 text-pogo-400">by {by}</span>}
         </span>
-        <span className="flex items-center gap-2">
+        <span className="flex shrink-0 items-center gap-2">
           <span className="text-[10px] text-pogo-400 md:text-[12px]">
             {count} {count === 1 ? 'gig' : 'gigs'}
           </span>

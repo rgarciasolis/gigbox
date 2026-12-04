@@ -9,15 +9,15 @@ function Group({ title, children }: { title: string; children: React.ReactNode }
   return (
     <section className="mt-8">
       <h2 className="m-0 border-0 p-0 text-[12px] leading-3 font-semibold tracking-[0.1px] text-pogo-500 uppercase">{title}</h2>
-      <ul className="m-0 mt-3 flex list-none flex-col p-0">{children}</ul>
+      <ul className="m-0 mt-3 flex list-none flex-col gap-2 p-0">{children}</ul>
     </section>
   )
 }
 
 function Row({ to, title, sub }: { to: string; title: string; sub?: string }) {
   return (
-    <li className="m-0 border-b border-pogo-200 last:border-b-0">
-      <Link to={to} className="flex items-baseline justify-between gap-4 py-3 text-pogo-900 no-underline hover:no-underline">
+    <li className="m-0">
+      <Link to={to} className="flex items-baseline justify-between gap-4 py-2 text-pogo-900 no-underline transition-colors hover:no-underline md:rounded-xl md:p-4 md:hover:bg-pogo-200">
         <span className="truncate text-[16px] leading-5">{title}</span>
         {sub && <span className="shrink-0 text-[12px] text-pogo-500">{sub}</span>}
       </Link>

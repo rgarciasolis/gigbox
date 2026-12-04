@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { Async } from '@/components/ui'
-import { ChevronRight, DarkPanel, EmptyNote, Light, PageTitle, SelectField } from '@/components/pogo'
+import { CONCERT_ROW, ROW_LIST, ChevronRight, DarkPanel, EmptyNote, Light, PageTitle, SelectField } from '@/components/pogo'
 import { useCurrentUser, useFacets } from '@/queries'
 
 const PAGE = 30
@@ -83,12 +83,12 @@ export function BuscarVenues() {
               <p className="m-0 mb-4 text-[12px] leading-3 font-semibold tracking-[0.1px] text-pogo-400 uppercase">
                 {list.length} {list.length === 1 ? 'venue' : 'venues'}
               </p>
-              <ul className="m-0 list-none p-0">
+              <ul className={ROW_LIST}>
                 {list.slice(0, visible).map((v) => (
-                  <li key={v.id} className="m-0 list-none border-t border-pogo-700 last:border-b">
+                  <li key={v.id} className="m-0 list-none">
                     <Link
                       to={`/salas/${v.id}`}
-                      className="group flex min-h-[64px] items-center justify-between gap-3 px-1 py-2 text-pogo-100 no-underline transition-colors hover:no-underline md:min-h-[72px] md:rounded-lg md:px-3 md:hover:bg-pogo-900"
+                      className={`${CONCERT_ROW} flex items-center justify-between gap-3 text-pogo-100 no-underline hover:no-underline`}
                     >
                       <span className="flex min-w-0 flex-col gap-1">
                         <span className="truncate text-[16px] leading-6 md:text-[20px]">{v.name}</span>
