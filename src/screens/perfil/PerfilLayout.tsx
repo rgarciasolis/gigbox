@@ -8,7 +8,7 @@ import { OwnProfileHeader } from '@/screens/perfil/PerfilResumen'
 const TABS = [
   { to: '/perfil', label: 'Profile', end: true },
   { to: '/perfil/historico', label: 'Diary' },
-  { to: '/perfil/wishlist', label: 'Want to go' },
+  { to: '/perfil/wishlist', label: 'Wishlist' },
   { to: '/perfil/listas', label: 'Lists' },
 ]
 

@@ -124,6 +124,8 @@ export function UserLink({ user }: { user: Pick<User, 'id' | 'displayName'> }) {
 
 export function LikeButton({ gig }: { gig: GigSummary }) {
   const like = useSetLike()
+  // El me gusta acompana a la puntuacion: solo en conciertos pasados a los que fui.
+  if (!gig.isPast || !gig.attendedByMe) return null
   return (
     <button
       type="button"
@@ -194,22 +196,25 @@ export function GigRow({
   actions,
   note,
   hideWishlistStatus,
+  inline,
 }: {
   s: GigSummary
   actions?: ReactNode
   note?: ReactNode
   hideWishlistStatus?: boolean
+  /** Accion de un solo icono: tambien en movil va dentro de la fila, a la derecha. */
+  inline?: boolean
 }) {
   const status = [
     s.isPast ? `Avg rating ${formatRating(s.avgRating)} · ${s.attendeeCount} ${s.attendeeCount === 1 ? 'person' : 'people'} went` : null,
     s.attendedByMe ? 'Went' : null,
     s.inMyWishlist && !hideWishlistStatus ? 'In your wishlist' : null,
-    s.likedByMe ? 'Like' : null,
+    s.likedByMe && s.isPast && s.attendedByMe ? 'Like' : null,
   ].filter(Boolean)
   const line = [note, status.length > 0 ? status.join(' · ') : null].filter(Boolean)
   return (
     <li className={`${CONCERT_ROW} m-0 list-none`}>
-      <div className="flex flex-col gap-3 md:flex-row md:items-center md:gap-4">
+      <div className={inline ? 'flex items-center gap-2 md:gap-4' : 'flex flex-col gap-3 md:flex-row md:items-center md:gap-4'}>
         <GigHead
           s={s}
           note={
@@ -223,7 +228,7 @@ export function GigRow({
               : undefined
           }
         />
-        {actions && <div className="flex flex-wrap items-center gap-2">{actions}</div>}
+        {actions && <div className={`flex flex-wrap items-center gap-2 ${inline ? 'shrink-0 justify-end' : ''}`}>{actions}</div>}
         <ChevronRight className="hidden shrink-0 text-pogo-400 transition-colors group-hover:text-pogo-100 md:ml-0 md:block" />
       </div>
     </li>
