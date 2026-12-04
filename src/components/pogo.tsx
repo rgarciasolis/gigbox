@@ -337,7 +337,7 @@ function DateColumn({ iso }: { iso: string }) {
           {MONTHS[d.getMonth()]}
         </span>
         <span className="text-[14px] leading-[14px] text-pogo-100 md:text-[24px] md:leading-6">{d.getDate()}</span>
-        <span className="text-[12px] leading-3 text-pogo-400 md:text-[14px]">{d.getFullYear()}</span>
+        <span className="text-[12px] leading-3 text-pogo-400 md:text-[14px] md:leading-3">{d.getFullYear()}</span>
       </div>
       <div aria-hidden className="h-[54px] w-px shrink-0 bg-pogo-700 md:mr-6 md:h-[71px]" />
     </>
@@ -347,7 +347,7 @@ function DateColumn({ iso }: { iso: string }) {
 /** "@ The Fillmore (San Francisco)": sala en semibold. */
 function VenueLine({ gig }: { gig: GigSummary }) {
   return (
-    <p className="m-0 truncate text-[12px] text-pogo-400 md:text-[18px] md:leading-6">
+    <p className="m-0 truncate text-[12px] text-pogo-400 md:text-[16px] md:leading-4">
       @ <b className="font-semibold">{gig.venue.name}</b> ({gig.venue.city})
     </p>
   )
@@ -365,11 +365,11 @@ export function GigHead({ s, note, to }: { s: GigSummary; note?: ReactNode; to?:
     >
       <DateColumn iso={s.gig.startsAt} />
       <div className="flex h-[54px] min-w-0 flex-1 flex-col justify-center gap-[2px] md:h-auto md:min-h-[71px] md:gap-2">
-        <p className="m-0 truncate text-[20px] leading-6 text-pogo-100 md:text-[24px] md:leading-8">
+        <p className="m-0 truncate text-[20px] leading-6 text-pogo-100 md:text-[24px] md:leading-6">
           {lineup(s.artists)}
         </p>
         <VenueLine gig={s} />
-        {note && <p className="m-0 truncate text-[10px] leading-3 text-pogo-100 md:text-[16px] md:leading-6">{note}</p>}
+        {note && <p className="m-0 truncate text-[10px] leading-3 text-pogo-100 md:text-[14px] md:leading-3">{note}</p>}
       </div>
     </Link>
   )
