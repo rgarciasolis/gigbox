@@ -7,6 +7,7 @@ import {
   CONCERT_ROW,
   ChevronRight,
   GigHead,
+  HeartIcon,
   ReviewItem,
   ROW_HOVER,
   VoyButton,
@@ -126,12 +127,14 @@ export function LikeButton({ gig }: { gig: GigSummary }) {
   const like = useSetLike()
   return (
     <button
+      type="button"
       aria-pressed={gig.likedByMe}
-      className="!h-[43px] !px-4"
+      aria-label={gig.likedByMe ? 'Quitar like' : 'Like'}
+      className="grid !h-[43px] !w-[43px] place-items-center !rounded-lg !border-0 !bg-transparent !p-0 text-lime hover:!bg-pogo-900 hover:!text-lime"
       disabled={like.isPending}
       onClick={() => like.mutate({ gigId: gig.gig.id, liked: !gig.likedByMe })}
     >
-      {gig.likedByMe ? 'Quitar like' : 'Like'}
+      <HeartIcon filled={gig.likedByMe} />
     </button>
   )
 }

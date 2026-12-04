@@ -1,5 +1,10 @@
 # Changelog
 
+## Textos sin cortar y Like con corazón (2026-12-04)
+
+- Artista, sala y "quién lo añadió" de la fila de concierto en escritorio ya no recortan las descendentes (g, q, y) ni las mayúsculas: 2 px de aire arriba y abajo dentro del `truncate`, sin cambiar la altura de la fila.
+- Like es siempre un corazón lima, vacío o lleno, en la ficha del concierto y en el Diario (antes era un botón con texto "Like" / "Quitar like").
+
 ## Tipografía de la fila de concierto en escritorio (2026-12-04)
 
 - Mes 14/14, día 24/24, año 14/12; artista 24/24, sala y ciudad 16/16, quién lo añadió 14/12 (tamaño/alto de línea). El móvil no cambia.
