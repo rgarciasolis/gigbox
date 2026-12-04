@@ -1,10 +1,12 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import { Async, Avatar, FollowButton, MutationError } from '@/components/ui'
 import {
   ActivityRow,
   BackBar,
   DarkPanel,
   EmptyNote,
+  GearIcon,
   Light,
   ListRow,
   PanelRule,
@@ -45,9 +47,20 @@ export function ProfileHeader({ p, mine }: { p: ProfileData; mine: boolean }) {
           <Avatar user={p.user} size={62} />
         </span>
         <div className="flex min-w-0 flex-1 flex-col gap-2 md:flex-row md:items-center md:justify-between md:gap-6">
+          <div className="flex min-w-0 items-center gap-3">
           <p className="m-0 truncate text-[20px] leading-6 font-semibold tracking-[-0.4px] text-pogo-900 md:text-[24px]">
             @{p.user.username}
           </p>
+          {mine && (
+            <Link
+              to="/perfil/ajustes"
+              aria-label="Settings"
+              className="flex shrink-0 text-pogo-500 no-underline transition-colors hover:text-pogo-900 hover:no-underline"
+            >
+              <GearIcon />
+            </Link>
+          )}
+          </div>
           <div className="flex items-center gap-4">
             <Stat value={p.stats.following} label="Following" to={mine ? '/perfil/siguiendo' : undefined} />
             <Stat value={p.stats.followers} label="Followers" to={mine ? '/perfil/seguidores' : undefined} />

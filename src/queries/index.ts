@@ -4,7 +4,7 @@
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { useRepositories } from '@/data'
 import type { AttendanceUpdate } from '@/domain/repositories'
-import type { GigFilters, ID, NotificationTab, TicketStatus } from '@/domain/types'
+import type { CommunityListScope, CommunityReviewScope, GigFilters, ID, NotificationTab, TicketStatus } from '@/domain/types'
 
 // ---------------------------------------------------------------- Lecturas
 
@@ -142,6 +142,16 @@ export function useContactReviews() {
   return useQuery({ queryKey: ['home', 'reviews'], queryFn: () => feed.listContactReviews() })
 }
 
+export function useCommunityReviews(scope: CommunityReviewScope) {
+  const { feed } = useRepositories()
+  return useQuery({ queryKey: ['community', 'reviews', scope], queryFn: () => feed.listCommunityReviews(scope) })
+}
+
+export function useCommunityLists(scope: CommunityListScope) {
+  const { feed } = useRepositories()
+  return useQuery({ queryKey: ['community', 'lists', scope], queryFn: () => feed.listCommunityLists(scope) })
+}
+
 export function useFollowedArtists() {
   const { artistFollows } = useRepositories()
   return useQuery({ queryKey: ['artistFollows', 'mine'], queryFn: () => artistFollows.listMine() })
@@ -205,10 +215,10 @@ export const useSetTicketStatus = () =>
   useAct((r, a: { gigId: ID; status: TicketStatus }) => r.gigslists.setTicketStatus(a.gigId, a.status))
 
 export const useCreateList = () =>
-  useAct((r, a: { title: string; description?: string | null }) => r.gigslists.createList(a))
+  useAct((r, a: { title: string; description?: string | null; isPublic?: boolean }) => r.gigslists.createList(a))
 export const useUpdateList = () =>
-  useAct((r, a: { id: ID; title?: string; description?: string | null }) =>
-    r.gigslists.updateList(a.id, { title: a.title, description: a.description }),
+  useAct((r, a: { id: ID; title?: string; description?: string | null; isPublic?: boolean }) =>
+    r.gigslists.updateList(a.id, { title: a.title, description: a.description, isPublic: a.isPublic }),
   )
 export const useDeleteList = () => useAct((r, id: ID) => r.gigslists.deleteList(id))
 export const useAddToList = () =>

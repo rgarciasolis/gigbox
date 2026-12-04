@@ -1,5 +1,13 @@
 # Changelog
 
+## Community, campana de Activity y Settings en el perfil (2026-12-04)
+
+- Nueva sección principal **Community** (cabecera y menú) con pestañas **Reviews** y **Lists**. Reviews: Friends / Popular (popular = las más votadas de todo el sitio). Lists: Friends / Your city. El filtro vive en la URL (`?filter=`).
+- Los "ver más" de la Home (reviews y listas) abren Community con el filtro ya elegido. `/actividad/resenas` redirige a Community.
+- Activity pasa a una campana en la cabecera (con el punto lima si hay novedades) y Settings a un engranaje junto al usuario en el perfil. En móvil el menú sigue con todos los destinos hasta tener su diseño.
+- Listas: privadas por defecto; check "Public" al crearlas (y para cambiarlo después). Solo las públicas salen en Community y en los bloques de la Home; una lista privada ajena no se puede abrir. Los datos de ejemplo alternan públicas y privadas.
+- "My reviews" pasa al Diary ("Your reviews", con Edit y Delete); las reseñas de amigos viven en Community.
+
 ## Venues con nº de gigs, radio sin límite y tags con scroll (2026-12-04)
 
 - Venues: bajo la ciudad de cada sala aparece "12 gigs" (o "1 gig").

@@ -69,6 +69,8 @@ export interface Gigslist {
   items: GigslistItem[]
   /** Alta de la lista (las de los datos de ejemplo la derivan de su primer concierto). */
   createdAt?: string
+  /** Publica: aparece en Community para el resto. Por defecto (sin marcar) la lista es privada. */
+  isPublic?: boolean
 }
 
 export interface Tag {
@@ -304,6 +306,10 @@ export interface ListSummary {
   /** Fecha de alta (la de la lista o, si no la tiene, la de su primer concierto). */
   createdAt: string
 }
+
+/** Community: filtros de cada pestana. Reviews: contactos o populares (todo el sitio). Lists: contactos o tu ciudad. */
+export type CommunityReviewScope = 'friends' | 'popular'
+export type CommunityListScope = 'friends' | 'city'
 
 /** Busqueda frecuente en una ciudad: artista y numero de busquedas. */
 export interface PopularSearch {

@@ -129,7 +129,7 @@ export function HomeReviews() {
   const f = useFeed()
   return (
     <div>
-      <Section title="Latest reviews added by your friends" to="/actividad/resenas">
+      <Section title="Latest reviews added by your friends" to="/community/reviews?filter=friends">
         {!f.hasContacts ? (
           <EmptyNote>
             You're not following anyone yet. <Link to="/buscar">Find people</Link>
@@ -145,7 +145,7 @@ export function HomeReviews() {
         )}
       </Section>
       <PanelRule roomy />
-      <Section title="Popular reviews" to="/actividad/resenas">
+      <Section title="Popular reviews" to="/community/reviews?filter=popular">
         {f.popularReviews.length === 0 ? (
           <EmptyNote>No reviews yet.</EmptyNote>
         ) : (
@@ -164,7 +164,7 @@ export function HomeLists() {
   const f = useFeed()
   return (
     <div>
-      <Section title="Latest lists by your friends" arrow={false} gap="gap-0">
+      <Section title="Latest lists by your friends" to="/community/lists?filter=friends" gap="gap-0">
         {!f.hasContacts ? (
           <EmptyNote>
             You're not following anyone yet. <Link to="/buscar">Find people</Link>
@@ -180,7 +180,7 @@ export function HomeLists() {
         )}
       </Section>
       <PanelRule />
-      <Section title="Latest lists in your city" arrow={false} gap="gap-0">
+      <Section title="Latest lists in your city" to="/community/lists?filter=city" gap="gap-0">
         {f.cityLists.length === 0 ? (
           <EmptyNote>No new lists in your city.</EmptyNote>
         ) : (

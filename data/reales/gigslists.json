@@ -125,7 +125,8 @@
     "addedMinOffset": -57256,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": true
  },
  {
   "id": "60808036-abb5-445b-9282-f444f34399d2",
@@ -149,7 +150,8 @@
     "addedMinOffset": -150595,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": false
  },
  {
   "id": "5b112fd3-e17e-40bc-b08c-847841965e04",
@@ -188,7 +190,8 @@
     "addedMinOffset": -69310,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": true
  },
  {
   "id": "6debe391-bf31-498a-b792-c883d24a353f",
@@ -285,7 +288,8 @@
     "addedMinOffset": -34965,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": false
  },
  {
   "id": "d8c64fba-1746-4d90-abb0-d6a047c20a03",
@@ -383,7 +387,8 @@
     "addedMinOffset": -62329,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": true
  },
  {
   "id": "704cb73d-9500-4ce9-8947-d95a68066423",
@@ -491,7 +496,8 @@
     "addedMinOffset": -110075,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": false
  },
  {
   "id": "620f242e-d0bf-4ed5-8339-e33b03ef4fd7",
@@ -525,7 +531,8 @@
     "addedMinOffset": -120630,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": true
  },
  {
   "id": "c6fc06c4-47cd-4505-88ba-79852fc92bb0",
@@ -598,7 +605,8 @@
     "addedMinOffset": -33227,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": false
  },
  {
   "id": "54c06f0c-1cfd-470f-98cf-b2fd220edb00",
@@ -622,7 +630,8 @@
     "addedMinOffset": -41458,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": true
  },
  {
   "id": "3570d191-23cb-4bf8-a830-c3e503a6972d",
@@ -740,7 +749,8 @@
     "addedMinOffset": -165132,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": false
  },
  {
   "id": "18cce054-f819-42c6-9670-207ce9c3f7b8",
@@ -857,7 +867,8 @@
     "addedMinOffset": -148495,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": true
  },
  {
   "id": "cd9c2787-88eb-4acb-a5ef-a9d1c4dc701d",
@@ -881,7 +892,8 @@
     "addedMinOffset": -108213,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": false
  },
  {
   "id": "6fe31455-4fe9-4f4c-bdc9-b8633ccf3119",
@@ -979,7 +991,8 @@
     "addedMinOffset": -6943,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": true
  },
  {
   "id": "855ef097-e139-414b-94d4-c4a13e3fd06d",
@@ -1023,7 +1036,8 @@
     "addedMinOffset": -117506,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": false
  },
  {
   "id": "0b4769a9-d975-410e-acea-3c3a0d75d7e6",
@@ -1239,7 +1253,8 @@
     "addedMinOffset": -145604,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": true
  },
  {
   "id": "721bff1a-948f-4f4d-b67c-813a75d3576b",
@@ -1385,7 +1400,8 @@
     "addedMinOffset": -12528,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": false
  },
  {
   "id": "00d74dbe-0fa2-487e-a01e-b99f7cca2fb5",
@@ -1434,7 +1450,8 @@
     "addedMinOffset": -133976,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": true
  },
  {
   "id": "2ea5b18e-d8c2-48e7-83bd-d63265f4115f",
@@ -1537,7 +1554,8 @@
     "addedMinOffset": -97761,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": false
  },
  {
   "id": "1defc6b8-cee5-4576-942b-b4bb02abc011",
@@ -1684,7 +1702,8 @@
     "addedMinOffset": -151221,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": true
  },
  {
   "id": "46490d2c-a3f9-4007-9943-5e09b6584c4e",
@@ -1718,7 +1737,8 @@
     "addedMinOffset": -53407,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": false
  },
  {
   "id": "15887b43-c59c-4cf5-a10a-3c8cc8bf821a",
@@ -1943,7 +1963,8 @@
     "addedMinOffset": -26768,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": true
  },
  {
   "id": "c46f1763-213a-43f6-9501-728af8bf7e48",
@@ -2041,7 +2062,8 @@
     "addedMinOffset": -97336,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": false
  },
  {
   "id": "fdb0debb-f86c-41e8-9eaa-99ce6897c6a0",
@@ -2085,7 +2107,8 @@
     "addedMinOffset": -32914,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": true
  },
  {
   "id": "893db8ff-a1ea-4cb6-bec5-b178adc5857d",
@@ -2291,7 +2314,8 @@
     "addedMinOffset": -20040,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": false
  },
  {
   "id": "f162c7d0-4a9d-45a6-8098-8320c636af15",
@@ -2384,7 +2408,8 @@
     "addedMinOffset": -35701,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": true
  },
  {
   "id": "5b066a2b-4505-4807-8a2a-d77df62a723c",
@@ -2408,7 +2433,8 @@
     "addedMinOffset": -14589,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": false
  },
  {
   "id": "4d72a74a-5f36-42ca-92c3-e1a975304535",
@@ -2476,7 +2502,8 @@
     "addedMinOffset": -81916,
     "ticketStatus": "no_ticket"
    }
-  ]
+  ],
+  "isPublic": true
  },
  {
   "id": "d1e92a36-ef5e-4b9e-bbab-cd283a0a5585",

@@ -65,6 +65,7 @@ export const gigslistRepository: GigslistRepository = {
     call((): ListDetail => {
       const list = state.gigslists.find((l) => l.id === id && l.kind === 'custom')
       if (!list) throw new Error('Lista no encontrada')
+      if (list.userId !== ME_ID && !list.isPublic) throw new Error('Esa lista es privada')
       const owner = list.userId === ME_ID ? me() : userById.get(list.userId)!
       return { list, entries: entriesOf(list), owner }
     }),
@@ -76,6 +77,7 @@ export const gigslistRepository: GigslistRepository = {
       const list: Gigslist = {
         id: newId(), userId: ME_ID, kind: 'custom', title,
         description: input.description?.trim() || null, items: [], createdAt: nowIso(),
+        isPublic: input.isPublic === true,
       }
       state.gigslists.push(list)
       persist()
@@ -90,6 +92,7 @@ export const gigslistRepository: GigslistRepository = {
         list.title = patch.title.trim()
       }
       if (patch.description !== undefined) list.description = patch.description?.trim() || null
+      if (patch.isPublic !== undefined) list.isPublic = patch.isPublic
       persist()
       return list
     }),

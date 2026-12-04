@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import { TicketCheck } from '@/components/pogo'
 import { Async, MutationError } from '@/components/ui'
 import { useCreateList, useDeleteList, useLists, useUpdateList } from '@/queries'
 
@@ -10,6 +11,7 @@ export function Listas() {
   const del = useDeleteList()
   const [title, setTitle] = useState('')
   const [description, setDescription] = useState('')
+  const [isPublic, setIsPublic] = useState(false)
   const [editing, setEditing] = useState<string | null>(null)
   const [editTitle, setEditTitle] = useState('')
 
@@ -21,11 +23,12 @@ export function Listas() {
           e.preventDefault()
           if (!title.trim()) return
           create.mutate(
-            { title: title.trim(), description: description.trim() || null },
+            { title: title.trim(), description: description.trim() || null, isPublic },
             {
               onSuccess: () => {
                 setTitle('')
                 setDescription('')
+                setIsPublic(false)
               },
             },
           )
@@ -35,6 +38,10 @@ export function Listas() {
         <input id="title" value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Title" />
         <label htmlFor="desc">Description (optional)</label>
         <input id="desc" value={description} onChange={(e) => setDescription(e.target.value)} />
+        <div className="mt-3">
+          <TicketCheck on={isPublic} onChange={setIsPublic} label="Public" />
+        </div>
+        <p className="muted mt-1">Public lists show up in Community. Otherwise only you can see it.</p>
         <button className="mt-2" disabled={!title.trim() || create.isPending}>
           Make list
         </button>
@@ -68,6 +75,14 @@ export function Listas() {
                       </Link>{' '}
                       <span className="muted">({l.items.length} gigs)</span>
                       {l.description && <div className="muted">{l.description}</div>}
+                      <div className="mt-2">
+                        <TicketCheck
+                          on={l.isPublic === true}
+                          disabled={update.isPending}
+                          onChange={(on) => update.mutate({ id: l.id, isPublic: on })}
+                          label="Public"
+                        />
+                      </div>
                       <div className="row mt-2">
                         <button
                           onClick={() => {

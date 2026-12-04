@@ -34,6 +34,20 @@ export const MenuIcon = () => (
   </svg>
 )
 
+export const BellIcon = () => (
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+    <path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
+    <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
+  </svg>
+)
+
+export const GearIcon = () => (
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+    <circle cx="12" cy="12" r="3" />
+    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+  </svg>
+)
+
 export const ChevronRight = ({ className }: { className?: string }) => (
   <svg {...base} className={className}>
     <path d="m9 6 6 6-6 6" />
@@ -72,10 +86,12 @@ export function TicketCheck({
   on,
   disabled,
   onChange,
+  label = 'Got a ticket',
 }: {
   on: boolean
   disabled?: boolean
   onChange: (on: boolean) => void
+  label?: string
 }) {
   return (
     <button
@@ -88,7 +104,7 @@ export function TicketCheck({
       }`}
     >
       <CheckBoxIcon className="text-lime" checked={on} />
-      Got a ticket
+      {label}
     </button>
   )
 }
@@ -693,5 +709,39 @@ export function ActivityRow({ to, verb, title, date }: { to: string; verb: strin
         </span>
       </Link>
     </li>
+  )
+}
+
+/** Filtro de una pestana (Friends / Popular...): botones redondeados como los de radio de Settings. */
+export function FilterPills<T extends string>({
+  value,
+  onChange,
+  options,
+}: {
+  value: T
+  onChange: (v: T) => void
+  options: { value: T; label: string }[]
+}) {
+  return (
+    <div role="group" aria-label="Filter" className="flex flex-wrap gap-2">
+      {options.map((o) => {
+        const on = o.value === value
+        return (
+          <button
+            key={o.value}
+            type="button"
+            aria-pressed={on}
+            onClick={() => onChange(o.value)}
+            className={`!rounded-full !border !px-4 !py-2 !text-[12px] !leading-3 ${
+              on
+                ? '!border-pogo-100 !bg-pogo-100 !text-pogo-900'
+                : '!border-pogo-700 !bg-transparent !text-pogo-100 hover:!bg-pogo-900'
+            }`}
+          >
+            {o.label}
+          </button>
+        )
+      })}
+    </div>
   )
 }

@@ -460,6 +460,7 @@ const attendedByMe = new Set(attendances.filter((a) => a.userId === ME.id).map((
 
 // Wishlist (una por usuario) + listas personales
 const gigslists = []
+let customSeen = 0 // las listas de ejemplo alternan publica/privada (sin tocar el generador aleatorio)
 for (const u of users) {
   const n = u.id === ME.id ? 12 : int(4, 14)
   const items = sample(futureGigs, n).map((g) => ({
@@ -483,6 +484,7 @@ for (const u of users) {
       kind: 'custom',
       title,
       description,
+      isPublic: customSeen++ % 2 === 0,
       items: sample(gigs, int(3, 8)).map((g) => ({ gigId: g.id, addedMinOffset: -int(60, 60 * 24 * 120), ticketStatus: 'no_ticket' })),
     })
   }
