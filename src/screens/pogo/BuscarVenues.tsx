@@ -96,6 +96,9 @@ export function BuscarVenues() {
                           {v.city}
                           {v.country ? `, ${v.country}` : ''}
                         </span>
+                        <span className="text-[12px] leading-3 text-pogo-400">
+                          {facets.data?.venueGigCounts[v.id] ?? 0} {(facets.data?.venueGigCounts[v.id] ?? 0) === 1 ? 'gig' : 'gigs'}
+                        </span>
                       </span>
                       <ChevronRight className="shrink-0 text-pogo-400 transition-colors group-hover:text-pogo-100" />
                     </Link>

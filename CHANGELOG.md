@@ -1,5 +1,11 @@
 # Changelog
 
+## Venues con nº de gigs, radio sin límite y tags con scroll (2026-12-04)
+
+- Venues: bajo la ciudad de cada sala aparece "12 gigs" (o "1 gig").
+- Radio de avisos de artistas: nueva opción "No limit" y el selector pasa a botones del mismo estilo que los chips de tags (sin estilos nuevos).
+- Diary en móvil: los chips de tags ya no se apilan, hacen scroll horizontal.
+
 ## Interfaz en inglés y check de entrada (2026-12-04)
 
 - Toda la interfaz pasa a inglés, con tono corto y directo: Fui → Went, Quitar → Remove, Voy → Going, Seguir → Follow, Buscar → Search, avisos, ajustes, estadísticas, calendario, mensajes vacíos y de error, textos de accesibilidad y panel de desarrollo. Los contenidos (nombres, reseñas, tags, listas) siguen como están.
