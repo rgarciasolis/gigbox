@@ -89,7 +89,9 @@ export function Dot({ className = '' }: { className?: string }) {
 
 /** Zona clara (cabecera de pagina): 16 px de margen y 24 px bajo la cabecera fija. */
 export function Light({ children, className = '' }: { children: ReactNode; className?: string }) {
-  return <div className={`mx-auto w-full max-w-[1120px] px-4 pt-6 md:max-w-[840px] md:pt-8 ${className}`}>{children}</div>
+  return (
+    <div className={`mx-auto w-full max-w-[1120px] px-4 pt-6 md:max-w-[840px] md:pt-8 ${className}`}>{children}</div>
+  )
 }
 
 /** Panel oscuro a todo el ancho. Ocupa el resto de la pantalla. */
@@ -103,7 +105,9 @@ export function DarkPanel({
   className?: string
 }) {
   return (
-    <div className={`pogo-dark mt-6 flex-1 bg-pogo-950 pb-10 text-pogo-100 md:mt-16 md:pb-16 ${pt} md:!pt-10 ${className}`}>
+    <div
+      className={`pogo-dark mt-6 flex-1 bg-pogo-950 pb-10 text-pogo-100 md:mt-16 md:pb-16 ${pt} md:!pt-10 ${className}`}
+    >
       <div className="mx-auto w-full max-w-[1120px] px-4 md:max-w-[840px]">{children}</div>
     </div>
   )
@@ -111,7 +115,11 @@ export function DarkPanel({
 
 /** Titulo de pagina (24/24 semibold). */
 export function PageTitle({ children }: { children: ReactNode }) {
-  return <h1 className="m-0 p-0 text-[24px] leading-6 [overflow-wrap:anywhere] font-semibold tracking-[-0.4px] text-pogo-900 md:text-[48px] md:leading-[48px] md:tracking-[-0.8px]">{children}</h1>
+  return (
+    <h1 className="m-0 p-0 text-[24px] leading-6 [overflow-wrap:anywhere] font-semibold tracking-[-0.4px] text-pogo-900 md:text-[48px] md:leading-[48px] md:tracking-[-0.8px]">
+      {children}
+    </h1>
+  )
 }
 
 /** Cifra con etiqueta: "123 NEW GIGS". */
@@ -187,7 +195,11 @@ export function Page({
       <Light>
         <BackBar parent={parent} />
         <PageTitle>{title}</PageTitle>
-        {meta && <div className="mt-2 flex flex-col gap-2 text-[14px] leading-[19px] text-pogo-900 md:mt-4 md:text-[16px] md:leading-6">{meta}</div>}
+        {meta && (
+          <div className="mt-2 flex flex-col gap-2 text-[14px] leading-[19px] text-pogo-900 md:mt-4 md:text-[16px] md:leading-6">
+            {meta}
+          </div>
+        )}
       </Light>
       <DarkPanel>{children}</DarkPanel>
     </>
@@ -212,7 +224,9 @@ export function PogoTabs({ items }: { items: TabItem[]; variant?: 'wide' | 'tigh
   return (
     <nav
       aria-label="Secciones"
-      style={{ gridTemplateColumns: `repeat(${items.length}, minmax(max-content, 1fr))` }}
+      style={{
+        gridTemplateColumns: `repeat(${items.length}, minmax(max-content, 1fr))`,
+      }}
       className="grid h-10 items-stretch rounded-lg bg-pogo-200 md:h-[43px]"
     >
       {items.map((t) => (
@@ -265,7 +279,7 @@ export function Section({
   arrow,
   children,
   gap = 'gap-6',
-  listTop = 'mt-[10px] md:mt-8',
+  listTop = 'mt-[10px] md:mt-6',
 }: {
   title: string
   to?: string
@@ -297,6 +311,10 @@ export function EmptyNote({ children }: { children: ReactNode }) {
 export const ROW_HOVER =
   'group md:rounded-lg md:py-2 md:transition-colors md:hover:bg-pogo-900 md:focus-within:bg-pogo-900'
 
+/** Fila de concierto (Figma "Latest gigs"): 16 px de padding, radio 12 y fondo zinc-900 al pasar el raton. */
+export const CONCERT_ROW =
+  'group md:rounded-xl md:p-4 md:transition-colors md:hover:bg-pogo-900 md:focus-within:bg-pogo-900'
+
 const MONTHS = ['ENE', 'FEB', 'MAR', 'ABR', 'MAY', 'JUN', 'JUL', 'AGO', 'SEP', 'OCT', 'NOV', 'DIC']
 
 /** "Elena Ruiz" -> "Elena R." */
@@ -312,14 +330,16 @@ function DateColumn({ iso }: { iso: string }) {
   return (
     <>
       <div
-        className="flex h-[54px] shrink-0 flex-col items-center justify-between text-center whitespace-nowrap md:h-[71px] md:w-20"
+        className="flex h-[54px] shrink-0 flex-col items-center justify-between text-center whitespace-nowrap md:h-[71px] md:w-[68px]"
         aria-label={d.toLocaleDateString('es-ES')}
       >
-        <span className="text-[12px] leading-3 text-pogo-400 md:text-[14px] md:leading-[14px]">{MONTHS[d.getMonth()]}</span>
+        <span className="text-[12px] leading-3 text-pogo-400 md:text-[14px] md:leading-[14px]">
+          {MONTHS[d.getMonth()]}
+        </span>
         <span className="text-[14px] leading-[14px] text-pogo-100 md:text-[24px] md:leading-6">{d.getDate()}</span>
         <span className="text-[12px] leading-3 text-pogo-400 md:text-[14px]">{d.getFullYear()}</span>
       </div>
-      <div aria-hidden className="h-[54px] w-px shrink-0 bg-pogo-700 md:h-[71px]" />
+      <div aria-hidden className="h-[54px] w-px shrink-0 bg-pogo-700 md:mr-6 md:h-[71px]" />
     </>
   )
 }
@@ -327,7 +347,7 @@ function DateColumn({ iso }: { iso: string }) {
 /** "@ The Fillmore (San Francisco)": sala en semibold. */
 function VenueLine({ gig }: { gig: GigSummary }) {
   return (
-    <p className="m-0 truncate text-[12px] text-pogo-400 md:text-[16px]">
+    <p className="m-0 truncate text-[12px] text-pogo-400 md:text-[18px] md:leading-6">
       @ <b className="font-semibold">{gig.venue.name}</b> ({gig.venue.city})
     </p>
   )
@@ -341,13 +361,15 @@ export function GigHead({ s, note, to }: { s: GigSummary; note?: ReactNode; to?:
     <Link
       to={to ?? `/conciertos/${s.gig.id}`}
       draggable={false}
-      className="flex min-w-0 flex-1 items-center gap-2 text-pogo-100 no-underline hover:no-underline md:gap-3"
+      className="flex min-w-0 flex-1 items-center gap-2 text-pogo-100 no-underline hover:no-underline md:gap-0"
     >
       <DateColumn iso={s.gig.startsAt} />
-      <div className="flex h-[54px] min-w-0 flex-1 flex-col justify-center gap-[2px] md:h-[71px] md:gap-2">
-        <p className="m-0 truncate text-[20px] leading-6 text-pogo-100 md:text-[24px]">{lineup(s.artists)}</p>
+      <div className="flex h-[54px] min-w-0 flex-1 flex-col justify-center gap-[2px] md:h-auto md:min-h-[71px] md:gap-2">
+        <p className="m-0 truncate text-[20px] leading-6 text-pogo-100 md:text-[24px] md:leading-8">
+          {lineup(s.artists)}
+        </p>
         <VenueLine gig={s} />
-        {note && <p className="m-0 truncate text-[10px] leading-3 text-pogo-100 md:text-[14px]">{note}</p>}
+        {note && <p className="m-0 truncate text-[10px] leading-3 text-pogo-100 md:text-[16px] md:leading-6">{note}</p>}
       </div>
     </Link>
   )
@@ -356,7 +378,7 @@ export function GigHead({ s, note, to }: { s: GigSummary; note?: ReactNode; to?:
 /**
  * Boton VOY: guarda el concierto futuro en la Wishlist (otra pulsacion lo quita).
  * `solid`: boton lima (Figma: radio 8, 16 px, texto zinc-900); si ya esta guardado queda con borde lima.
- * `badge`: estado marcado de escritorio, casilla lima y "Voy a ir".
+ * `badge`: estado marcado de escritorio, casilla lima y "Wishlist". `pill`: boton de escritorio "Add to wishlist".
  */
 export function VoyButton({
   gig,
@@ -365,7 +387,7 @@ export function VoyButton({
 }: {
   gig: GigSummary
   onDone?: () => void
-  variant?: 'solid' | 'badge'
+  variant?: 'solid' | 'badge' | 'pill'
 }) {
   const add = useAddToWishlist()
   const remove = useRemoveFromWishlist()
@@ -385,7 +407,20 @@ export function VoyButton({
         className="flex items-center gap-1 !border-0 !bg-transparent !p-0 !text-[14px] !leading-3 !font-semibold !normal-case !text-pogo-100"
       >
         <CheckBoxIcon className="text-lime" />
-        Voy a ir
+        Wishlist
+      </button>
+    )
+  }
+  if (variant === 'pill') {
+    return (
+      <button
+        type="button"
+        aria-pressed={on}
+        disabled={busy}
+        onClick={toggle}
+        className="h-8 !rounded-full !border-0 !bg-lime !px-4 !py-0 !text-[16px] !leading-4 !font-medium !normal-case !text-pogo-900"
+      >
+        Add to wishlist
       </button>
     )
   }
@@ -396,9 +431,7 @@ export function VoyButton({
       disabled={busy}
       onClick={toggle}
       className={`h-[43px] !rounded-lg !px-4 !py-0 !text-[16px] !leading-4 !font-normal uppercase ${
-        on
-          ? '!border !border-solid !border-lime !bg-transparent !text-lime'
-          : '!border-0 !bg-lime !text-pogo-900'
+        on ? '!border !border-solid !border-lime !bg-transparent !text-lime' : '!border-0 !bg-lime !text-pogo-900'
       }`}
     >
       Voy
@@ -413,7 +446,11 @@ export function VoyButton({
  */
 export function GigItem({ s, note }: { s: GigSummary; note?: ReactNode }) {
   const [x, setX] = useState(0)
-  const drag = useRef<{ startX: number; startOffset: number; moved: boolean } | null>(null)
+  const drag = useRef<{
+    startX: number
+    startOffset: number
+    moved: boolean
+  } | null>(null)
   const canGo = !s.isPast
   const on = s.inMyWishlist
   const start = (e: React.PointerEvent) => {
@@ -434,7 +471,7 @@ export function GigItem({ s, note }: { s: GigSummary; note?: ReactNode }) {
     window.setTimeout(() => (drag.current = null), 0)
   }
   return (
-    <li className={`${ROW_HOVER} relative m-0 list-none overflow-hidden md:overflow-visible`}>
+    <li className={`${CONCERT_ROW} relative m-0 list-none overflow-hidden md:overflow-visible`}>
       <div
         className="flex touch-pan-y items-center justify-between transition-transform duration-200 select-none md:!transform-none"
         style={{ transform: `translateX(${x}px)` }}
@@ -454,12 +491,14 @@ export function GigItem({ s, note }: { s: GigSummary; note?: ReactNode }) {
               <VoyButton gig={s} variant="badge" />
             ) : (
               <div className="opacity-0 transition-opacity group-focus-within:opacity-100 group-hover:opacity-100">
-                <VoyButton gig={s} />
+                <VoyButton gig={s} variant="pill" />
               </div>
             )}
           </div>
         )}
-        <ChevronRight className="shrink-0 text-pogo-400 transition-colors group-hover:text-pogo-100 md:ml-4" />
+        <ChevronRight
+          className={`shrink-0 text-pogo-400 transition-colors group-hover:text-pogo-100 ${canGo ? 'md:ml-2' : 'md:ml-4'}`}
+        />
       </div>
       {canGo && (
         <div
@@ -492,14 +531,16 @@ export function ReviewItem({ r, footer, hideGig }: { r: ReviewView; footer?: Rea
     </button>
   )
   return (
-    <li className="m-0 flex list-none flex-col gap-4">
+    <li className="m-0 flex list-none flex-col gap-4 md:gap-0">
       {!hideGig && (
-        <div className={`${ROW_HOVER} flex items-center justify-between md:gap-4`}>
+        <div className={`${CONCERT_ROW} flex items-center justify-between md:gap-4`}>
           <GigHead s={r.gig} />
           {heart('hidden md:flex')}
         </div>
       )}
-      <div className="flex flex-col gap-2 text-[14px] leading-[19px] md:gap-4">
+      <div
+        className={`flex flex-col gap-2 text-[14px] leading-[19px] ${hideGig ? 'md:gap-4' : 'md:gap-2 md:pr-4 md:pb-4 md:pl-[109px]'}`}
+      >
         <Link
           to={`/u/${r.user.id}`}
           className="text-[16px] leading-[19px] font-semibold text-pogo-400 no-underline hover:no-underline md:text-[16px] md:font-normal md:text-pogo-100 md:hover:underline"
@@ -525,15 +566,20 @@ export function ReviewItem({ r, footer, hideGig }: { r: ReviewView; footer?: Rea
 export function TextGigRow({ s, chevron }: { s: GigSummary; chevron?: boolean }) {
   return (
     <li className="m-0 list-none">
-      <Link to={`/conciertos/${s.gig.id}`} className="text-[16px] text-pogo-100 no-underline hover:no-underline md:hidden">
+      <Link
+        to={`/conciertos/${s.gig.id}`}
+        className="text-[16px] text-pogo-100 no-underline hover:no-underline md:hidden"
+      >
         {lineup(s.artists)}{' '}
         <span className="text-pogo-400">
           @ {s.venue.name} ({s.venue.city})
         </span>
       </Link>
-      <div className={`${ROW_HOVER} hidden items-center justify-between md:flex`}>
+      <div className={`${CONCERT_ROW} hidden items-center justify-between md:flex`}>
         <GigHead s={s} />
-        {chevron && <ChevronRight className="ml-4 shrink-0 text-pogo-400 transition-colors group-hover:text-pogo-100" />}
+        {chevron && (
+          <ChevronRight className="ml-4 shrink-0 text-pogo-400 transition-colors group-hover:text-pogo-100" />
+        )}
       </div>
     </li>
   )

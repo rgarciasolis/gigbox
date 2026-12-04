@@ -10,7 +10,7 @@ import {
   ReviewCard,
   UserLink,
 } from '@/components/ui'
-import { Page } from '@/components/pogo'
+import { Page, PanelRule } from '@/components/pogo'
 import { RATING_STEPS, formatDateTime, formatRating, lineup } from '@/domain/format'
 import type { GigDetail, TicketStatus } from '@/domain/types'
 import {
@@ -48,7 +48,8 @@ export function Ficha() {
               <div className="text-pogo-500">
                 {d.isPast ? (
                   <>
-                    Nota media <b className="font-semibold text-pogo-900">{formatRating(d.avgRating)}</b> · {d.attendeeCount} asistentes
+                    Nota media <b className="font-semibold text-pogo-900">{formatRating(d.avgRating)}</b> ·{' '}
+                    {d.attendeeCount} asistentes
                   </>
                 ) : (
                   'Concierto futuro'
@@ -60,7 +61,10 @@ export function Ficha() {
           <h2>Cartel</h2>
           <ul className="m-0 list-none p-0">
             {d.artists.map((a) => (
-              <li key={a.id} className="flex items-center justify-between gap-4 border-b border-pogo-700 py-3 first:border-t">
+              <li
+                key={a.id}
+                className="flex items-center justify-between gap-4 border-b border-pogo-700 py-3 first:border-t"
+              >
                 <span className="text-[20px] leading-6 text-pogo-100">
                   {a.name} {a.genre && <span className="text-[14px] text-pogo-400">· {a.genre}</span>}
                 </span>
@@ -69,29 +73,36 @@ export function Ficha() {
             ))}
           </ul>
 
-          <h2>Tus acciones</h2>
-          <div className="flex flex-wrap items-center gap-2 md:gap-4">
-            <GoingButton gig={d} />
-            <LikeButton gig={d} />
-            {d.isPast && <AttendedToggle d={d} />}
+          <PanelRule className="!my-8" />
+          <div className="[&>h2]:!mt-0">
+            <h2>Tus acciones</h2>
+            <div className="flex flex-wrap items-center gap-2 md:gap-4">
+              <GoingButton gig={d} />
+              <LikeButton gig={d} />
+              {d.isPast && <AttendedToggle d={d} />}
+            </div>
+            <div className="mt-4">{d.isPast ? <AttendedForm d={d} /> : <FutureActions d={d} />}</div>
           </div>
-          {d.isPast ? <AttendedForm d={d} /> : <FutureActions d={d} />}
+          <PanelRule className="!my-8" />
           <ListsPicker d={d} />
+          <PanelRule className="!my-8" />
+          <div className="[&>h2]:!mt-0">
+            <h2>{d.isPast ? 'Amigos que fueron' : 'Amigos que van'}</h2>
+            {d.contacts.length === 0 ? (
+              <Empty>Ninguno de tus contactos {d.isPast ? 'fue' : 'lo tiene en su Wishlist'}.</Empty>
+            ) : (
+              <ul className="m-0 flex list-none flex-col gap-2 p-0 text-[16px]">
+                {d.contacts.map((c) => (
+                  <li key={c.user.id}>
+                    <UserLink user={c.user} />
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+          <PanelRule className="!my-8" />
 
-          <h2>{d.isPast ? 'Amigos que fueron' : 'Amigos que van'}</h2>
-          {d.contacts.length === 0 ? (
-            <Empty>Ninguno de tus contactos {d.isPast ? 'fue' : 'lo tiene en su Wishlist'}.</Empty>
-          ) : (
-            <ul className="m-0 flex list-none flex-col gap-2 p-0 text-[16px]">
-              {d.contacts.map((c) => (
-                <li key={c.user.id}>
-                  <UserLink user={c.user} />
-                </li>
-              ))}
-            </ul>
-          )}
-
-          <h2>Reseñas ({d.reviews.length})</h2>
+          <h2 className="!mt-0">Reseñas ({d.reviews.length})</h2>
           {d.reviews.length === 0 ? (
             <Empty>Todavía no hay reseñas.</Empty>
           ) : (
@@ -117,7 +128,12 @@ function FutureActions({ d }: { d: GigDetail }) {
         id="ticket"
         value={d.myTicketStatus ?? 'no_ticket'}
         disabled={setStatus.isPending}
-        onChange={(e) => setStatus.mutate({ gigId: d.gig.id, status: e.target.value as TicketStatus })}
+        onChange={(e) =>
+          setStatus.mutate({
+            gigId: d.gig.id,
+            status: e.target.value as TicketStatus,
+          })
+        }
       >
         <option value="no_ticket">No tengo entrada</option>
         <option value="has_ticket">Tengo entrada</option>
@@ -166,8 +182,7 @@ function AttendanceForm({ d }: { d: GigDetail }) {
   const tags = useTags()
   const [review, setReview] = useState(att.review ?? '')
   const [photoError, setPhotoError] = useState<string | null>(null)
-  const patch = (p: Parameters<typeof update.mutate>[0]['patch']) =>
-    update.mutate({ gigId: d.gig.id, patch: p })
+  const patch = (p: Parameters<typeof update.mutate>[0]['patch']) => update.mutate({ gigId: d.gig.id, patch: p })
 
   return (
     <div className="box">
@@ -188,11 +203,7 @@ function AttendanceForm({ d }: { d: GigDetail }) {
       <label htmlFor="review">Tu reseña</label>
       <textarea id="review" value={review} onChange={(e) => setReview(e.target.value)} />
       <div className="row mt-1">
-        <button
-          
-          disabled={update.isPending || review === (att.review ?? '')}
-          onClick={() => patch({ review })}
-        >
+        <button disabled={update.isPending || review === (att.review ?? '')} onClick={() => patch({ review })}>
           Guardar reseña
         </button>
         {att.review && (
@@ -213,15 +224,21 @@ function AttendanceForm({ d }: { d: GigDetail }) {
         {(list) => (
           <div className="row">
             {list.map((t) => (
-              <label key={t.id} style={{ display: 'inline-flex', gap: 4, fontWeight: 400, margin: 0 }}>
+              <label
+                key={t.id}
+                style={{
+                  display: 'inline-flex',
+                  gap: 4,
+                  fontWeight: 400,
+                  margin: 0,
+                }}
+              >
                 <input
                   type="checkbox"
                   checked={att.tagIds.includes(t.id)}
                   onChange={(e) =>
                     patch({
-                      tagIds: e.target.checked
-                        ? [...att.tagIds, t.id]
-                        : att.tagIds.filter((x) => x !== t.id),
+                      tagIds: e.target.checked ? [...att.tagIds, t.id] : att.tagIds.filter((x) => x !== t.id),
                     })
                   }
                 />
@@ -269,16 +286,24 @@ function ListsPicker({ d }: { d: GigDetail }) {
   const remove = useRemoveFromList()
   const [listId, setListId] = useState('')
   return (
-    <div className="mt-4">
-      <label htmlFor="list">Añadir a una lista</label>
-      <Async query={lists} isEmpty={(l) => l.length === 0} empty={<>No tienes listas. <Link to="/perfil/listas">Crear una lista</Link></>}>
+    <div className="[&>h2]:!mt-0">
+      <h2>Añadir a una lista</h2>
+      <Async
+        query={lists}
+        isEmpty={(l) => l.length === 0}
+        empty={
+          <>
+            No tienes listas. <Link to="/perfil/listas">Crear una lista</Link>
+          </>
+        }
+      >
         {(all) => {
           const inLists = all.filter((l) => d.myListIds.includes(l.id))
           const available = all.filter((l) => !d.myListIds.includes(l.id))
           return (
             <>
               <div className="row">
-                <select id="list" value={listId} onChange={(e) => setListId(e.target.value)}>
+                <select id="list" aria-label="Lista" value={listId} onChange={(e) => setListId(e.target.value)}>
                   <option value="">Elige una lista</option>
                   {available.map((l) => (
                     <option key={l.id} value={l.id}>

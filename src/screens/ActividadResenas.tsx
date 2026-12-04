@@ -8,7 +8,7 @@ export function ActividadResenas() {
     <Page title="Latest reviews added by your friends" parent={{ to: '/reviews', label: 'Reviews' }}>
       <Async query={q} isEmpty={(d) => d.length === 0} empty="Tus contactos no han escrito reseñas recientemente.">
         {(list) => (
-          <ul className="m-0 flex list-none flex-col gap-10 p-0 md:gap-12">
+          <ul className="m-0 flex list-none flex-col gap-10 p-0 md:gap-2">
             {list.map((r) => (
               <ReviewCard key={r.attendance.id} r={r} />
             ))}
