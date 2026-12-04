@@ -1,6 +1,6 @@
 import { Link, Outlet, useSearchParams } from 'react-router-dom'
 import { Async } from '@/components/ui'
-import { DarkPanel, EmptyNote, FilterPills, Light, ListRow, PageTitle, PogoTabs, ReviewItem, shortName } from '@/components/pogo'
+import { DarkPanel, EmptyNote, FilterPills, Light, ListRow, ROW_LIST, PageTitle, PogoTabs, ReviewItem, shortName } from '@/components/pogo'
 import type { CommunityListScope, CommunityReviewScope } from '@/domain/types'
 import { useCommunityLists, useCommunityReviews, useHomeFeed } from '@/queries'
 
@@ -93,7 +93,7 @@ export function CommunityLists() {
           empty={scope === 'friends' ? 'Your friends haven’t shared any lists.' : 'No public lists in your city yet.'}
         >
           {(list) => (
-            <ul className="m-0 list-none p-0">
+            <ul className={ROW_LIST}>
               {list.map((l) => (
                 <ListRow key={l.list.id} to={`/listas/${l.list.id}`} title={l.list.title} count={l.list.items.length} by={shortName(l.owner)} />
               ))}

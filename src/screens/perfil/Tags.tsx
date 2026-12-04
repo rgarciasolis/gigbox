@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import { CONCERT_ROW, ROW_LIST } from '@/components/pogo'
 import { Async, MutationError } from '@/components/ui'
 import { useCreateTag, useRemoveTag, useRenameTag, useTags } from '@/queries'
 
@@ -34,9 +35,9 @@ export function Tags() {
       <div className="mt-3">
         <Async query={q} isEmpty={(d) => d.length === 0} empty="You don't have any tags yet.">
           {(tags) => (
-            <ul className="m-0 list-none p-0">
+            <ul className={ROW_LIST}>
               {tags.map((t) => (
-                <li key={t.id} className="row border-b border-pogo-700 py-2">
+                <li key={t.id} className={`${CONCERT_ROW} row m-0 list-none [&_button:not(:hover)]:!bg-pogo-700`}>
                   {editing === t.id ? (
                     <>
                       <input value={editName} onChange={(e) => setEditName(e.target.value)} />

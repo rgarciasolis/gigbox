@@ -1,3 +1,4 @@
+import { ROW_LIST } from '@/components/pogo'
 import { Async, FollowArtistButton } from '@/components/ui'
 import { useFollowedArtists } from '@/queries'
 
@@ -12,9 +13,9 @@ export function Artistas() {
         empty="You're not following any artists yet. You can follow them from a gig page."
       >
         {(list) => (
-          <ul className="m-0 list-none p-0">
+          <ul className={ROW_LIST}>
             {list.map((a) => (
-              <li key={a.id} className="row border-b border-pogo-700 py-3">
+              <li key={a.id} className="row m-0 list-none md:px-4 md:py-2">
                 <div className="grow">
                   <div className="font-bold">{a.name}</div>
                   <div className="muted">{a.genre}</div>

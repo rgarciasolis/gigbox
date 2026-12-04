@@ -5,7 +5,7 @@ import {
   EmptyNote,
   GigItem,
   Light,
-  ListRow,
+  ListRow, ROW_LIST,
   PageTitle,
   PanelRule,
   PogoTabs,
@@ -172,7 +172,7 @@ export function HomeLists() {
         ) : f.friendsLists.length === 0 ? (
           <EmptyNote>Your friends haven't made any lists lately.</EmptyNote>
         ) : (
-          <ul className="m-0 list-none p-0">
+          <ul className={ROW_LIST}>
             {f.friendsLists.map((l) => (
               <ListRow key={l.list.id} to={`/listas/${l.list.id}`} title={l.list.title} count={l.list.items.length} by={shortName(l.owner)} />
             ))}
@@ -184,7 +184,7 @@ export function HomeLists() {
         {f.cityLists.length === 0 ? (
           <EmptyNote>No new lists in your city.</EmptyNote>
         ) : (
-          <ul className="m-0 list-none p-0">
+          <ul className={ROW_LIST}>
             {f.cityLists.map((l) => (
               <ListRow key={l.list.id} to={`/listas/${l.list.id}`} title={l.list.title} count={l.list.items.length} by={shortName(l.owner)} />
             ))}

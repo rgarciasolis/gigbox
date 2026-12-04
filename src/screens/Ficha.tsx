@@ -10,7 +10,7 @@ import {
   ReviewCard,
   UserLink,
 } from '@/components/ui'
-import { Page, PanelRule, TicketCheck } from '@/components/pogo'
+import { Page, PanelRule, ROW_LIST, TicketCheck } from '@/components/pogo'
 import { RATING_STEPS, formatDateTime, formatRating, lineup } from '@/domain/format'
 import type { GigDetail, TicketStatus } from '@/domain/types'
 import {
@@ -59,11 +59,11 @@ export function Ficha() {
           }
         >
           <h2>Lineup</h2>
-          <ul className="m-0 list-none p-0">
+          <ul className={ROW_LIST}>
             {d.artists.map((a) => (
               <li
                 key={a.id}
-                className="flex items-center justify-between gap-4 border-b border-pogo-700 py-3 first:border-t"
+                className="m-0 flex list-none items-center justify-between gap-4"
               >
                 <span className="text-[20px] leading-6 text-pogo-100">
                   {a.name} {a.genre && <span className="text-[14px] text-pogo-400">· {a.genre}</span>}

@@ -1,5 +1,11 @@
 # Changelog
 
+## Filas sin filetes y hover de bloque (2026-12-04)
+
+- Reseñas: el hover cubre el bloque entero (concierto, autor y texto) con 16 px de padding.
+- Salas, listas, tags, artistas, lineup y resultados de la búsqueda rápida pierden los filetes y usan el padding y la separación de las filas de concierto.
+- Los filetes quedan para separar bloques de una vista y en Activity.
+
 ## Menú animado, búsqueda por artista y fechas en iOS (2026-12-04)
 
 - El menú móvil es una capa a pantalla completa: aparece con fundido, el icono se transforma en la X y los contadores entran de 0 a 100 de opacidad con 10 px de desplazamiento. Desaparece la ruta `/menu` y la franja clara superior.
