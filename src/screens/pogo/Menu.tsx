@@ -1,7 +1,8 @@
 import { Link, useNavigate } from 'react-router-dom'
-import { CloseIcon, Dot } from '@/components/pogo'
-import { Logo, MENU_ITEMS, useHasUnread } from '@/components/Layout'
-import { useFacets } from '@/queries'
+import { Avatar } from '@/components/ui'
+import { CloseIcon, GearIcon } from '@/components/pogo'
+import { Logo, MENU_ITEMS } from '@/components/Layout'
+import { useCurrentUser, useFacets } from '@/queries'
 
 /** 123200 -> "123.2 K"; menos de mil se deja tal cual. */
 function compact(n: number) {
@@ -12,7 +13,7 @@ function compact(n: number) {
 export function Menu() {
   const navigate = useNavigate()
   const facets = useFacets()
-  const hasUnread = useHasUnread()
+  const me = useCurrentUser().data
   const counts: Record<string, string | null> = {
     gigs: facets.data ? compact(facets.data.gigCount) : null,
     venues: facets.data ? compact(facets.data.venues.length) : null,
@@ -36,17 +37,37 @@ export function Menu() {
       </div>
       <nav aria-label="Menu" className="flex flex-1 flex-col items-center justify-center gap-[46px] pb-5">
         {MENU_ITEMS.map((m) => (
-          <div key={m.to} className="relative flex flex-col items-center gap-1">
-            <Link to={m.to} className={title}>
-              {m.label}
-            </Link>
+          <Link key={m.to} to={m.to} className={`${title} relative block`}>
+            {m.label}
+            {/* Contador en absoluto: no afecta a la alineacion ni a la altura del elemento */}
             {m.count && counts[m.count] && (
-              <span className="text-[16px] leading-4 font-semibold text-pogo-300">{counts[m.count]}</span>
+              <span className="absolute top-0 left-full ml-1 text-[16px] leading-4 font-semibold tracking-normal whitespace-nowrap text-pogo-300">
+                {counts[m.count]}
+              </span>
             )}
-            {m.label === 'Activity' && hasUnread && <Dot className="absolute top-[9px] -right-3" />}
-          </div>
+          </Link>
         ))}
       </nav>
+      <div className="flex w-full max-w-[393px] items-center justify-between px-4 pb-6">
+        {me && (
+          <Link
+            to="/perfil"
+            className="flex min-w-0 items-center gap-2 text-[16px] leading-4 font-semibold text-pogo-100 no-underline hover:no-underline"
+          >
+            <span className="[&>span]:!size-12 [&>span]:!text-[16px] [&>span]:!leading-[48px]">
+              <Avatar user={me} size={48} />
+            </span>
+            <span className="truncate">@{me.username}</span>
+          </Link>
+        )}
+        <Link
+          to="/perfil/ajustes"
+          className="flex shrink-0 items-center gap-2 text-[12px] leading-3 font-semibold tracking-[0.3px] text-pogo-400 uppercase no-underline hover:text-pogo-100 hover:no-underline"
+        >
+          <GearIcon />
+          Settings
+        </Link>
+      </div>
     </div>
   )
 }

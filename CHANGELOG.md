@@ -1,5 +1,11 @@
 # Changelog
 
+## Menú móvil según el Figma (2026-12-04)
+
+- Menú abierto con Gigs, Venues y Community; el contador de Gigs y Venues va en posición absoluta, así no altera la alineación ni la altura de cada elemento.
+- Abajo: avatar y usuario (abre el perfil) a la izquierda y Settings con engranaje a la derecha.
+- Cabecera móvil: lupa, campana (con el punto lima si hay novedades) y menú.
+
 ## Community, campana de Activity y Settings en el perfil (2026-12-04)
 
 - Nueva sección principal **Community** (cabecera y menú) con pestañas **Reviews** y **Lists**. Reviews: Friends / Popular (popular = las más votadas de todo el sitio). Lists: Friends / Your city. El filtro vive en la URL (`?filter=`).
