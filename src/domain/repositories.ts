@@ -7,6 +7,8 @@ import type {
   ContactWishlistAdd,
   Attendance,
   AttendanceView,
+  CommunityListScope,
+  CommunityReviewScope,
   GigDetail,
   GigFacets,
   GigFilters,
@@ -16,6 +18,7 @@ import type {
   PopularSearch,
   ID,
   ListDetail,
+  ListSummary,
   NotificationSettings,
   NotificationTab,
   NotificationView,
@@ -66,8 +69,8 @@ export interface GigslistRepository {
   setTicketStatus(gigId: ID, status: TicketStatus): Promise<void>
   listLists(): Promise<Gigslist[]>
   getList(id: ID): Promise<ListDetail>
-  createList(input: { title: string; description?: string | null }): Promise<Gigslist>
-  updateList(id: ID, patch: { title?: string; description?: string | null }): Promise<Gigslist>
+  createList(input: { title: string; description?: string | null; isPublic?: boolean }): Promise<Gigslist>
+  updateList(id: ID, patch: { title?: string; description?: string | null; isPublic?: boolean }): Promise<Gigslist>
   deleteList(id: ID): Promise<void>
   addToList(listId: ID, gigId: ID): Promise<void>
   removeFromList(listId: ID, gigId: ID): Promise<void>
@@ -121,6 +124,10 @@ export interface FeedRepository {
   listContactWishlistAdds(): Promise<ContactWishlistAdd[]>
   /** Lista completa (Ver mas) de resenas de los contactos. */
   listContactReviews(): Promise<ReviewView[]>
+  /** Community > Reviews: las de tus contactos o las mas votadas de todo el sitio. */
+  listCommunityReviews(scope: CommunityReviewScope): Promise<ReviewView[]>
+  /** Community > Lists: solo listas publicas, de tus contactos o de tu ciudad. */
+  listCommunityLists(scope: CommunityListScope): Promise<ListSummary[]>
   getHome(): Promise<HomeFeed>
 }
 

@@ -2,7 +2,7 @@ import { lazy, Suspense } from 'react'
 import { Link, NavLink, Outlet } from 'react-router-dom'
 import { Avatar } from '@/components/ui'
 import { useCurrentUser, useUnreadCount } from '@/queries'
-import { Dot, MenuIcon, SearchIcon } from '@/components/pogo'
+import { BellIcon, Dot, MenuIcon, SearchIcon } from '@/components/pogo'
 
 // Selector de datos (reales/dummy) del adaptador mock; se carga aparte y solo existe en modo mock.
 const DatasetSwitch = lazy(() => import('@/data/mock/DatasetSwitch'))
@@ -12,9 +12,13 @@ export const MENU_ITEMS = [
   { to: '/perfil', label: 'Profile', count: null },
   { to: '/buscar/gigs', label: 'Gigs', count: 'gigs' },
   { to: '/venues', label: 'Venues', count: 'venues' },
+  { to: '/community', label: 'Community', count: null },
   { to: '/avisos', label: 'Activity', count: null },
   { to: '/perfil/ajustes', label: 'Settings', count: null },
 ] as const
+
+/** Destinos de la cabecera de escritorio: Activity (campana) y Settings (perfil) tienen su propio icono. */
+const HEADER_LABELS: string[] = ['Gigs', 'Venues', 'Community']
 
 export function useHasUnread() {
   return (useUnreadCount().data ?? 0) > 0
@@ -55,6 +59,14 @@ export function Layout() {
             <Link to="/buscar" aria-label="Search" className="text-pogo-900 transition-opacity hover:opacity-60">
               <SearchIcon />
             </Link>
+            <NavLink
+              to="/avisos"
+              aria-label={hasUnread ? 'Activity, something new' : 'Activity'}
+              className="relative hidden text-pogo-900 transition-opacity hover:opacity-60 md:block"
+            >
+              <BellIcon />
+              {hasUnread && <Dot className="absolute top-0 right-0" />}
+            </NavLink>
             <div className="hidden items-center gap-4 md:flex">
               {me && (
                 <NavLink
@@ -68,7 +80,7 @@ export function Layout() {
                   <span className="underline">{me.username}</span>
                 </NavLink>
               )}
-              {MENU_ITEMS.filter((m) => m.label !== 'Profile').map((m) => (
+              {MENU_ITEMS.filter((m) => HEADER_LABELS.includes(m.label)).map((m) => (
                 <NavLink
                   key={m.to}
                   to={m.to}
@@ -80,7 +92,6 @@ export function Layout() {
                   }
                 >
                   {m.label}
-                  {m.label === 'Activity' && hasUnread && <Dot className="absolute -top-1.5 -right-2.5" />}
                 </NavLink>
               ))}
             </div>

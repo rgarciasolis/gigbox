@@ -1,13 +1,16 @@
 import { Link, useSearchParams } from 'react-router-dom'
-import { Async, GigList, GigRow, LikeButton } from '@/components/ui'
+import { PanelRule, ReviewItem, Section } from '@/components/pogo'
+import { Async, GigList, GigRow, LikeButton, MutationError } from '@/components/ui'
 import { formatRating } from '@/domain/format'
-import { useMyAttendances, useTags } from '@/queries'
+import { useDeleteReview, useMyAttendances, useReviews, useTags } from '@/queries'
 
 export function Historico() {
   const [params, setParams] = useSearchParams()
   const tagId = params.get('tag') ?? undefined
   const q = useMyAttendances(tagId)
   const tags = useTags()
+  const reviews = useReviews('mine')
+  const del = useDeleteReview()
   return (
     <div>
       <div role="group" aria-label="Filter by tag" className="-mx-4 flex gap-2 overflow-x-auto px-4 [scrollbar-width:none] md:mx-0 md:flex-wrap md:overflow-visible md:px-0 [&::-webkit-scrollbar]:hidden">
@@ -63,6 +66,37 @@ export function Historico() {
           )}
         </Async>
       </div>
+      {!tagId && (reviews.data?.length ?? 0) > 0 && (
+        <>
+          <PanelRule />
+          <Section title="Your reviews" arrow={false}>
+            <ul className="m-0 flex list-none flex-col gap-10 p-0 md:gap-2">
+              {reviews.data!.map((r) => (
+                <ReviewItem
+                  key={r.attendance.id}
+                  r={r}
+                  footer={
+                    <span className="flex gap-4 text-[12px] leading-3 font-semibold">
+                      <Link to={`/conciertos/${r.gig.gig.id}`} className="text-pogo-400 underline">
+                        Edit
+                      </Link>
+                      <button
+                        type="button"
+                        disabled={del.isPending}
+                        onClick={() => del.mutate(r.gig.gig.id)}
+                        className="!border-0 !bg-transparent !p-0 !text-[12px] !leading-3 !font-semibold !normal-case !text-pogo-400 underline"
+                      >
+                        Delete
+                      </button>
+                    </span>
+                  }
+                />
+              ))}
+            </ul>
+            <MutationError error={del.error} />
+          </Section>
+        </>
+      )}
     </div>
   )
 }

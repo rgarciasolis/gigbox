@@ -1,6 +1,14 @@
 import type { FeedRepository } from '@/domain/repositories'
-import { ACTIVITY_LIST_MAX, HOME_BLOCK_SIZE } from '@/domain/limits'
-import type { ContactWishlistAdd, FriendsGig, HomeFeed, ListSummary, ReviewView } from '@/domain/types'
+import { ACTIVITY_LIST_MAX, COMMUNITY_REVIEWS_MAX, HOME_BLOCK_SIZE } from '@/domain/limits'
+import type {
+  CommunityListScope,
+  CommunityReviewScope,
+  ContactWishlistAdd,
+  FriendsGig,
+  HomeFeed,
+  ListSummary,
+  ReviewView,
+} from '@/domain/types'
 import { getMockConfig } from './config'
 import { ME_ID, gigs, state, userById, venueById } from './db'
 import { call } from './latency'
@@ -30,10 +38,10 @@ function contactReviews(): ReviewView[] {
     .map(reviewView)
 }
 
-/** Listas propias (no la Wishlist) con alta conocida: la de la lista o la de su primer concierto. */
+/** Listas PUBLICAS (no la Wishlist) con alta conocida: la de la lista o la de su primer concierto. */
 function listSummaries(pick: (ownerId: string) => boolean): ListSummary[] {
   return state.gigslists
-    .filter((l) => l.kind === 'custom' && l.items.length > 0 && pick(l.userId))
+    .filter((l) => l.kind === 'custom' && l.isPublic === true && l.items.length > 0 && pick(l.userId))
     .map((l) => ({
       list: l,
       owner: userById.get(l.userId)!,
@@ -41,6 +49,16 @@ function listSummaries(pick: (ownerId: string) => boolean): ListSummary[] {
     }))
     .filter((s) => s.owner)
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+}
+
+/** Resenas ordenadas por votos (de cualquier usuario); a igualdad, las mas recientes. */
+function popularReviewViews(): ReviewView[] {
+  const likes = new Map<string, number>()
+  for (const l of state.reviewLikes) likes.set(l.attendanceId, (likes.get(l.attendanceId) ?? 0) + 1)
+  return state.attendances
+    .filter((a) => a.review)
+    .sort((a, b) => (likes.get(b.id) ?? 0) - (likes.get(a.id) ?? 0) || b.createdAt.localeCompare(a.createdAt))
+    .map(reviewView)
 }
 
 /** Agrupa las altas de los contactos por concierto (el mas reciente primero). */
@@ -57,6 +75,26 @@ function groupByGig(adds: ContactWishlistAdd[]): FriendsGig[] {
 export const feedRepository: FeedRepository = {
   listContactWishlistAdds: () => call(contactWishlistAdds),
   listContactReviews: () => call(contactReviews),
+  listCommunityReviews: (scope: CommunityReviewScope) =>
+    call(() => {
+      if (getMockConfig().empty) return []
+      if (scope === 'popular') return popularReviewViews().slice(0, COMMUNITY_REVIEWS_MAX)
+      const following = new Set(followingIds())
+      return state.attendances
+        .filter((a) => a.review && following.has(a.userId))
+        .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+        .slice(0, COMMUNITY_REVIEWS_MAX)
+        .map(reviewView)
+    }),
+  listCommunityLists: (scope: CommunityListScope) =>
+    call(() => {
+      if (getMockConfig().empty) return []
+      const following = new Set(followingIds())
+      const city = me().city
+      return scope === 'friends'
+        ? listSummaries((id) => following.has(id))
+        : listSummaries((id) => id !== ME_ID && userById.get(id)?.city === city)
+    }),
   getHome: () =>
     call((): HomeFeed => {
       const city = me().city
@@ -84,17 +122,7 @@ export const feedRepository: FeedRepository = {
       const inCity = gigs.filter((g) => !isPastGig(g) && venueById.get(g.venueId)!.city === city)
       const latestInCityAll = [...inCity].sort((a, b) => b.createdAt.localeCompare(a.createdAt))
 
-      // Resenas populares: las mas votadas (de cualquier usuario); a igualdad, las mas recientes
-      const likes = new Map<string, number>()
-      for (const l of state.reviewLikes) likes.set(l.attendanceId, (likes.get(l.attendanceId) ?? 0) + 1)
-      const popularReviews = state.attendances
-        .filter((a) => a.review)
-        .sort(
-          (a, b) =>
-            (likes.get(b.id) ?? 0) - (likes.get(a.id) ?? 0) || b.createdAt.localeCompare(a.createdAt),
-        )
-        .slice(0, HOME_BLOCK_SIZE)
-        .map(reviewView)
+      const popularReviews = popularReviewViews().slice(0, HOME_BLOCK_SIZE)
 
       const following = new Set(followingIds())
       return {

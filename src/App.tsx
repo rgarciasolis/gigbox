@@ -1,5 +1,6 @@
 import { Link, Navigate, Route, Routes } from 'react-router-dom'
 import { Layout } from '@/components/Layout'
+import { CommunityLayout, CommunityLists, CommunityReviews } from '@/screens/pogo/Community'
 import { HomeConcerts, HomeLayout, HomeLists, HomeReviews } from '@/screens/pogo/Home'
 import { Page } from '@/components/pogo'
 import { Menu } from '@/screens/pogo/Menu'
@@ -11,12 +12,10 @@ import { Ficha } from '@/screens/Ficha'
 import { Sala } from '@/screens/Sala'
 import { Wishlist } from '@/screens/Wishlist'
 import { ActividadWishlists } from '@/screens/ActividadWishlists'
-import { ActividadResenas } from '@/screens/ActividadResenas'
 import { Avisos } from '@/screens/Avisos'
 import { PerfilLayout } from '@/screens/perfil/PerfilLayout'
 import { PerfilResumen } from '@/screens/perfil/PerfilResumen'
 import { Historico } from '@/screens/perfil/Historico'
-import { Resenas } from '@/screens/perfil/Resenas'
 import { Listas } from '@/screens/perfil/Listas'
 import { Tags } from '@/screens/perfil/Tags'
 import { Estadisticas } from '@/screens/perfil/Estadisticas'
@@ -48,6 +47,11 @@ export function App() {
           <Route path="reviews" element={<HomeReviews />} />
           <Route path="lists" element={<HomeLists />} />
         </Route>
+        <Route path="community" element={<CommunityLayout />}>
+          <Route index element={<Navigate to="reviews" replace />} />
+          <Route path="reviews" element={<CommunityReviews />} />
+          <Route path="lists" element={<CommunityLists />} />
+        </Route>
         <Route path="buscar" element={<Buscar />} />
         <Route path="venues" element={<BuscarVenues />} />
         <Route path="buscar/gigs" element={<BuscarGigs />} />
@@ -57,7 +61,7 @@ export function App() {
           <Route path="wishlist" element={<Wishlist />} />
           <Route path="actividad" element={<Actividad />} />
           <Route path="listas" element={<Listas />} />
-          <Route path="resenas" element={<Resenas />} />
+          <Route path="resenas" element={<Navigate to="/perfil/historico" replace />} />
           <Route path="tags" element={<Tags />} />
           <Route path="estadisticas" element={<Estadisticas />} />
           <Route path="siguiendo" element={<Siguiendo />} />
@@ -73,7 +77,7 @@ export function App() {
           <Route path="salas/:id" element={<Sala />} />
           <Route path="wishlist" element={<Navigate to="/perfil/wishlist" replace />} />
           <Route path="actividad/wishlists" element={<ActividadWishlists />} />
-          <Route path="actividad/resenas" element={<ActividadResenas />} />
+          <Route path="actividad/resenas" element={<Navigate to="/community/reviews?filter=friends" replace />} />
           <Route path="avisos" element={<Avisos />} />
           <Route path="listas/:id" element={<ListaDetalle />} />
           <Route path="u/:id" element={<PerfilPublico />} />
