@@ -60,6 +60,7 @@ export function Historico() {
                     </>
                   }
                   actions={<LikeButton gig={a.gig} />}
+                  inline
                 />
               ))}
             </GigList>

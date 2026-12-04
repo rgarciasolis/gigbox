@@ -1,8 +1,8 @@
 // Piezas del diseno Pogo (Figma "Pogo", pantallas moviles de 393 px). Medidas, tamanos de texto y
 // colores tal cual el Figma; las clases `pogo-*` son los tokens de src/index.css.
 
-import { useRef, useState, type ReactNode, type SVGProps } from 'react'
-import { Link, NavLink, useNavigate } from 'react-router-dom'
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode, type SVGProps } from 'react'
+import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import type { GigSummary, ReviewView, User } from '@/domain/types'
 import { lineup } from '@/domain/format'
 import { useAddToWishlist, useRemoveFromWishlist, useToggleReviewLike } from '@/queries'
@@ -273,16 +273,45 @@ export interface TabItem {
  * Pestanas del Figma: pista gris (zinc-200, 40 px, radio 8) y pieza activa negra (zinc-950).
  * Sin margen gris en los lados: el ancho se reparte a partes iguales entre las pestanas (la activa incluida)
  * y la pieza negra ocupa su parte, que deja mas de 16 px a cada lado del texto cuando hay espacio. Si un texto no cabe en su parte, esa columna crece lo justo.
+ * La pieza negra se desliza de una pestana a otra: es una copia de las etiquetas en claro sobre negro, recortada
+ * a la pestana activa, asi el texto cambia de color justo por donde pasa la pieza.
  * `variant` se conserva por compatibilidad: Home y Perfil usan ahora el mismo reparto.
  */
 export function PogoTabs({ items }: { items: TabItem[]; variant?: 'wide' | 'tight' }) {
+  const { pathname } = useLocation()
+  const ref = useRef<HTMLElement>(null)
+  const [pill, setPill] = useState<{ left: number; right: number } | null>(null)
+  // La primera colocacion no se anima: solo los cambios posteriores.
+  const [slide, setSlide] = useState(false)
+
+  useLayoutEffect(() => {
+    const nav = ref.current
+    if (!nav) return
+    const measure = () => {
+      const a = nav.querySelector<HTMLElement>('a[aria-current="page"]')
+      setPill(a ? { left: a.offsetLeft, right: nav.clientWidth - a.offsetLeft - a.offsetWidth } : null)
+    }
+    measure()
+    const ro = new ResizeObserver(measure)
+    ro.observe(nav)
+    return () => ro.disconnect()
+  }, [pathname])
+
+  useEffect(() => {
+    if (!pill) return setSlide(false)
+    const id = requestAnimationFrame(() => setSlide(true))
+    return () => cancelAnimationFrame(id)
+  }, [pill])
+
+  const gridTemplateColumns = `repeat(${items.length}, minmax(max-content, 1fr))`
+  const label =
+    'flex h-full items-center justify-center rounded-lg px-1 text-[12px] whitespace-nowrap md:px-2 leading-3 font-semibold uppercase md:text-[14px] md:leading-[14px] md:tracking-[0.3px]'
   return (
     <nav
+      ref={ref}
       aria-label="Sections"
-      style={{
-        gridTemplateColumns: `repeat(${items.length}, minmax(max-content, 1fr))`,
-      }}
-      className="grid h-10 items-stretch rounded-lg bg-pogo-200 md:h-[43px]"
+      style={{ gridTemplateColumns }}
+      className="relative isolate grid h-10 items-stretch rounded-lg bg-pogo-200 md:h-[43px]"
     >
       {items.map((t) => (
         <NavLink
@@ -291,14 +320,31 @@ export function PogoTabs({ items }: { items: TabItem[]; variant?: 'wide' | 'tigh
           end={t.end}
           replace
           className={({ isActive }) =>
-            `relative isolate flex h-full items-center justify-center rounded-lg px-1 text-[12px] whitespace-nowrap md:px-2 leading-3 font-semibold uppercase no-underline hover:no-underline md:text-[14px] md:leading-[14px] md:tracking-[0.3px] ${
-              isActive ? 'bg-pogo-950 text-pogo-200' : 'text-pogo-900 md:transition-colors md:hover:bg-pogo-300'
+            `${label} text-pogo-900 no-underline transition-[opacity,background-color] hover:no-underline active:opacity-50 ${
+              isActive ? '' : 'md:hover:bg-pogo-300'
             }`
           }
         >
           {t.label}
         </NavLink>
       ))}
+      <div
+        aria-hidden
+        style={{
+          gridTemplateColumns,
+          clipPath: pill ? `inset(0 ${pill.right}px 0 ${pill.left}px round 8px)` : 'inset(0 50% 0 50%)',
+          visibility: pill ? 'visible' : 'hidden',
+        }}
+        className={`pointer-events-none absolute inset-0 grid items-stretch bg-pogo-950 text-pogo-200 ${
+          slide ? 'transition-[clip-path] duration-[350ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none' : ''
+        }`}
+      >
+        {items.map((t) => (
+          <span key={t.to} className={label}>
+            {t.label}
+          </span>
+        ))}
+      </div>
     </nav>
   )
 }

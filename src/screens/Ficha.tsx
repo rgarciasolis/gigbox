@@ -78,8 +78,8 @@ export function Ficha() {
             <h2>Your actions</h2>
             <div className="enter flex flex-wrap items-center gap-2 md:gap-4">
               <GoingButton gig={d} />
-              <LikeButton gig={d} />
               {d.isPast && <AttendedToggle d={d} />}
+              <LikeButton gig={d} />
             </div>
             <div className="mt-4">{d.isPast ? <AttendedForm d={d} /> : <FutureActions d={d} />}</div>
           </div>

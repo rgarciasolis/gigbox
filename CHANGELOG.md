@@ -1,5 +1,12 @@
 # Changelog
 
+## Pestañas animadas, Wishlist y me gusta (2026-12-04)
+
+- La pieza negra de las pestañas se desliza hasta la pestaña pulsada (Home, Community y Perfil) y el texto cambia de color a su paso. Sin animación con "reducir movimiento".
+- La pestaña "Want to go" del perfil pasa a llamarse "Wishlist".
+- Diary en móvil: el corazón va dentro de la fila del concierto, a la derecha.
+- El me gusta de un concierto solo aparece en conciertos pasados a los que fui; ya no en los futuros.
+
 ## Entrada de los bloques en todas las vistas (2026-12-04)
 
 - Listas, filas, calendario, formularios y tablas aparecen con un fundido y 4 px de desplazamiento; las listas, en cascada (500 ms ease-in-out, 70 ms entre filas, 350 ms como máximo). Lo que queda fuera de pantalla entra al hacer scroll, una sola vez, con 20 px como en seven.co.nz.
