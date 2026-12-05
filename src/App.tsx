@@ -24,7 +24,6 @@ import { Ajustes } from '@/screens/perfil/Ajustes'
 import { Suscripcion } from '@/screens/perfil/Suscripcion'
 import { ListaDetalle } from '@/screens/ListaDetalle'
 import { PerfilPublico } from '@/screens/PerfilPublico'
-import { BuscarPersonas } from '@/screens/BuscarPersonas'
 
 function NotFound() {
   return (
@@ -78,7 +77,7 @@ export function App() {
           <Route path="avisos" element={<Avisos />} />
           <Route path="listas/:id" element={<ListaDetalle />} />
           <Route path="u/:id" element={<PerfilPublico />} />
-          <Route path="personas" element={<BuscarPersonas />} />
+          <Route path="personas" element={<Navigate to="/buscar" replace />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Route>

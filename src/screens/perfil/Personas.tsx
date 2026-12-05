@@ -25,7 +25,7 @@ export function Siguiendo() {
     <div>
       <h1>Following</h1>
       <p>
-        <Link to="/personas">Find people</Link>
+        <Link to="/buscar">Find people</Link>
       </p>
       <Async query={me}>
         {(u) => <SiguiendoList id={u.id} />}

@@ -1,3 +1,4 @@
+import { SubBack } from '@/components/pogo'
 import { Async } from '@/components/ui'
 import { formatRating } from '@/domain/format'
 import { useStats } from '@/queries'
@@ -6,6 +7,7 @@ export function Estadisticas() {
   const q = useStats()
   return (
     <div>
+      <SubBack to="/perfil" label="Profile" />
       <h1>Stats</h1>
       <Async
         query={q}

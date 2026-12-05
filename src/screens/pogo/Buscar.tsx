@@ -1,6 +1,7 @@
 import { Link, useSearchParams } from 'react-router-dom'
 import { Light, PageTitle, TextField } from '@/components/pogo'
-import { useDebounced } from '@/components/ui'
+import { FollowButton, useDebounced } from '@/components/ui'
+import type { UserSummary } from '@/domain/types'
 import { useArtistSearch, useFacets, useSearchUsers } from '@/queries'
 
 const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
@@ -11,6 +12,20 @@ function Group({ title, children }: { title: string; children: React.ReactNode }
       <h2 className="m-0 border-0 p-0 text-[12px] leading-3 font-semibold tracking-[0.1px] text-pogo-500 uppercase">{title}</h2>
       <ul className="enter-rows m-0 mt-3 flex list-none flex-col gap-2 p-0">{children}</ul>
     </section>
+  )
+}
+
+function PersonRow({ s }: { s: UserSummary }) {
+  return (
+    <li className="m-0 flex items-center gap-4 md:rounded-xl md:px-4 md:transition-colors md:hover:bg-pogo-200">
+      <Link to={`/u/${s.user.id}`} className="flex min-w-0 flex-1 items-baseline justify-between gap-4 py-2 text-pogo-900 no-underline hover:no-underline md:py-4">
+        <span className="truncate text-[16px] leading-5">@{s.user.username}</span>
+        <span className="shrink-0 text-[12px] text-pogo-500">{s.concertsTotal} gigs</span>
+      </Link>
+      <div className="flex w-24 shrink-0 justify-end">
+        <FollowButton userId={s.user.id} isFollowing={s.isFollowing} />
+      </div>
+    </li>
   )
 }
 
@@ -36,7 +51,8 @@ export function Buscar() {
   const venues = debounced
     ? (facets.data?.venues ?? []).filter((v) => norm(v.name).includes(norm(debounced))).slice(0, 8)
     : []
-  const people = debounced ? (users.data ?? []).slice(0, 8) : []
+  // Sin texto, la busqueda de usuarios devuelve sugerencias
+  const people = users.data ?? []
   const bands = debounced ? (artists.data ?? []) : []
   const none = debounced && !users.isFetching && !artists.isFetching && !people.length && !bands.length && !venues.length
 
@@ -59,9 +75,9 @@ export function Buscar() {
         </Link>
       </p>
       {people.length > 0 && (
-        <Group title="Users">
+        <Group title={debounced ? 'Users' : 'Suggested people'}>
           {people.map((s) => (
-            <Row key={s.user.id} to={`/u/${s.user.id}`} title={`@${s.user.username}`} sub={`${s.concertsTotal} gigs`} />
+            <PersonRow key={s.user.id} s={s} />
           ))}
         </Group>
       )}

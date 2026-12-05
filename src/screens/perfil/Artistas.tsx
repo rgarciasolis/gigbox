@@ -1,4 +1,4 @@
-import { ROW_LIST } from '@/components/pogo'
+import { ROW_LIST, SubBack } from '@/components/pogo'
 import { Async, FollowArtistButton } from '@/components/ui'
 import { useFollowedArtists } from '@/queries'
 
@@ -6,6 +6,7 @@ export function Artistas() {
   const q = useFollowedArtists()
   return (
     <div>
+      <SubBack to="/perfil" label="Profile" />
       <h1>Artists you follow</h1>
       <Async
         query={q}

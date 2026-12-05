@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { CONCERT_ROW, ROW_LIST } from '@/components/pogo'
+import { CONCERT_ROW, ROW_LIST, SubBack } from '@/components/pogo'
 import { Async, MutationError } from '@/components/ui'
 import { useCreateTag, useRemoveTag, useRenameTag, useTags } from '@/queries'
 
@@ -15,6 +15,7 @@ export function Tags() {
 
   return (
     <div>
+      <SubBack to="/perfil/historico" label="Diary" />
       <h1>Tags</h1>
       <p className="muted">Your own labels to organize your history.</p>
       <form

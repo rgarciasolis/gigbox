@@ -1,5 +1,12 @@
 # Changelog
 
+## Vistas sin navegación (2026-12-05)
+
+- Perfil: bloque Stats (gigs del año, salas y nota media) y bloque "Artists you follow" en un párrafo de 4 líneas como mucho; en blanco, los que tienen concierto próximo.
+- Diary: enlace "Edit tags" al final de los filtros.
+- Stats, Artists y Tags tienen vuelta a su vista padre.
+- Buscar personas se unifica con la lupa (botón Follow y personas sugeridas); `/personas` redirige a `/buscar`.
+
 ## Pestañas animadas, Wishlist y me gusta (2026-12-04)
 
 - La pieza negra de las pestañas se desliza hasta la pestaña pulsada (Home, Community y Perfil) y el texto cambia de color a su paso. Sin animación con "reducir movimiento".

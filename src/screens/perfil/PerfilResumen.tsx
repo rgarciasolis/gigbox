@@ -24,6 +24,7 @@ import {
   useProfile,
   useSetFavorites,
 } from '@/queries'
+import { ArtistsBlock, StatsBlock } from '@/screens/perfil/ProfileBlocks'
 
 export function PerfilResumen() {
   const me = useCurrentUser()
@@ -153,7 +154,15 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
                     </ul>
                   )}
                 </Section>
-                {mine && <PanelRule />}
+                {mine && (
+                  <>
+                    <PanelRule />
+                    <StatsBlock stats={p.stats} />
+                    <PanelRule />
+                    <ArtistsBlock />
+                    <PanelRule />
+                  </>
+                )}
                 {mine && <Section title="Lists" to="/perfil/listas" gap="gap-0" listTop="mt-[10px]">
                   {!lists.data || lists.data.length === 0 ? (
                     <EmptyNote>You don't have any lists yet.</EmptyNote>

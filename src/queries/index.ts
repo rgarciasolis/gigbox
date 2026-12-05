@@ -157,6 +157,11 @@ export function useFollowedArtists() {
   return useQuery({ queryKey: ['artistFollows', 'mine'], queryFn: () => artistFollows.listMine() })
 }
 
+export function useFollowedUpcomingIds() {
+  const { artistFollows } = useRepositories()
+  return useQuery({ queryKey: ['artistFollows', 'upcoming'], queryFn: () => artistFollows.getFollowedUpcomingIds() })
+}
+
 export function useFollowedArtistIds() {
   const { artistFollows } = useRepositories()
   return useQuery({ queryKey: ['artistFollows', 'ids'], queryFn: () => artistFollows.getFollowedIds() })

@@ -105,6 +105,8 @@ export interface TagRepository {
 export interface ArtistFollowRepository {
   listMine(): Promise<Artist[]>
   getFollowedIds(): Promise<ID[]>
+  /** De los artistas que sigo, los que tienen algun concierto futuro. */
+  getFollowedUpcomingIds(): Promise<ID[]>
   follow(artistId: ID): Promise<void>
   unfollow(artistId: ID): Promise<void>
 }
