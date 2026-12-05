@@ -70,14 +70,27 @@ export function Layout() {
             <Link to="/buscar" aria-label="Search" className="text-pogo-900 transition-opacity hover:opacity-60">
               <SearchIcon />
             </Link>
+            {/* En movil la campana vive en el menu (con su contador) y aqui van lupa, avatar y menu */}
             <NavLink
               to="/avisos"
               aria-label={hasUnread ? 'Activity, something new' : 'Activity'}
-              className="relative text-pogo-900 transition-opacity hover:opacity-60"
+              className="relative hidden text-pogo-900 transition-opacity hover:opacity-60 md:block"
             >
               <BellIcon />
               {hasUnread && <Dot className="absolute top-0 right-0" />}
             </NavLink>
+            {me && (
+              <NavLink
+                to="/perfil"
+                end
+                aria-label="Profile"
+                className="flex text-pogo-900 transition-opacity hover:opacity-60 md:hidden"
+              >
+                <span className="[&>span]:!size-6 [&>span]:!text-[12px] [&>span]:!leading-6">
+                  <Avatar user={me} size={24} />
+                </span>
+              </NavLink>
+            )}
             <div className="hidden items-center gap-4 md:flex">
               {me && (
                 <NavLink
@@ -113,7 +126,10 @@ export function Layout() {
               onClick={() => setMenuOpen(true)}
               className="!border-0 !bg-transparent !p-0 !text-pogo-900 md:hidden"
             >
-              <MenuIcon />
+              <span className="relative block">
+                <MenuIcon />
+                {hasUnread && <Dot className="absolute top-0 right-0" />}
+              </span>
             </button>
           </nav>
         </div>

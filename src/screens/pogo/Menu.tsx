@@ -1,9 +1,8 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Avatar } from '@/components/ui'
-import { GearIcon, MenuCloseIcon } from '@/components/pogo'
+import { BellIcon, GearIcon, MenuCloseIcon } from '@/components/pogo'
 import { Logo, MENU_ITEMS } from '@/components/Layout'
-import { useCurrentUser, useFacets } from '@/queries'
+import { useFacets, useUnreadCount } from '@/queries'
 
 /** 123200 -> "123.2 K"; menos de mil se deja tal cual. */
 function compact(n: number) {
@@ -57,7 +56,7 @@ export function Menu({ onClose }: { onClose: () => void }) {
   const item = `transition-[opacity,translate] ease-out motion-reduce:transition-none ${shown ? 'translate-x-0 opacity-100 duration-500' : 'translate-x-10 opacity-0 duration-200'}`
   const wait = (ms: number) => ({ transitionDelay: shown ? `${ms}ms` : '0ms' })
   const facets = useFacets()
-  const me = useCurrentUser().data
+  const unread = useUnreadCount().data ?? 0
   const counts: Record<string, string | null> = {
     gigs: facets.data ? compact(facets.data.gigCount) : null,
     venues: facets.data ? compact(facets.data.venues.length) : null,
@@ -106,18 +105,16 @@ export function Menu({ onClose }: { onClose: () => void }) {
         ))}
       </nav>
       <div className={`flex w-full max-w-[393px] items-center justify-between px-4 pb-6 ${item}`} style={wait(420)}>
-        {me && (
-          <Link
-            to="/perfil"
-            onClick={onClose}
-            className="flex min-w-0 items-center gap-2 text-[16px] leading-4 font-semibold text-pogo-100 no-underline hover:no-underline"
-          >
-            <span className="[&>span]:!size-12 [&>span]:!text-[16px] [&>span]:!leading-[48px]">
-              <Avatar user={me} size={48} />
-            </span>
-            <span className="truncate">@{me.username}</span>
-          </Link>
-        )}
+        <Link
+          to="/avisos"
+          onClick={onClose}
+          aria-label={unread > 0 ? `Activity, ${unread} new` : 'Activity'}
+          className="flex min-w-0 items-center gap-2 text-[12px] leading-3 font-semibold tracking-[0.3px] text-pogo-400 uppercase no-underline hover:text-pogo-100 hover:no-underline"
+        >
+          <BellIcon />
+          {/* Con novedades cuenta cuantas; sin ellas, el nombre de la seccion */}
+          <span className={unread > 0 ? 'text-lime' : ''}>{unread > 0 ? `${unread} new` : 'Activity'}</span>
+        </Link>
         <Link
           to="/perfil/ajustes"
           onClick={onClose}
