@@ -1,5 +1,11 @@
 # Changelog
 
+## Perfil a un toque en móvil y Activity en el menú (2026-12-05)
+
+- Cabecera móvil: lupa, avatar (abre el perfil) y menú. El punto lima de novedades pasa al icono del menú.
+- La campana de Activity se mueve al pie del menú, abajo a la izquierda, con su contador: "18 new" en lima si hay novedades y "Activity" si no. Settings sigue a la derecha.
+- Escritorio no cambia.
+
 ## Flecha en los enlaces de vuelta (2026-12-05)
 
 - Los enlaces de vuelta del panel oscuro usan la flecha lima de las cabeceras, apuntando a la izquierda.
