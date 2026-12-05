@@ -3,6 +3,7 @@
 // Hoy las implementa src/data/mock. En la fase real se implementan contra Supabase y APIs.
 
 import type {
+  ActivityEntry,
   Artist,
   ContactWishlistAdd,
   Attendance,
@@ -82,6 +83,8 @@ export interface ProfileRepository {
   updateProfile(patch: { displayName?: string; bio?: string; city?: string }): Promise<User>
   setFavorites(gigIds: ID[]): Promise<void>
   getFavoriteIds(): Promise<ID[]>
+  /** Toda mi actividad, con los me gusta recibidos en mis resenas; lo mas reciente primero. */
+  getMyActivity(): Promise<ActivityEntry[]>
   getStats(): Promise<StatsView>
   getSubscription(): Promise<SubscriptionState>
   setPlus(plus: boolean): Promise<SubscriptionState>

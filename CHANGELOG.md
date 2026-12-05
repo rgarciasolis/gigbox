@@ -1,5 +1,10 @@
 # Changelog
 
+## Activity unificada (2026-12-05)
+
+- `/perfil/actividad` usa las mismas filas que el bloque Activity de Profile, con título y vuelta al perfil.
+- Activity incluye los me gusta recibidos en mis reseñas. En Profile salen las 5 últimas y la vista de detalle muestra todo el historial.
+
 ## Vistas sin navegación (2026-12-05)
 
 - Perfil: bloque Stats (gigs del año, salas y nota media) y bloque "Artists you follow" en un párrafo de 4 líneas como mucho; en blanco, los que tienen concierto próximo.

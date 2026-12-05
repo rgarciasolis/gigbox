@@ -1,6 +1,7 @@
 import type { ProfileRepository } from '@/domain/repositories'
-import type { ID, ProfileView, StatsView } from '@/domain/types'
+import type { ActivityEntry, ID, ProfileView, StatsView } from '@/domain/types'
 import { ME_ID, artistById, gigById, persist, state, userById, venueById } from './db'
+import { getMockConfig } from './config'
 import { call } from './latency'
 import { followerIds, followingIds, me, summary } from './selectors'
 
@@ -82,6 +83,26 @@ export const profileRepository: ProfileRepository = {
     }),
 
   getFavoriteIds: () => call(() => state.favorites[ME_ID] ?? []),
+
+  getMyActivity: () =>
+    call((): ActivityEntry[] => {
+      const own: ActivityEntry[] = state.activities
+        .filter((a) => a.userId === ME_ID)
+        .map((a) => ({ id: a.id, createdAt: a.createdAt, type: a.type, gig: summary(a.gigId), actor: null }))
+      // Los me gusta recibidos llevan fecha en los avisos
+      const likes: ActivityEntry[] = getMockConfig().empty
+        ? []
+        : state.notifications
+            .filter((n) => n.userId === ME_ID && n.type === 'review_like' && n.gigId && n.actorId && userById.has(n.actorId))
+            .map((n) => ({
+              id: n.id,
+              createdAt: n.createdAt,
+              type: 'like_received',
+              gig: summary(n.gigId!),
+              actor: userById.get(n.actorId!)!,
+            }))
+      return [...own, ...likes].sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+    }),
 
   getStats: () =>
     call((): StatsView => {

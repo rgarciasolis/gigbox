@@ -208,6 +208,15 @@ export interface ActivityView {
   review: Attendance | null
 }
 
+/** Linea de mi actividad: algo que hice o un me gusta que ha recibido una resena mia. */
+export interface ActivityEntry {
+  id: ID
+  createdAt: ISODate
+  type: ActivityType | 'like_received'
+  gig: GigSummary
+  actor: User | null // quien dio el me gusta
+}
+
 export interface ProfileView {
   user: User
   stats: ProfileStats

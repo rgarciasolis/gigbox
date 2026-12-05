@@ -98,6 +98,11 @@ export function useFavoriteIds() {
   return useQuery({ queryKey: ['favorites'], queryFn: () => profiles.getFavoriteIds() })
 }
 
+export function useMyActivity() {
+  const { profiles } = useRepositories()
+  return useQuery({ queryKey: ['activity', 'mine'], queryFn: () => profiles.getMyActivity() })
+}
+
 export function useStats() {
   const { profiles } = useRepositories()
   return useQuery({ queryKey: ['stats'], queryFn: () => profiles.getStats() })

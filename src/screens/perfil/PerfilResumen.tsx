@@ -24,6 +24,7 @@ import {
   useProfile,
   useSetFavorites,
 } from '@/queries'
+import { ActivityList } from '@/screens/perfil/ActivityList'
 import { ArtistsBlock, StatsBlock } from '@/screens/perfil/ProfileBlocks'
 
 export function PerfilResumen() {
@@ -176,7 +177,9 @@ export function ProfileBody({ p, mine }: { p: ProfileData; mine: boolean }) {
                 </Section>}
                 <div className="h-8 md:h-12" />
                 <Section title="Activity" to={mine ? '/perfil/actividad' : undefined} arrow={mine} gap="gap-0" listTop="mt-[10px]">
-                  {p.recentActivity.length === 0 ? (
+                  {mine ? (
+                    <ActivityList limit={5} />
+                  ) : p.recentActivity.length === 0 ? (
                     <EmptyNote>No activity yet.</EmptyNote>
                   ) : (
                     <ul className="enter-rows m-0 list-none p-0">
