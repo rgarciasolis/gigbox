@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { CONCERT_ROW, ROW_LIST, TicketCheck } from '@/components/pogo'
+import { CONCERT_ROW, ROW_LIST, SubBack, TicketCheck } from '@/components/pogo'
 import { Async, MutationError } from '@/components/ui'
 import { useCreateList, useDeleteList, useLists, useUpdateList } from '@/queries'
 
@@ -17,6 +17,8 @@ export function Listas() {
 
   return (
     <div>
+      <SubBack to="/perfil" label="Profile" />
+      <h1>Lists</h1>
       <form
         className="box enter"
         onSubmit={(e) => {

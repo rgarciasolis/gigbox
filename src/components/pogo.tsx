@@ -263,6 +263,16 @@ export function Page({
 
 // ---------------------------------------------------------------- Pestanas segmentadas
 
+/** Vuelta a la vista padre en las subvistas del panel oscuro (Stats, Artists, Tags). */
+export const SubBack = ({ to, label }: { to: string; label: string }) => (
+  <Link
+    to={to}
+    className="mb-4 inline-flex items-center gap-1 text-[12px] leading-3 font-semibold text-pogo-400 uppercase no-underline hover:text-pogo-100 hover:no-underline"
+  >
+    <span aria-hidden>‹</span> {label}
+  </Link>
+)
+
 export interface TabItem {
   to: string
   label: string

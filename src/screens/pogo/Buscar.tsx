@@ -1,6 +1,9 @@
+import { useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { Light, PageTitle, TextField } from '@/components/pogo'
-import { useDebounced } from '@/components/ui'
+import { FollowButton, useDebounced } from '@/components/ui'
+import type { UserSummary } from '@/domain/types'
+import { addLookup, clearLookups, loadLookups } from '@/screens/pogo/recentLookups'
 import { useArtistSearch, useFacets, useSearchUsers } from '@/queries'
 
 const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
@@ -14,10 +17,26 @@ function Group({ title, children }: { title: string; children: React.ReactNode }
   )
 }
 
-function Row({ to, title, sub }: { to: string; title: string; sub?: string }) {
+const SUGGESTED = 3
+
+function PersonRow({ s }: { s: UserSummary }) {
+  return (
+    <li className="m-0 flex items-center gap-4 md:rounded-xl md:px-4 md:transition-colors md:hover:bg-pogo-200">
+      <Link to={`/u/${s.user.id}`} onClick={() => addLookup({ to: `/u/${s.user.id}`, title: `@${s.user.username}`, kind: 'User' })} className="flex min-w-0 flex-1 items-baseline justify-between gap-4 py-2 text-pogo-900 no-underline hover:no-underline md:py-4">
+        <span className="truncate text-[16px] leading-5">@{s.user.username}</span>
+        <span className="shrink-0 text-[12px] text-pogo-500">{s.concertsTotal} gigs</span>
+      </Link>
+      <div className="flex w-24 shrink-0 justify-end">
+        <FollowButton userId={s.user.id} isFollowing={s.isFollowing} />
+      </div>
+    </li>
+  )
+}
+
+function Row({ to, title, sub, kind }: { to: string; title: string; sub?: string; kind: string }) {
   return (
     <li className="m-0">
-      <Link to={to} className="flex items-baseline justify-between gap-4 py-2 text-pogo-900 no-underline transition-colors hover:no-underline md:rounded-xl md:p-4 md:hover:bg-pogo-200">
+      <Link to={to} onClick={() => addLookup({ to, title, kind })} className="flex items-baseline justify-between gap-4 py-2 text-pogo-900 no-underline transition-colors hover:no-underline md:rounded-xl md:p-4 md:hover:bg-pogo-200">
         <span className="truncate text-[16px] leading-5">{title}</span>
         {sub && <span className="shrink-0 text-[12px] text-pogo-500">{sub}</span>}
       </Link>
@@ -36,7 +55,11 @@ export function Buscar() {
   const venues = debounced
     ? (facets.data?.venues ?? []).filter((v) => norm(v.name).includes(norm(debounced))).slice(0, 8)
     : []
-  const people = debounced ? (users.data ?? []).slice(0, 8) : []
+  // Sin texto, la busqueda de usuarios devuelve sugerencias
+  const [recent, setRecent] = useState(loadLookups)
+  const [allSuggested, setAllSuggested] = useState(false)
+  const found = users.data ?? []
+  const people = debounced || allSuggested ? found : found.slice(0, SUGGESTED)
   const bands = debounced ? (artists.data ?? []) : []
   const none = debounced && !users.isFetching && !artists.isFetching && !people.length && !bands.length && !venues.length
 
@@ -58,24 +81,55 @@ export function Buscar() {
           Search gigs
         </Link>
       </p>
-      {people.length > 0 && (
-        <Group title="Users">
-          {people.map((s) => (
-            <Row key={s.user.id} to={`/u/${s.user.id}`} title={`@${s.user.username}`} sub={`${s.concertsTotal} gigs`} />
+      {!debounced && recent.length > 0 && (
+        <Group title="Recent searches">
+          {recent.map((r) => (
+            <Row key={r.to} to={r.to} title={r.title} sub={r.kind} kind={r.kind} />
           ))}
+          <li className="m-0">
+            <button
+              type="button"
+              onClick={() => {
+                clearLookups()
+                setRecent([])
+              }}
+              className="!border-0 !bg-transparent !p-0 !py-2 !text-[12px] !font-semibold !normal-case !text-pogo-500 underline md:!px-4"
+            >
+              Clear
+            </button>
+          </li>
+        </Group>
+      )}
+      {people.length > 0 && (
+        <Group title={debounced ? 'Users' : 'Suggested people'}>
+          {people.map((s) => (
+            <PersonRow key={s.user.id} s={s} />
+          ))}
+          {!debounced && found.length > SUGGESTED && (
+            <li className="m-0">
+              <button
+                type="button"
+                aria-expanded={allSuggested}
+                onClick={() => setAllSuggested(!allSuggested)}
+                className="!border-0 !bg-transparent !p-0 !py-2 !text-[12px] !font-semibold !normal-case !text-pogo-500 underline md:!px-4"
+              >
+                {allSuggested ? 'Show less' : 'Show more'}
+              </button>
+            </li>
+          )}
         </Group>
       )}
       {bands.length > 0 && (
         <Group title="Bands">
           {bands.map((a) => (
-            <Row key={a.id} to={`/buscar/gigs?artistId=${a.id}&artistName=${encodeURIComponent(a.name)}`} title={a.name} sub={a.genre || undefined} />
+            <Row key={a.id} kind="Band" to={`/buscar/gigs?artistId=${a.id}&artistName=${encodeURIComponent(a.name)}`} title={a.name} sub={a.genre || undefined} />
           ))}
         </Group>
       )}
       {venues.length > 0 && (
         <Group title="Venues">
           {venues.map((v) => (
-            <Row key={v.id} to={`/salas/${v.id}`} title={v.name} sub={v.city} />
+            <Row key={v.id} kind="Venue" to={`/salas/${v.id}`} title={v.name} sub={v.city} />
           ))}
         </Group>
       )}

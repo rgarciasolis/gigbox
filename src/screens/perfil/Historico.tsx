@@ -32,6 +32,12 @@ export function Historico() {
             </button>
           )
         })}
+        <Link
+          to="/perfil/tags"
+          className="shrink-0 self-center px-2 py-2 text-[12px] leading-3 font-semibold whitespace-nowrap text-pogo-400 uppercase underline hover:text-pogo-100"
+        >
+          Edit tags
+        </Link>
       </div>
       <div className="mt-6">
         <Async

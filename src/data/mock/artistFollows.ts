@@ -2,8 +2,9 @@
 
 import type { ArtistFollowRepository } from '@/domain/repositories'
 import { getMockConfig } from './config'
-import { ME_ID, artistById, persist, state } from './db'
+import { ME_ID, artistById, gigs, persist, state } from './db'
 import { call } from './latency'
+import { isPastGig } from './selectors'
 
 const myIds = () => state.artistFollows.filter((f) => f.userId === ME_ID).map((f) => f.artistId)
 
@@ -19,6 +20,12 @@ export const artistFollowRepository: ArtistFollowRepository = {
     ),
 
   getFollowedIds: () => call(() => myIds()),
+
+  getFollowedUpcomingIds: () =>
+    call(() => {
+      const future = new Set(gigs.filter((g) => !isPastGig(g)).flatMap((g) => g.artistIds))
+      return myIds().filter((id) => future.has(id))
+    }),
 
   follow: (artistId) =>
     call(() => {

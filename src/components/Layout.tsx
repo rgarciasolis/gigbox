@@ -1,5 +1,5 @@
-import { lazy, Suspense, useCallback, useEffect, useState } from 'react'
-import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
+import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useState } from 'react'
+import { Link, NavLink, Outlet, useLocation, useNavigationType } from 'react-router-dom'
 import { Avatar } from '@/components/ui'
 import { useCurrentUser, useUnreadCount } from '@/queries'
 import { BellIcon, Dot, MenuIcon, SearchIcon } from '@/components/pogo'
@@ -52,7 +52,12 @@ export function Layout() {
   const me = useCurrentUser().data
   const [menuOpen, setMenuOpen] = useState(false)
   const closeMenu = useCallback(() => setMenuOpen(false), [])
-  const { key } = useLocation()
+  const { key, pathname } = useLocation()
+  // Al abrir otra vista se empieza arriba. Las pestanas (replace) y volver atras no mueven el scroll.
+  const navType = useNavigationType()
+  useLayoutEffect(() => {
+    if (navType === 'PUSH') window.scrollTo(0, 0)
+  }, [pathname])
   useEffect(closeMenu, [key, closeMenu])
   return (
     <div className="flex min-h-dvh flex-col bg-pogo-50">

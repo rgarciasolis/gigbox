@@ -1,3 +1,4 @@
+import { SubBack } from '@/components/pogo'
 import { Async } from '@/components/ui'
 import { formatRating } from '@/domain/format'
 import { useStats } from '@/queries'
@@ -6,6 +7,7 @@ export function Estadisticas() {
   const q = useStats()
   return (
     <div>
+      <SubBack to="/perfil" label="Profile" />
       <h1>Stats</h1>
       <Async
         query={q}
@@ -42,8 +44,8 @@ function Table({ head, rows }: { head: string[]; rows: string[][] }) {
     <table className="enter w-full border-collapse text-left">
       <thead>
         <tr>
-          {head.map((h) => (
-            <th key={h} className="border-b border-pogo-700 py-1">
+          {head.map((h, j) => (
+            <th key={h} className={`border-b border-pogo-700 py-1 ${j ? 'w-px whitespace-nowrap !text-right' : 'w-full'}`}>
               {h}
             </th>
           ))}
@@ -53,7 +55,7 @@ function Table({ head, rows }: { head: string[]; rows: string[][] }) {
         {rows.map((r, i) => (
           <tr key={i}>
             {r.map((c, j) => (
-              <td key={j} className="border-b border-pogo-700 py-1">
+              <td key={j} className={`border-b border-pogo-700 py-1 ${j ? 'w-px whitespace-nowrap !text-right tabular-nums' : 'w-full'}`}>
                 {c}
               </td>
             ))}
