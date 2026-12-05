@@ -1,6 +1,6 @@
 import { lazy, Suspense, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { PanelRule } from '@/components/pogo'
+import { SubBack, PanelRule } from '@/components/pogo'
 import { Async, MutationError } from '@/components/ui'
 import { DATA_ADAPTER } from '@/data'
 import { NOTIFICATION_RADIUS_OPTIONS, RADIUS_NO_LIMIT, type User } from '@/domain/types'
@@ -19,6 +19,7 @@ export function Ajustes() {
   const sub = useSubscription()
   return (
     <div className="settings-flat">
+      <SubBack to="/perfil" label="Profile" />
       <h1>Settings</h1>
 
       <h2>Edit profile</h2>

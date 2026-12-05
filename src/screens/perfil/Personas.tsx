@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { ROW_LIST } from '@/components/pogo'
+import { SubBack, ROW_LIST } from '@/components/pogo'
 import { Async, UserRow } from '@/components/ui'
 import { useCurrentUser, useFollowers, useFollowing } from '@/queries'
 import type { UserSummary } from '@/domain/types'
@@ -23,6 +23,7 @@ export function Siguiendo() {
   const me = useCurrentUser()
   return (
     <div>
+      <SubBack to="/perfil" label="Profile" />
       <h1>Following</h1>
       <p>
         <Link to="/buscar">Find people</Link>
@@ -43,6 +44,7 @@ export function Seguidores() {
   const me = useCurrentUser()
   return (
     <div>
+      <SubBack to="/perfil" label="Profile" />
       <h1>Followers</h1>
       <Async query={me}>
         {(u) => <SeguidoresList id={u.id} />}

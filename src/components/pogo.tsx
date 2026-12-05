@@ -208,7 +208,7 @@ export function BackBar({ parent }: { parent?: { to: string; label: string } }) 
     else navigate(parent?.to ?? '/', { replace: true })
   }
   const cls =
-    'flex items-center text-[12px] leading-3 font-semibold text-pogo-500 uppercase no-underline transition-colors hover:text-pogo-900 hover:no-underline'
+    'flex h-6 items-center gap-[3px] text-[12px] leading-3 font-semibold text-pogo-500 uppercase no-underline transition-colors hover:text-pogo-900 hover:no-underline'
   return (
     <div className="mb-4 flex items-center justify-between gap-4">
       <button
@@ -216,13 +216,17 @@ export function BackBar({ parent }: { parent?: { to: string; label: string } }) 
         onClick={goBack}
         className={`${cls} !border-0 !bg-transparent !p-0 !text-[12px] !leading-3 !font-semibold !tracking-normal hover:!bg-transparent hover:!text-pogo-900`}
       >
-        <ChevronLeft className="-ml-2" />
+        <span aria-hidden className="-ml-[5px] flex rotate-180">
+          <ArrowBar />
+        </span>
         Back
       </button>
       {parent && (
         <Link to={parent.to} className={cls}>
           {parent.label}
-          <ChevronRight className="-mr-2" />
+          <span aria-hidden className="-mr-[5px] flex">
+            <ArrowBar />
+          </span>
         </Link>
       )}
     </div>
@@ -267,9 +271,13 @@ export function Page({
 export const SubBack = ({ to, label }: { to: string; label: string }) => (
   <Link
     to={to}
-    className="mb-4 inline-flex items-center gap-1 text-[12px] leading-3 font-semibold text-pogo-400 uppercase no-underline hover:text-pogo-100 hover:no-underline"
+    className="mb-4 inline-flex h-6 items-center gap-[3px] text-[12px] leading-3 font-semibold text-pogo-400 uppercase no-underline transition-colors hover:text-lime hover:no-underline"
   >
-    <span aria-hidden>‹</span> {label}
+    {/* -ml: el trazo arranca a 5 px dentro de su caja; asi queda alineado con el titulo */}
+    <span aria-hidden className="-ml-[5px] flex rotate-180 text-lime">
+      <ArrowBar />
+    </span>
+    {label}
   </Link>
 )
 

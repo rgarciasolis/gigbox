@@ -1,5 +1,11 @@
 # Changelog
 
+## Flecha en los enlaces de vuelta (2026-12-05)
+
+- Los enlaces de vuelta del panel oscuro usan la flecha lima de las cabeceras, apuntando a la izquierda.
+- Following, Followers, Settings y Subscription tienen el mismo enlace de vuelta.
+- La barra Back / sección de la zona clara usa la misma flecha, en el color del texto (el lima no se ve sobre fondo claro).
+
 ## Activity unificada (2026-12-05)
 
 - `/perfil/actividad` usa las mismas filas que el bloque Activity de Profile, con título y vuelta al perfil.
