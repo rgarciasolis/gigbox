@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { SubBack } from '@/components/pogo'
 import { Async, MutationError } from '@/components/ui'
 import { useSetPlus, useSubscription } from '@/queries'
 
@@ -7,9 +7,7 @@ export function Suscripcion() {
   const set = useSetPlus()
   return (
     <div>
-      <p>
-        <Link to="/perfil/ajustes">Back to Settings</Link>
-      </p>
+      <SubBack to="/perfil/ajustes" label="Settings" />
       <h1>Subscription</h1>
       <Async query={q}>
         {(s) => (
