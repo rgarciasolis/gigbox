@@ -3,6 +3,8 @@
 ## Vistas sin navegación (2026-12-05)
 
 - Perfil: bloque Stats (gigs del año, salas y nota media) y bloque "Artists you follow" en un párrafo de 4 líneas como mucho; en blanco, los que tienen concierto próximo.
+- El perfil se queda con tres pestañas (Profile, Diary, Wishlist). Lists se abre desde su bloque de Profile y tiene vuelta al perfil.
+- Al abrir una vista nueva se empieza arriba (antes heredaba el scroll de la anterior).
 - Diary: enlace "Edit tags" al final de los filtros.
 - Stats, Artists y Tags tienen vuelta a su vista padre.
 - Stats: en todas las tablas la primera columna ocupa el espacio libre y la de cifras se ajusta a su contenido, alineada a la derecha.
